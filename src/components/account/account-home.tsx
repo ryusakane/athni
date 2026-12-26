@@ -5,7 +5,14 @@ import type { ReactNode } from "react";
 import type { Locale } from "@/i18n/config";
 import { getAccountDictionary } from "@/i18n/account";
 import { getRoadmapDictionary, steps } from "@/i18n/roadmap";
-import type { PlayerClaim, StudentDocument, StudentProfile, TargetCollege, TestScore } from "@/lib/supabase/account-types";
+import type {
+  PlayerClaim,
+  StudentDocument,
+  StudentProfile,
+  StudentVideo,
+  TargetCollege,
+  TestScore,
+} from "@/lib/supabase/account-types";
 import { roadmapProgress } from "./roadmap";
 import type { AccountView } from "./views";
 
@@ -15,9 +22,10 @@ type Inputs = {
   targets: TargetCollege[];
   claims: PlayerClaim[];
   docs: StudentDocument[];
+  videos: StudentVideo[];
 };
 
-// The student's home after logging in: four entries with one line of status each. Details
+// The student's home after logging in: an entry per page with a line or two of status. Details
 // live on each entry's page.
 export function AccountHome({
   lang,
@@ -33,7 +41,7 @@ export function AccountHome({
   const t = getAccountDictionary(lang);
   const h = t.account.home;
   const r = getRoadmapDictionary(lang);
-  const { student, tests, claims } = inputs;
+  const { student, tests, claims, videos } = inputs;
   const { doneCount, current } = roadmapProgress(inputs, manual);
   const linked = claims.filter((c) => c.status === "approved").length;
   const gpa = student.gpa_jp ?? student.gpa_us;
@@ -68,15 +76,20 @@ export function AccountHome({
           {h.coachVisible}: {student.visible_to_coaches ? r.yes : r.no}
         </p>
       </Tile>
+      <Tile href={href("resume")} title={t.account.views.resume} wide>
+        <p>
+          {h.intro}: {student.intro_en?.trim() ? h.done : h.notYet} · {h.videos}: {videos.length}
+        </p>
+      </Tile>
     </div>
   );
 }
 
-function Tile({ href, title, children }: { href: string; title: string; children: ReactNode }) {
+function Tile({ href, title, wide, children }: { href: string; title: string; wide?: boolean; children: ReactNode }) {
   return (
     <Link
       href={href}
-      className="block rounded-lg border border-black/10 p-5 transition hover:border-foreground/40 hover:bg-foreground/[0.02] dark:border-white/10"
+      className={`${wide ? "sm:col-span-2 " : ""}block rounded-lg border border-black/10 p-5 transition hover:border-foreground/40 hover:bg-foreground/[0.02] dark:border-white/10`}
     >
       <h2 className="flex items-center justify-between text-lg font-semibold">
         {title}
