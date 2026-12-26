@@ -1,4 +1,4 @@
-"""Which NCAA division a collect/ script works on: ATHNI_DIVISION=d1 (default), d2 or d3.
+"""Which division a collect/ script works on: ATHNI_DIVISION=d1 (default), d2, d3, naia or njcaa.
 
 D1's school list is schools.json (from the NCAA Directory, schools.py); D2/D3 lists are
 schools-d2.json / schools-d3.json (from NCAA.com, schools_ncaacom.py); NAIA and NJCAA (junior colleges)
@@ -10,7 +10,8 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIV = os.environ.get("ATHNI_DIVISION", "d1").lower()
-assert DIV in ("d1", "d2", "d3", "naia", "njcaa"), DIV
+DIVISIONS = ("d1", "d2", "d3", "naia", "njcaa")
+assert DIV in DIVISIONS, DIV
 LABEL = DIV.upper()  # D1, D2, D3, NAIA, NJCAA (build_colleges.py's divisions)
 
 

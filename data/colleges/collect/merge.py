@@ -120,7 +120,7 @@ def main():
     schools = division.schools()
     alumni = {}
     nicknames = load(os.path.join(HERE, "alumni", "nicknames.json"), {})
-    for path in glob.glob(os.path.join(HERE, "alumni", "d*.json")):
+    for path in [os.path.join(HERE, "alumni", f"{d}.json") for d in division.DIVISIONS]:
         for a in load(path, []):
             alumni.setdefault((a["slug"], a["gender"]), []).append({k: a.get(k) for k in
                                                                    ["name", "tours", "final_college_year", "country", "source_url"]})

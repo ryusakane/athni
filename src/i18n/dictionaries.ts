@@ -204,7 +204,7 @@ const en = {
     major: "Major",
     formerPlayers: "Former players (since 2016–17)",
     formerNote:
-      "From the team's past-season rosters. “After college” is estimated from those rosters: graduated when last listed as a senior or graduate student, transferred when the player appears on another Division I roster later. Tour links open each player's profile on the tour's official site.",
+      "From the team's past-season rosters. “After college” is estimated from those rosters: graduated when last listed as a senior or graduate student, transferred when the player appears on another college's roster later. Tour links open each player's profile on the tour's official site.",
     noFormer: "Past-season rosters not collected yet.",
     seasons: "Seasons",
     afterCollege: "After college",
@@ -426,7 +426,7 @@ const ja: Dictionary = {
     major: "専攻",
     formerPlayers: "元選手（2016–17シーズン以降）",
     formerNote:
-      "各シーズンの公式ロスターから作成しています。「その後」はロスターからの推定です（最後の在籍シーズンが4年生・大学院生なら卒業、その後ほかのD1大学のロスターに載っていれば転校）。ツアーのリンクは各ツアー公式サイトの選手プロフィールを開きます。",
+      "各シーズンの公式ロスターから作成しています。「その後」はロスターからの推定です（最後の在籍シーズンが4年生・大学院生なら卒業、その後ほかの大学のロスターに載っていれば転校）。ツアーのリンクは各ツアー公式サイトの選手プロフィールを開きます。",
     noFormer: "過去のロスターは未収集です。",
     seasons: "在籍シーズン",
     afterCollege: "その後",
