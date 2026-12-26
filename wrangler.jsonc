@@ -10,6 +10,13 @@
     "not_found_handling": "404-page",
     "run_worker_first": ["/*__next.*"]
   },
+  // Daily keep-alive read so the free Supabase project is never paused (worker/index.js scheduled).
+  "triggers": { "crons": ["17 3 * * *"] },
+  // Public values (the same ones in .env.production); used only by the keep-alive.
+  "vars": {
+    "SUPABASE_URL": "https://ynapxeymwrhtijbnijaz.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_babVHNns6OYD2uTcasRsgw_gSosLU85"
+  },
   // PR builds run `wrangler preview`, which requires this block (it can stay empty).
   "previews": {}
 }

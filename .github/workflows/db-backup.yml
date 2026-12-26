@@ -1,0 +1,51 @@
+name: Weekly DB backup
+
+# Supabase's free plan keeps no backups. Once a week this dumps the public and auth schemas,
+# encrypts the file (the repository is public), and keeps it as a workflow artifact for 90 days.
+#
+# Needs two repository secrets (Settings > Secrets and variables > Actions):
+#   SUPABASE_DB_URL    the Session pooler connection string from Supabase (Connect > Session pooler),
+#                      with the database password filled in. The direct db.*.supabase.co host is
+#                      IPv6-only and GitHub's runners can't reach it.
+#   BACKUP_PASSPHRASE  any long passphrase; keep it somewhere safe, it is needed to restore.
+# Without them the job only prints a notice and succeeds.
+#
+# Restore: download the artifact, then
+#   gpg --decrypt athni-db-YYYY-MM-DD.sql.gz.gpg | gunzip > dump.sql
+
+on:
+  schedule:
+    - cron: "40 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dump and encrypt
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          if [ -z "$DB_URL" ] || [ -z "$PASSPHRASE" ]; then
+            echo "::notice::SUPABASE_DB_URL or BACKUP_PASSPHRASE is not set; skipping the backup."
+            exit 0
+          fi
+          set -o pipefail
+          file="athni-db-$(date -u +%F).sql.gz.gpg"
+          docker run --rm postgres:17 pg_dump "$DB_URL" \
+              --schema=public --schema=auth --no-owner --no-privileges \
+            | gzip \
+            | gpg --batch --yes --symmetric --cipher-algo AES256 \
+                  --passphrase "$PASSPHRASE" -o "$file"
+          echo "FILE=$file" >> "$GITHUB_ENV"
+          ls -l "$file"
+      - if: env.FILE != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.FILE }}
+          path: ${{ env.FILE }}
+          retention-days: 90
