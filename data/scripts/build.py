@@ -210,6 +210,9 @@ def find_course(venue):
     v = squash(venue)
     if not v:  # 会場不明 ("" はどのコース名にも含まれてしまう)
         return None
+    for c in COURSES:  # 会場名と完全に一致する別名を最優先 (「東名古屋CC」が「東名古屋CC（西・東コース）」に吸われないように)
+        if any(squash(n) == v for n in [c["name_ja"]] + c.get("aliases", [])):
+            return c
     best, best_len = None, 0
     for c in COURSES:
         for n in [c["name_ja"]] + c.get("aliases", []):
@@ -226,6 +229,9 @@ def find_tee(course, gender, yardage):
         for x in cands:
             if yardage in (x.get("tournament_yardages") or []) or x.get("yardage") == yardage:
                 return x
+    # strict のコース (2026-12 に一括で調べたコース) は、ヤーデージで決まらなければ使用ティー不明のままにする
+    if course.get("strict"):
+        return None
     return cands[0] if len(cands) == 1 else None
 
 
@@ -755,7 +761,7 @@ def main():
                              "course_rating": x.get("course_rating"), "slope_rating": x.get("slope_rating"),
                              "tournament_yardages": " ".join(map(str, x.get("tournament_yardages") or [])),
                              "men_course_rating": x.get("men_course_rating"),
-                             "source_url": x.get("source_url")})
+                             "source_url": x.get("source_url"), "note": x.get("note")})
 
     def write(name, rows):
         path = os.path.join(ROOT, name)
