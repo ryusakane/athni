@@ -24,3 +24,23 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), "Hiragino Sans", "Noto Sans JP", sans-serif;
 }
+
+/* The student resume (/account/resume/) prints on its own: one Letter or A4 page, in black on
+   white whatever the screen's color scheme. */
+@media print {
+  @page {
+    margin: 0.5in;
+  }
+  body:has(.resume-sheet) > header,
+  body:has(.resume-sheet) > footer {
+    display: none;
+  }
+  body:has(.resume-sheet) {
+    background: #fff;
+    color: #000;
+  }
+  .resume-sheet {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/config";
 import { getAccountDictionary } from "@/i18n/account";
 import { getSupabase } from "@/lib/supabase/client";
 import type { CoachProfile, StudentProfile, TeamInvite } from "@/lib/supabase/account-types";
+import { accountHref } from "./views";
 import { buttonClass, Field, Input, Notice, Section, secondaryButtonClass } from "./ui";
 
 type SavedRow = {
@@ -148,11 +149,12 @@ export function CoachDashboard({ lang, coachId }: { lang: Locale; coachId: strin
                     </Link>
                   ))}
                   {s.bio && <p className="mt-1 text-foreground/70">{s.bio}</p>}
-                  {s.video_url && (
-                    <a href={s.video_url} target="_blank" rel="noreferrer" className="text-xs underline">
-                      Video
-                    </a>
-                  )}
+                  <Link
+                    href={accountHref(lang, "resume", s.user_id)}
+                    className="mt-1 block text-xs font-medium underline"
+                  >
+                    {c.resume}
+                  </Link>
                 </li>
               ))}
             </ul>
