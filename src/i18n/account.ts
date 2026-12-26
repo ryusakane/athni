@@ -78,7 +78,8 @@ const en = {
     title: "My account",
     logout: "Log out",
     signedInAs: (email: string) => `Signed in as ${email}`,
-    roleLabel: { student: "Student athlete / graduate", parent: "Parent / guardian", coach: "College coach", hs_coach: "High school coach" },
+    roleLabel: { student: "Student athlete / graduate", parent: "Parent / guardian", coach: "College coach", hs_coach: "High school coach", admin: "AthNi staff" },
+    adminLink: "Open the staff review screen",
     needLogin: "Please log in to see your account.",
     back: "← My account",
     views: {
@@ -382,7 +383,8 @@ const ja: AccountDictionary = {
     title: "マイページ",
     logout: "ログアウト",
     signedInAs: (email: string) => `${email} でログイン中`,
-    roleLabel: { student: "生徒・卒業生（選手）", parent: "保護者", coach: "大学コーチ", hs_coach: "高校の先生・コーチ" },
+    roleLabel: { student: "生徒・卒業生（選手）", parent: "保護者", coach: "大学コーチ", hs_coach: "高校の先生・コーチ", admin: "AthNi 運営" },
+    adminLink: "運営の確認画面を開く",
     needLogin: "マイページを見るにはログインしてください。",
     back: "← マイページ",
     views: {

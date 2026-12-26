@@ -1,7 +1,8 @@
 // Row shapes of the account tables (supabase/migrations/0004_accounts.sql, 0006_name_kana.sql,
 // 0007_identity_checks.sql, 0008_student_recruiting_fields.sql, 0011_identity_match.sql).
 
-export type Role = "student" | "parent" | "coach" | "hs_coach";
+// admin: AthNi staff (0021_admin_review.sql); chosen at signup only by emails on the staff list.
+export type Role = "student" | "parent" | "coach" | "hs_coach" | "admin";
 
 export type Profile = {
   id: string;
