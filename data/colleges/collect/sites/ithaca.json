@@ -1,0 +1,116 @@
+{
+ "slug": "ithaca",
+ "athletics_url": "https://bombers.ithaca.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://athletics.ithaca.edu/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/ithaca_golf",
+   "x_url": "https://x.com/Ithaca_Golf",
+   "facebook_url": "https://www.facebook.com/icwomensgolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.ithaca.edu/sports/womens-golf/roster",
+   "roster_source_url": "https://athletics.ithaca.edu/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Abby Bladen",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Carmel, Ind.",
+     "country": "US",
+     "previous_school": "University",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Hayden Homann",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Columbia, Mo.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "First Year"
+    },
+    {
+     "name": "Ruby Lee Kaufman",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Scarsdale, N.Y.",
+     "country": "US",
+     "previous_school": "Edgemont",
+     "class_raw": "First Year"
+    },
+    {
+     "name": "Brianna Morrison",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "San Diego, Calif.",
+     "country": "US",
+     "previous_school": "Canyon Crest Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Annelise Stencel",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Akron, Ohio",
+     "country": "US",
+     "previous_school": "Walsh Jesuit",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Helena Winterberg",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Harrisburg, N.C.",
+     "country": "US",
+     "previous_school": "Hickory Ridge",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Keith Batson",
+     "title": "Head Women's Golf Coach",
+     "email": "kbatson@ithaca.edu",
+     "phone": null,
+     "source_url": "https://athletics.ithaca.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.ithaca.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Sophia Israel",
+     "title": "Assistant Coach",
+     "email": "sisrael@ithaca.edu",
+     "phone": null,
+     "source_url": "https://athletics.ithaca.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.ithaca.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://athletics.ithaca.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.ithaca.edu/",
+ "requests": [
+  {
+   "url": "https://athletics.ithaca.edu/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.ithaca.edu/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.ithaca.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "swarthmore",
+ "athletics_url": "https://swarthmoreathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://swarthmoreathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": "https://www.facebook.com/garnetgolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://swarthmoreathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://swarthmoreathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Max Ash",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Weston, Mass.",
+     "country": "US",
+     "previous_school": "Landmark School",
+     "class_raw": "Sr.",
+     "major": "Engineering"
+    },
+    {
+     "name": "Thomas Bundy",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Gansevoort, NY",
+     "country": "US",
+     "previous_school": "Saratoga Springs",
+     "class_raw": "So.",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Bori Chung",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Englewood Cliffs, N.J.",
+     "country": "US",
+     "previous_school": "Bergen County Academies",
+     "class_raw": "Jr.",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Michael Colabianchi",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "San Francisco, Calif.",
+     "country": "US",
+     "previous_school": "Riordan",
+     "class_raw": "1st",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Judah Fulchiero",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Hollidaysburg, Pa.",
+     "country": "US",
+     "previous_school": "Saddlebrook Prep (Fla.)",
+     "class_raw": "Jr.",
+     "major": "Economics"
+    },
+    {
+     "name": "Alexander Herrera",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "River Vale, N.J.",
+     "country": "US",
+     "previous_school": "Bergen Catholic",
+     "class_raw": "1st",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Noah Hu",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "New York, N.Y.",
+     "country": "US",
+     "previous_school": "Windermere Prep School",
+     "class_raw": "1st",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Alex Lyu",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Blairstown, NJ",
+     "country": "US",
+     "previous_school": "Blair Academy",
+     "class_raw": "So.",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Harrison Stracks",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Evanston, Ill.",
+     "country": "US",
+     "previous_school": "Evanston Township",
+     "class_raw": "So.",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Jordan Vrees",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lincoln, R.I.",
+     "country": "US",
+     "previous_school": "La Salle Academy",
+     "class_raw": "So.",
+     "major": "Economics (Minors in Mathematics/Computer Science)"
+    },
+    {
+     "name": "Izzy Yang",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "London, United Kingdom",
+     "country": "GB",
+     "previous_school": "St. Paul's Girls' School",
+     "class_raw": "1st",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Michael Yuen",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Hong Kong",
+     "country": "HK",
+     "previous_school": "Independent Schools Foundation",
+     "class_raw": "So.",
+     "major": "Pre-Major"
+    },
+    {
+     "name": "Frank Zhou",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Shanghai, China",
+     "country": "CN",
+     "previous_school": "YK Pao School",
+     "class_raw": "So.",
+     "major": "Pre-Major"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tana Thomas",
+     "title": "Head Men's Golf Goach",
+     "email": "tthomas4@swarthmore.edu",
+     "phone": "610-957-6173 (717-991-0106 cell)",
+     "source_url": "https://swarthmoreathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://swarthmoreathletics.com/staff-directory",
+      "phone": "https://swarthmoreathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Sarah Braendel",
+     "title": "Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://swarthmoreathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://swarthmoreathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://swarthmoreathletics.com/",
+ "requests": [
+  {
+   "url": "https://swarthmoreathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://swarthmoreathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://swarthmoreathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

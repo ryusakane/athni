@@ -1,0 +1,121 @@
+{
+ "slug": "indiana-university-of-pennsylvania",
+ "athletics_url": "https://iupathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://iupathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/iupgolf",
+   "x_url": "https://x.com/IUPgolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://iupathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://iupathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Eli Bintrim",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "New Castle, Pa.",
+     "country": "US",
+     "previous_school": "Laurel",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sam Bishop",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bridgeville, Pa.",
+     "country": "US",
+     "previous_school": "South Fayette",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ben De Castro",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Toronto, Ontario Canada",
+     "country": "CA",
+     "previous_school": "Blyth Academy Lawrence Park",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Zaiden Dennis",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Calgary, Alberta, Canada",
+     "country": "CA",
+     "previous_school": "Springbank Community",
+     "class_raw": "Soph."
+    },
+    {
+     "name": "David DiGregory",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Pittsburgh, Pa.",
+     "country": "US",
+     "previous_school": "Fox Chapel",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alex Talmadge",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Shelocta, Pa.",
+     "country": "US",
+     "previous_school": "West Shamokin",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Trevor Todd",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Indiana, Pa.",
+     "country": "US",
+     "previous_school": "Indiana Area",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jon Vinge",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Alberta, Canada",
+     "country": "CA",
+     "previous_school": "Springbank Community HS",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "John Olsen",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://iupathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://iupathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://iupathletics.com/",
+ "requests": [
+  {
+   "url": "https://iupathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://iupathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://iupathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

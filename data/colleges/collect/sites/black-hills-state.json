@@ -1,0 +1,116 @@
+{
+ "slug": "black-hills-state",
+ "athletics_url": "https://bhsuathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://bhsuathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/BHSUgolf",
+   "x_url": "https://x.com/BHSUgolf",
+   "facebook_url": "https://www.facebook.com/bhsuwomensgolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://bhsuathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://bhsuathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Madison Brown",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Evanston, Wyo.",
+     "country": "US",
+     "previous_school": "Evanston H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Shelbi Gardner",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Sheridan, Wyo.",
+     "country": "US",
+     "previous_school": "Sheridan H.S.",
+     "class_raw": "So."
+    },
+    {
+     "name": "Reagan Hatling",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Belle Fourche, S.D.",
+     "country": "US",
+     "previous_school": "Belle Fourche H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ava Kalanek",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bismarck, N.D.",
+     "country": "US",
+     "previous_school": "Legacy H.S.",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Megan Robb",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "South Heart, N.D.",
+     "country": "US",
+     "previous_school": "South Heart School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cheyenne Shade",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Casper, Wyo.",
+     "country": "US",
+     "previous_school": "Central Wyoming College",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Makaela Swanson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Denver, Colo.",
+     "country": "US",
+     "previous_school": "Northfield H.S.",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Randy Doran",
+     "title": "Head Coach",
+     "email": "Randall.Doran@bhsu.edu",
+     "phone": "(605) 642-6835",
+     "source_url": "https://bhsuathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://bhsuathletics.com/staff-directory",
+      "phone": "https://bhsuathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://bhsuathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://bhsuathletics.com/",
+ "requests": [
+  {
+   "url": "https://bhsuathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://bhsuathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://bhsuathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

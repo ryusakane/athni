@@ -1,6 +1,6 @@
 # アメリカ大学ゴルフ部データ
 
-NCAA の大学ゴルフ部 (まず D1、のちに D2・D3) の基本情報・ランキング・コーチ連絡先・SNS・ロスター・プロになった卒業生。
+NCAA の大学ゴルフ部 (D1・D2・D3) の基本情報・ランキング・コーチ連絡先・SNS・ロスター・プロになった卒業生。
 表は `supabase/migrations/0003_colleges.sql`、サイトは `/[lang]/colleges`。
 
 ## 構成
@@ -122,6 +122,41 @@ cd ../../.. && python3 data/scripts/build_colleges.py
   (PGA Tour golfers, LPGA Tour golfers, Korn Ferry Tour golfers, European Tour golfers, LIV Golf players, Japan Golf Tour golfers など) に入っている人。
   Wikipedia に記事がある選手だけなので網羅的ではない。`final_college_year` は未収集。
 
+## D2・D3 の収集
+
+NCAA Directory の API はクラウドからのアクセスを拒否するので、D2・D3 の学校一覧は NCAA.com の学校ページから作る。
+
+```
+cd data/colleges/collect
+python3 schools_ncaacom.py d2      # NCAA.com の全学校ページ → D2 の学校、体育局サイトのメニューから男子/女子ゴルフ部の有無
+python3 rename_slugs.py <古い schools-d2.json> schools-d2.json   # 校名の付け方を変えて slug が変わったときだけ
+ATHNI_DIVISION=d2 python3 collect_sites.py
+ATHNI_DIVISION=d2 python3 history.py
+ATHNI_DIVISION=d2 python3 alumni.py
+ATHNI_DIVISION=d2 python3 merge.py      # raw/d2/ を書く (D1 も転校先が変わるので d1 も merge し直す)
+ATHNI_DIVISION=d2 python3 verify.py     # 二重チェック → ../VERIFY-d2.md
+cd ../../.. && python3 data/scripts/build_colleges.py
+```
+
+- `schools-<division>.json` が一覧、`schools-<division>-checked.json` は NCAA.com の全 D2/D3 校について「体育局サイトに届いたか・ゴルフ部が見つかったか」の記録。
+- ゴルフ部の判定: 体育局サイトのトップのメニューにある男子/女子ゴルフのリンク。`/sports/golf` だけのときはそのページの表題で男女を決め、女子部と並んでいれば男子部。
+  メニューがブラウザで組み立てられてリンクがないサイトは、よくある URL (`/sports/mens-golf` など) を試し、今季か昨季の選手がいるロスターがあるときだけ部があるとみなす。
+  D1 の一部の学校 (Augusta、Francis Marion) は学校が D2 でもゴルフ部は D1 なので D1 にだけ入れる。
+- 最新のロスターが 2024-25 より古いチーム (廃部・更新停止) は外す (`merge.py` の `OLDEST_ROSTER`、`DROPPED`)。
+- コーチのメール: Sidearm のスタッフ名簿は、画面に出すアドレスを小さなスクリプト (firstHalf + "@" + secondHalf) で組み立てる。画面に出ているものと同じアドレスとして読む (D1 の Nuxt 版の emailUsername と同じ扱い)。
+- 男女の選手が1つのロスターページに並ぶ学校は、ページの JSON-LD の性別 (M/F) で分ける。
+- 体育局サイトの多く (D2 26校・D3 83校。CloudFront などがクラウドの IP を拒否) は、ryu の Mac で `mac_collect.py d2 d3` を実行して集める。
+  結果は `mac-bundle/part-NN.txt` (60 KB ずつ) になるので、メッセージで送り、クラウド側で `mac_import.py` で戻してから `schools_ncaacom.py` を実行し直す。
+  同じスクリプトが NCAA Directory の D2/D3 ゴルフ部一覧も保存するので、`verify.py` の学校数の照合に使える。
+
+### 二重チェック (verify.py)
+
+1. ロスターの全選手名・全コーチ名・メール (・電話の形) が、それを取ったページ (保存したコピー) に実際に出ているか。
+2. 学年・国コード・メールの形、同じ選手の重複、男子と女子のロスターが同じ選手ばかりになっていないか (女子のページを男子として読む誤り)。
+3. ランダムに選んだロスターページを取り直して読み直し、同じ選手一覧になるか。
+4. チーム数を NCAA 公式のスポーツ実施校数 (2025-26 見込み) と比べ、GCAA ランキングの全チームが学校に結び付くか。
+5. 最新ロスターが古いチームの一覧。
+
 ## 現状
 
 - 2026-10-05: NCAA Directory の D1 ゴルフ部 338校 (男子311・女子290 = 601チーム) を登録。
@@ -132,3 +167,8 @@ cd ../../.. && python3 data/scripts/build_colleges.py
 - ランキング: GCAA コーチ投票 男子 Top 25 (2026-09-25)、NCAA 選手権 2026 最終順位 (男女各30校)、Golf Channel プレシーズン (男子)。
 - プロになった卒業生: 137校・1,547人 (Wikipedia に記事のある選手のみ)。
 - 取れていない項目の件数は ISSUES.md。
+- 2026-12-26: D2 198校 (男子176・女子166チーム)、D3 236校 (男子213・女子195チーム) を追加 (NCAA 公式の実施校数は D2 男子205・女子192、D3 男子294・女子253。
+  足りない分はほぼクラウドから読めない体育局サイトの学校)。ロスター 7,388人、コーチ 1,518人 (メール 771件)、元部員 (2016-17〜) 約2.2万人。
+  二重チェックの結果は `VERIFY-d2.md` / `VERIFY-d3.md`。GCAA コーチ投票 男子 D2・D3 Top 25 (2026-11-06)。
+- 同じ日の二重チェックで D1 の誤りも見つけて直した: Xavier・Butler・Furman・Georgia Southern・Iowa State の男子欄に女子のロスターが入っていた
+  (男子のリンクの判定 `mens-golf` が `womens-golf` にも当たっていた)。この5校の男子は Mac での再収集まで「未収集」。

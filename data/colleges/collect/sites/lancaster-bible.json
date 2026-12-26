@@ -1,0 +1,199 @@
+{
+ "slug": "lancaster-bible",
+ "athletics_url": "https://lbcchargers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://lbcchargers.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://lbcchargers.com/sports/mens-golf/roster",
+   "roster_source_url": "https://lbcchargers.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Vince Battistelli",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Fredericksburg, Pa.",
+     "country": "US",
+     "previous_school": "Northern Lebanon",
+     "class_raw": "So."
+    },
+    {
+     "name": "Clark Brubacher",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Narvon, Pa.",
+     "country": "US",
+     "previous_school": "Conestoga Christian",
+     "class_raw": "So."
+    },
+    {
+     "name": "Zeke Clark",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "West Chester, Pa.",
+     "country": "US",
+     "previous_school": "Rustin",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Connor Halliday",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Nick Hollinger",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lancaster, Pa.",
+     "country": "US",
+     "previous_school": "Penn Manor",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Trenton Hoober",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "New Holland, Pa.",
+     "country": "US",
+     "previous_school": "Garden Spot",
+     "class_raw": "So."
+    },
+    {
+     "name": "Kam Koser",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Matt Wilson",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Lancaster, Pa.",
+     "country": "US",
+     "previous_school": "Lampeter-Strasburg",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Reagan Wodicka",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Rob Rowe",
+     "title": "Men's & Women's Golf Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://lbcchargers.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Bryan Allain",
+     "title": "Men's & Women's Golf Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://lbcchargers.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Jocelyn Abel",
+     "title": "Men's & Women's Golf Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://lbcchargers.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://lbcchargers.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://lbcchargers.com/sports/womens-golf/roster",
+   "roster_source_url": "https://lbcchargers.com/sports/womens-golf/roster",
+   "roster_season": null,
+   "parser": "table",
+   "roster": [],
+   "coaches": [
+    {
+     "name": "Rob Rowe",
+     "title": "Men's & Women's Golf Head Coach",
+     "email": "rrowe@lbc.edu",
+     "phone": "717.341.2366",
+     "source_url": "https://lbcchargers.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://lbcchargers.com/staff-directory",
+      "phone": "https://lbcchargers.com/staff-directory"
+     }
+    },
+    {
+     "name": "Bryan Allain",
+     "title": "Men's & Women's Golf Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://lbcchargers.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Jocelyn Abel",
+     "title": "Men's & Women's Golf Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://lbcchargers.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://lbcchargers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://lbcchargers.com/",
+ "requests": [
+  {
+   "url": "https://lbcchargers.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://lbcchargers.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://lbcchargers.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://lbcchargers.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://lbcchargers.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://lbcchargers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

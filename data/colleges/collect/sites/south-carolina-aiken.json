@@ -1,0 +1,143 @@
+{
+ "slug": "south-carolina-aiken",
+ "athletics_url": "https://pacersports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://pacersports.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://pacersports.com/sports/mens-golf/roster",
+   "roster_source_url": "https://pacersports.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Cameron Baez",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Davenport, Fla.",
+     "country": "US",
+     "previous_school": "Windermere H.S.",
+     "class_raw": "So."
+    },
+    {
+     "name": "Matthew Baxley",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Beech Island, S.C.",
+     "country": "US",
+     "previous_school": "North Augusta H.S.",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Jackson Beggs",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "North Augusta, S.C.",
+     "country": "US",
+     "previous_school": "North Augusta H.S.",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Hugo Boyer",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Wambrechies, France",
+     "country": "FR",
+     "previous_school": "College of the Canyons",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Dylan Kringen",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Orono, Minn.",
+     "country": "US",
+     "previous_school": "Orono H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Mitchell McNeill",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "North Augusta, S.C.",
+     "country": "US",
+     "previous_school": "Tri-County Technical College",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Peter Slot",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Esbjerg, Denmark",
+     "country": "DK",
+     "previous_school": "Parkland College",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jan Sustek",
+     "class_year": "SO",
+     "redshirt": true,
+     "hometown": "Brno, Czech Republic",
+     "country": "CZ",
+     "previous_school": "Keiser University",
+     "class_raw": "R-So."
+    },
+    {
+     "name": "Olivier Van Goor",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Den Dolder, Utrecht, Netherlands",
+     "country": "NL",
+     "previous_school": "OUAZ",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ian Williams",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Cary, N.C.",
+     "country": "US",
+     "previous_school": "William Peace",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Michael Carlisle",
+     "title": "Head Men's Golf Coach",
+     "email": "mikec@usca.edu",
+     "phone": "803-641-3528",
+     "source_url": "https://pacersports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://pacersports.com/staff-directory",
+      "phone": "https://pacersports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://pacersports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://pacersports.com/",
+ "requests": [
+  {
+   "url": "https://pacersports.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://pacersports.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://pacersports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

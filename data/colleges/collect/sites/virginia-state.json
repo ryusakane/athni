@@ -1,0 +1,136 @@
+{
+ "slug": "virginia-state",
+ "athletics_url": "https://govsutrojans.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://govsutrojans.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://govsutrojans.com/sports/golf/roster",
+   "roster_source_url": "https://govsutrojans.com/sports/golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Camden Clem",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jaxson Devereux",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Fisherville, Va.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jacari Dillard",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Chesterfield, Va.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Maxwell Harrison",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Ontario, Canada",
+     "country": "CA",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alex Kangoo",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Trinidad & Tobago",
+     "country": "TT",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Michael Maurin",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Michael McIntosh",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Virginia Beach, Va.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Chidtawan Wangrungwichaisri",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Chiang Mai, Thailand",
+     "country": "TH",
+     "previous_school": "Montofrt",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Justin Parker '11",
+     "title": "Head Men's Golf Coach",
+     "email": "jmparker@vsu.edu",
+     "phone": "804-524-5028",
+     "source_url": "https://govsutrojans.com/sports/golf/roster",
+     "field_sources": {
+      "email": "https://govsutrojans.com/staff-directory",
+      "phone": "https://govsutrojans.com/staff-directory"
+     }
+    },
+    {
+     "name": "Joshua Grim",
+     "title": "Assistant Men's Golf Coach",
+     "email": "jgrim@vsu.edu",
+     "phone": "804-524-5028",
+     "source_url": "https://govsutrojans.com/sports/golf/roster",
+     "field_sources": {
+      "email": "https://govsutrojans.com/staff-directory",
+      "phone": "https://govsutrojans.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://govsutrojans.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://govsutrojans.com/",
+ "requests": [
+  {
+   "url": "https://govsutrojans.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://govsutrojans.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://govsutrojans.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

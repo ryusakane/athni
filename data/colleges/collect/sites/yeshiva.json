@@ -1,0 +1,187 @@
+{
+ "slug": "yeshiva",
+ "athletics_url": "https://yumacs.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://yumacs.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://yumacs.com/sports/mens-golf/roster",
+   "roster_source_url": "https://yumacs.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Josh Anziska",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Los Angeles, CA",
+     "country": "US",
+     "previous_school": "YULA",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Israel Bromberg",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "New Milford, NJ",
+     "country": "US",
+     "previous_school": "TABC",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Pinny Ehrenfeld",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Pikesville, MD",
+     "country": "US",
+     "previous_school": "Beth Tfiloh",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Abraham Fessel",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bergenfield, NJ",
+     "country": "US",
+     "previous_school": "MTA",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Noah Friedman",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lawrence, NY",
+     "country": "US",
+     "previous_school": "DRS Yeshiva",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Ari Herman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Teaneck, NJ",
+     "country": "US",
+     "previous_school": "TABC",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jonah Karesh",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Chicago, IL",
+     "country": "US",
+     "previous_school": "FYHS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Moshe Keiser",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Teaneck, NJ",
+     "country": "US",
+     "previous_school": "TABC",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Gavi Ness",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Hillside, NJ",
+     "country": "US",
+     "previous_school": "JEC",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Max Schacther",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bergenfield, NJ",
+     "country": "US",
+     "previous_school": "Frisch",
+     "class_raw": "So."
+    },
+    {
+     "name": "Akiva Schanzer",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "New Rochelle, NY",
+     "country": "US",
+     "previous_school": "SAR",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Josh Smolarcik",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Pomona, NY",
+     "country": "US",
+     "previous_school": "TABC",
+     "class_raw": "So."
+    },
+    {
+     "name": "JJ Stein",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mountain Brook, Alabama",
+     "country": "US",
+     "previous_school": "Cooper Yeshiva",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Gavi Steinlauf",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "Los Angeles, CA",
+     "country": "US",
+     "previous_school": "YULA",
+     "class_raw": "Gr."
+    },
+    {
+     "name": "Eitan Vogel",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Teaneck, NJ",
+     "country": "US",
+     "previous_school": "TABC",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Chad Austein",
+     "title": "Head Coach",
+     "email": "chad.austein@yu.edu",
+     "phone": null,
+     "source_url": "https://yumacs.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://yumacs.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://yumacs.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://yumacs.com/",
+ "requests": [
+  {
+   "url": "https://yumacs.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://yumacs.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://yumacs.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "slug": "norwich",
+ "athletics_url": "https://norwichathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://norwichathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://norwichathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://norwichathletics.com/sports/mens-golf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Cooper Bertrand",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Caledon, Ont.",
+     "country": "CA",
+     "previous_school": "Mayfield Secondary",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Braden Camire",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Saco, Maine",
+     "country": "US",
+     "previous_school": "Thornton Academy",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jamie Crispi",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Norwood, Mass.",
+     "country": "US",
+     "previous_school": "Catholic Memorial High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jack Dunn",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Quincy, Mass.",
+     "country": "US",
+     "previous_school": "Quincy",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Colin Elliott",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Peterborough, Ont.",
+     "country": "CA",
+     "previous_school": "Holy Cross Catholic Secondary",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Harrison Giambattista",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Danielson, Conn.",
+     "country": "US",
+     "previous_school": "Killingly",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Jackson Jagemann",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Montpelier, Vt.",
+     "country": "US",
+     "previous_school": "Montpelier",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jake Kavanagh",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Kirkland, Quebec",
+     "country": "CA",
+     "previous_school": "Choate Rosemary Hall",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "JD Mahoney",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Ellicott City, Md.",
+     "country": "US",
+     "previous_school": "Mount Saint Joseph",
+     "class_raw": "So."
+    },
+    {
+     "name": "Sami Molu",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Toronto, Ont.",
+     "country": "CA",
+     "previous_school": "Sandwich Secondary",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Ethan Nawossa",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Salem, N.H.",
+     "country": "US",
+     "previous_school": "Pinkerton Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ben van Waterschoot",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Whitby, Ont.",
+     "country": "CA",
+     "previous_school": "Father Leo J. Austin Catholic Secondary",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "John Roberts",
+     "title": "Head Coach",
+     "email": "jrober11@norwich.edu",
+     "phone": "802-485-2254",
+     "source_url": "https://norwichathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://norwichathletics.com/staff-directory",
+      "phone": "https://norwichathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://norwichathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://norwichathletics.com/",
+ "requests": [
+  {
+   "url": "https://norwichathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://norwichathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://norwichathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

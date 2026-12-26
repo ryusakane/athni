@@ -1,0 +1,133 @@
+{
+ "slug": "penn-state-abington",
+ "athletics_url": "https://abingtonsports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://abingtonsports.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://abingtonsports.com/sports/golf/roster",
+   "roster_source_url": "https://abingtonsports.com/sports/golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Jason Baccari",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Joaquin Canales Cantu",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Mexico",
+     "country": "MX",
+     "previous_school": "Montverde Academy",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Anthony Carson",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Anthony Feliciani",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Collegeville, Pa.",
+     "country": "US",
+     "previous_school": "Methacton",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Chase Green",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Matthew Kilner",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bensalem, Pa.",
+     "country": "US",
+     "previous_school": "Bensalem",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Mikey Meiner",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Yulee, Fla.",
+     "country": "US",
+     "previous_school": "Yulee",
+     "class_raw": "So."
+    },
+    {
+     "name": "Trevor Ridge",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Collegeville, Pa.",
+     "country": "US",
+     "previous_school": "Dock Mennonite Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Tyler Smirnov",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Chris Crail",
+     "title": "Head Coach",
+     "email": "ctc5471@psu.edu",
+     "phone": null,
+     "source_url": "https://abingtonsports.com/sports/golf/roster",
+     "field_sources": {
+      "email": "https://abingtonsports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://abingtonsports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://abingtonsports.com/",
+ "requests": [
+  {
+   "url": "https://abingtonsports.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://abingtonsports.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://abingtonsports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

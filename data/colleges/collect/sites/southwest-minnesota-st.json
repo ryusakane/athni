@@ -1,0 +1,125 @@
+{
+ "slug": "southwest-minnesota-st",
+ "athletics_url": "https://smsumustangs.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://smsumustangs.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/SMSUGolf",
+   "x_url": "https://x.com/SMSUGolf",
+   "facebook_url": "https://www.facebook.com/smsumustangsgolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://smsumustangs.com/sports/womens-golf/roster",
+   "roster_source_url": "https://smsumustangs.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Natalie Appel",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Byron, Minn.",
+     "country": "US",
+     "previous_school": "Byron",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Carly Bronson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hayfield, Minn.",
+     "country": "US",
+     "previous_school": "Hayfield",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Carly Hamman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Maple Grove, Minn.",
+     "country": "US",
+     "previous_school": "Maple Grove",
+     "class_raw": "So."
+    },
+    {
+     "name": "Allie Nedved",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Des Moines, Iowa",
+     "country": "US",
+     "previous_school": "Dowling Catholic",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Katelyn Storbeck",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Blue Earth, Minn.",
+     "country": "US",
+     "previous_school": "Blue Earth",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alyssa Swedzinski",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Dawson, Minn.",
+     "country": "US",
+     "previous_school": "Dawson-Boyd",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Izzie Van Beck",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "New Munich, Minn.",
+     "country": "US",
+     "previous_school": "Melrose",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dayton Webskowski",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Marshall, Minn.",
+     "country": "US",
+     "previous_school": "Marshall",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Ross Webskowski",
+     "title": "Head Coach",
+     "email": "ross.webskowski@smsu.edu",
+     "phone": "507-537-7220",
+     "source_url": "https://smsumustangs.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://smsumustangs.com/staff-directory",
+      "phone": "https://smsumustangs.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://smsumustangs.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://smsumustangs.com/",
+ "requests": [
+  {
+   "url": "https://smsumustangs.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://smsumustangs.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://smsumustangs.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

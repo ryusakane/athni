@@ -1,0 +1,165 @@
+{
+ "slug": "new-england-nh",
+ "athletics_url": "https://athletics.nec.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://athletics.nec.edu/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.nec.edu/sports/mgolf/roster",
+   "roster_source_url": "https://athletics.nec.edu/sports/mgolf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Edouard Belval-Turmel",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Quebec, Canada",
+     "country": "CA",
+     "previous_school": "Proctor Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Aiden Boule",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Concord, N.H.",
+     "country": "US",
+     "previous_school": "Bishop Brady",
+     "class_raw": "So."
+    },
+    {
+     "name": "Emil Elias",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Ekerö, Sweden",
+     "country": "SE",
+     "previous_school": "Bromma Gymnasium",
+     "class_raw": "So."
+    },
+    {
+     "name": "Gavin Ford",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hillsborough, N.H.",
+     "country": "US",
+     "previous_school": "Hillsboro-Deering",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dalton Gordon",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Boscawen, N.H.",
+     "country": "US",
+     "previous_school": "Merrimack Valley",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Shane Helman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Parma, Ohio",
+     "country": "US",
+     "previous_school": "Padua Francisan",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jack Herron",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Lake in the Hills, Ill.",
+     "country": "US",
+     "previous_school": "Rockwall-Heath",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Vesse-Wincent Lampen",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Espoo, Finland",
+     "country": "FI",
+     "previous_school": "North Broward Prep",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Drew Peretti",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Merrimack, N.H.",
+     "country": "US",
+     "previous_school": "Merrimack",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cameron Sheedy",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Nashua, N.H.",
+     "country": "US",
+     "previous_school": "Bishop Guertin",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Bryce Sturm",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lake in the Hills, Ill.",
+     "country": "US",
+     "previous_school": "Crystal Lake South",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Travis Banga",
+     "title": "Head Golf Coach | Assistant Men's Ice Hockey Coach",
+     "email": "tbanga1@nec.edu",
+     "phone": null,
+     "source_url": "https://athletics.nec.edu/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://athletics.nec.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Ben Stone",
+     "title": "Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://athletics.nec.edu/sports/mgolf/roster"
+    },
+    {
+     "name": "Bryce Zimmerman",
+     "title": "Men's Golf Graduate Assistant",
+     "email": null,
+     "phone": null,
+     "source_url": "https://athletics.nec.edu/sports/mgolf/roster"
+    }
+   ],
+   "coaches_url": "https://athletics.nec.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.nec.edu/",
+ "requests": [
+  {
+   "url": "https://athletics.nec.edu/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.nec.edu/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.nec.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

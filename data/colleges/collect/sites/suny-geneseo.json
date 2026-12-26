@@ -1,0 +1,139 @@
+{
+ "slug": "suny-geneseo",
+ "athletics_url": "https://geneseoknights.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://geneseoknights.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://geneseoknights.com/sports/womens-golf/roster",
+   "roster_source_url": "https://geneseoknights.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Annabel Barberich",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Niskayuna, NY",
+     "country": "US",
+     "previous_school": "Niskayuna",
+     "class_raw": "So."
+    },
+    {
+     "name": "Hanna Bechard",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Rouses Point, NY",
+     "country": "US",
+     "previous_school": "Northeastern Clinton",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Elise Franco",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "New Hartford, NY",
+     "country": "US",
+     "previous_school": "New Hartford",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Lydia Hickey",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Macedon, NY",
+     "country": "US",
+     "previous_school": "Penfield",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Olivia Johnson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Islip, NY",
+     "country": "US",
+     "previous_school": "Islip",
+     "class_raw": "So."
+    },
+    {
+     "name": "Avery Keller",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Penfield, NY",
+     "country": "US",
+     "previous_school": "Penfield",
+     "class_raw": "So."
+    },
+    {
+     "name": "Meghan McMackin",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Sayville, NY",
+     "country": "US",
+     "previous_school": "Sayville",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Samantha Petroci",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Clarence, NY",
+     "country": "US",
+     "previous_school": "Sacrad Heart",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Avery Smith",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Williamsville",
+     "country": null,
+     "previous_school": "Williamsville South",
+     "class_raw": "So."
+    },
+    {
+     "name": "Riley Tripp",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Victor, NY",
+     "country": "US",
+     "previous_school": "Victor",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Alyssa Polosky",
+     "title": "Head Coach",
+     "email": "polosky@geneseo.edu",
+     "phone": "245-5354",
+     "source_url": "https://geneseoknights.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://geneseoknights.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://geneseoknights.com/",
+ "requests": [
+  {
+   "url": "https://geneseoknights.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://geneseoknights.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://geneseoknights.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

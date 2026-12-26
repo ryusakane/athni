@@ -1,0 +1,113 @@
+{
+ "slug": "vassar",
+ "athletics_url": "https://vassarathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://www.vassarathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/vassarwgolf",
+   "x_url": "https://x.com/VassarWGOLF",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://www.vassarathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://www.vassarathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Sophia Calvillo",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Long Beach, CA",
+     "country": "US",
+     "previous_school": "Mater Dei",
+     "class_raw": "Sr.",
+     "major": "Political Science"
+    },
+    {
+     "name": "Bianca Gibbs",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Coral Springs, FL",
+     "country": "US",
+     "previous_school": "Coral Glades",
+     "class_raw": "Fy.",
+     "major": "Psychological Science"
+    },
+    {
+     "name": "Olivia Pocat",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Saratoga, CA",
+     "country": "US",
+     "previous_school": "Westmont",
+     "class_raw": "Sr.",
+     "major": "Mathematics and Statistics"
+    },
+    {
+     "name": "Lili Proctor",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Evanston, IL",
+     "country": "US",
+     "previous_school": "Evanston Twp.",
+     "class_raw": "So.",
+     "major": "Psychological Science/French"
+    },
+    {
+     "name": "Teaen Sweet",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Phoenix, AZ",
+     "country": "US",
+     "previous_school": "Liberty",
+     "class_raw": "Sr.",
+     "major": "Computer Science"
+    },
+    {
+     "name": "Sydney Szwartz",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hopewell Junction, NY",
+     "country": "US",
+     "previous_school": "Arlington",
+     "class_raw": "Fy.",
+     "major": "Physics and Mathematics"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Lisa Klenotiz",
+     "title": "Head Coach",
+     "email": "lmonaco@vassar.edu",
+     "phone": "845-437-7453",
+     "source_url": "https://www.vassarathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://www.vassarathletics.com/staff-directory",
+      "phone": "https://www.vassarathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://www.vassarathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.vassarathletics.com/",
+ "requests": [
+  {
+   "url": "https://www.vassarathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.vassarathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.vassarathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

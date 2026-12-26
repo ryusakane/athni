@@ -1,0 +1,125 @@
+{
+ "slug": "north-carolina-wesleyan",
+ "athletics_url": "https://ncwcsports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://ncwsports.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ncwsports.com/sports/mens-golf/roster",
+   "roster_source_url": "https://ncwsports.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Arnau Ferrer Margall",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Malgret de Mar, Spain",
+     "country": "ES",
+     "previous_school": "Verduna Malgrat",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Eustaquio Gavira",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Málaga, Spain",
+     "country": "ES",
+     "previous_school": "Sotogrande International",
+     "class_raw": "So."
+    },
+    {
+     "name": "Rylan Gay",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Wilson, NC",
+     "country": "US",
+     "previous_school": "Community Christian",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Caleb Mackerelle",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Oklahoma City, OK",
+     "country": "US",
+     "previous_school": "West Moore",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Carlos Ortiz Gavira",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Ran Roque",
+     "country": null,
+     "previous_school": "Sotogrande International School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Brady Preslar",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Robbins, NC",
+     "country": "US",
+     "previous_school": "North Moore",
+     "class_raw": "So."
+    },
+    {
+     "name": "Alvaro Vega",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Madrid, Spain",
+     "country": "ES",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Charlie Wiltshire",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Cary, NC",
+     "country": "US",
+     "previous_school": "Athens Drive",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mac Sykes",
+     "title": "Head Golf Coach",
+     "email": "msykes@ncwu.edu",
+     "phone": "252-536-8147",
+     "source_url": "https://ncwsports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://ncwsports.com/staff-directory",
+      "phone": "https://ncwsports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://ncwsports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://ncwsports.com/",
+ "requests": [
+  {
+   "url": "https://ncwsports.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ncwsports.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ncwsports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

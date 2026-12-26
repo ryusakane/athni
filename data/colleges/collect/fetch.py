@@ -85,6 +85,6 @@ def norm_url(u):
     u = (u or "").strip()
     if not u:
         return None
-    u = re.sub(r"^(https?:)?//", "", u)
+    u = re.sub(r"^((https?:)?//)+", "", u)  # NCAA.com sometimes doubles the scheme
     u = re.sub(r"/(index\.(aspx|html))?$", "", u)
     return "https://" + u

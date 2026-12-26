@@ -1,0 +1,113 @@
+{
+ "slug": "lock-haven",
+ "athletics_url": "https://golhu.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://www.lockhavenathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/havenwgolf",
+   "x_url": "https://x.com/LHUWGolf",
+   "facebook_url": "https://www.facebook.com/LHUWomensGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://www.lockhavenathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://www.lockhavenathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Sydney Hamilton",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bellefonte, Pa.",
+     "country": "US",
+     "previous_school": "Bellefonte",
+     "class_raw": "Sr.",
+     "major": "Nursing"
+    },
+    {
+     "name": "Olivia Hutton",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Philipsburg, Pa.",
+     "country": "US",
+     "previous_school": "Philipsburg-Osceola",
+     "class_raw": "Jr.",
+     "major": "Accounting"
+    },
+    {
+     "name": "Hannah Kopac",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "State College, Pa.",
+     "country": "US",
+     "previous_school": "State College",
+     "class_raw": "Jr.",
+     "major": "Communications"
+    },
+    {
+     "name": "Skylar Pentz",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Curwensville, Pa.",
+     "country": "US",
+     "previous_school": "Curwensville",
+     "class_raw": "Sr.",
+     "major": "Sports Management"
+    },
+    {
+     "name": "Cameron Trostle",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Dillsburg, Pa.",
+     "country": "US",
+     "previous_school": "Boiling Springs",
+     "class_raw": "Fr.",
+     "major": "Health & Physical Education"
+    },
+    {
+     "name": "Macy Trostle",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dillsburg, Pa.",
+     "country": "US",
+     "previous_school": "Boiling Springs",
+     "class_raw": "Jr.",
+     "major": "Biology Secondary Education"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Rick Terry",
+     "title": "Head Coach",
+     "email": "fterry@lockhaven.edu",
+     "phone": "570-484-3015",
+     "source_url": "https://www.lockhavenathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://www.lockhavenathletics.com/staff-directory",
+      "phone": "https://www.lockhavenathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://www.lockhavenathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.lockhavenathletics.com/",
+ "requests": [
+  {
+   "url": "https://www.lockhavenathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.lockhavenathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.lockhavenathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "slug": "stockton",
+ "athletics_url": "https://stocktonathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://stocktonathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://stocktonathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://stocktonathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Nataly Castro",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Galloway, NJ",
+     "country": "US",
+     "previous_school": "Absegami",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Zoe Grom",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Stony Point, NY",
+     "country": "US",
+     "previous_school": "North Rockland",
+     "class_raw": "So."
+    },
+    {
+     "name": "Kylie Hague",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Vineland, NJ",
+     "country": "US",
+     "previous_school": "Vineland",
+     "class_raw": "So."
+    },
+    {
+     "name": "Mia Kaczmarski",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Seaville, NJ",
+     "country": "US",
+     "previous_school": "Ocean City",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alanna Lloyd",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Cape May Court House, NJ",
+     "country": "US",
+     "previous_school": "Middle Twp.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sami Matey",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Manahawkin, NJ",
+     "country": "US",
+     "previous_school": "Liberty University Online Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sophia Mazowski",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Vineland, NJ",
+     "country": "US",
+     "previous_school": "Vineland",
+     "class_raw": "So."
+    },
+    {
+     "name": "Maria Papadaniil",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Vineland, NJ",
+     "country": "US",
+     "previous_school": "Cumberland County Tech",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Bruce Chelucci",
+     "title": "Head Women's Golf Coach",
+     "email": "cheluccb@stockton.edu",
+     "phone": "609-703-4658",
+     "source_url": "https://stocktonathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://stocktonathletics.com/staff-directory",
+      "phone": "https://stocktonathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Ava Kinkler",
+     "title": "Assistant Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://stocktonathletics.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Rodger Gottlieb",
+     "title": "Assistant Women's Golf Coach",
+     "email": "gottlie2@stockton.edu",
+     "phone": null,
+     "source_url": "https://stocktonathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://stocktonathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Michael Newell",
+     "title": "Assistant Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://stocktonathletics.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://stocktonathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://stocktonathletics.com/",
+ "requests": [
+  {
+   "url": "https://stocktonathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://stocktonathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://stocktonathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

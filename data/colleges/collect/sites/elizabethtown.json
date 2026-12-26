@@ -1,0 +1,120 @@
+{
+ "slug": "elizabethtown",
+ "athletics_url": "https://etownbluejays.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://etownbluejays.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://etownbluejays.com/sports/womens-golf/roster",
+   "roster_source_url": "https://etownbluejays.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Zoey Gerry",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Marlton, NJ",
+     "country": "US",
+     "previous_school": "Cherokee",
+     "class_raw": "Fr.",
+     "major": "Biochemistry/Molecular Biology (Pre-Med)"
+    },
+    {
+     "name": "Alayna Kichman",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "Newport, Pa.",
+     "country": "US",
+     "previous_school": "Newport",
+     "class_raw": "Gr.",
+     "major": "Occupational Therapy"
+    },
+    {
+     "name": "Emma Leo",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Mechanicsburg, Pa.",
+     "country": "US",
+     "previous_school": "Cumberland Valley",
+     "class_raw": "So.",
+     "major": "Occupational Therapy"
+    },
+    {
+     "name": "Karsyn Peifer",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Etters, Pa.",
+     "country": "US",
+     "previous_school": "Red Land",
+     "class_raw": "So.",
+     "major": "Biology/Pre-PA"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Craig Bradley",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "bradleyc@etown.edu",
+     "phone": "717-361-1593",
+     "source_url": "https://etownbluejays.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://etownbluejays.com/staff-directory",
+      "phone": "https://etownbluejays.com/staff-directory"
+     }
+    },
+    {
+     "name": "Doug Erney",
+     "title": "Assistant Men's & Women's Golf Coach",
+     "email": "erney@etown.edu",
+     "phone": null,
+     "source_url": "https://etownbluejays.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://etownbluejays.com/staff-directory"
+     }
+    },
+    {
+     "name": "Scott Yeakle",
+     "title": "Assistant Men's and Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://etownbluejays.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Chris Kilduff",
+     "title": "Assistant Men's and Women's Golf Coach",
+     "email": "kilduffc@etown.edu",
+     "phone": null,
+     "source_url": "https://etownbluejays.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://etownbluejays.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://etownbluejays.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://etownbluejays.com/splash.aspx?id=splash_16",
+ "requests": [
+  {
+   "url": "https://etownbluejays.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://etownbluejays.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://etownbluejays.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

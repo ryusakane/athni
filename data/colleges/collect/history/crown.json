@@ -1,0 +1,122 @@
+{
+ "slug": "crown",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://athletics.crown.edu/sports/mens-golf",
+   "seasons": {}
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://athletics.crown.edu/sports/womens-golf",
+   "seasons": {}
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://athletics.crown.edu/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/golf/roster/2026",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/2025-26",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/season/2025-26",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/season/2025",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/golf/roster/2025",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/season/2024",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/golf/roster/2024",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/mens-golf/roster/season/2023",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/2026",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/season/2025-26",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/season/2025",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/2025",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/season/2024",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/2024",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.crown.edu/sports/womens-golf/roster/season/2023",
+   "status": 200
+  }
+ ]
+}

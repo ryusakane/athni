@@ -1,0 +1,115 @@
+{
+ "slug": "edward-waters",
+ "athletics_url": "https://www.ewctigerpride.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://ewutigerpride.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ewutigerpride.com/sports/womens-golf/roster",
+   "roster_source_url": "https://ewutigerpride.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Emily Acosta",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Jacksonville, Fla.",
+     "country": "US",
+     "previous_school": "Oakleaf HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Juliane Borlongan",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cagayan De Oro, Philippines",
+     "country": "PH",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Micah Castillo",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Houston, Texas",
+     "country": "US",
+     "previous_school": "Paetow HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Audrina Garcia",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Houston, Texas",
+     "country": "US",
+     "previous_school": "Summer Creek HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jenna Leonard",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Jacksonville, Fla.",
+     "country": "US",
+     "previous_school": "Mandarin HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Bryanna Pearson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Miami, Fla.",
+     "country": "US",
+     "previous_school": "Carol City HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jackie Yanez",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Little Rock, Ark.",
+     "country": "US",
+     "previous_school": "Little Rock Central HS",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Ben Jones",
+     "title": "Head Women's Golf Coach",
+     "email": "b.jones12@ew.edu",
+     "phone": null,
+     "source_url": "https://ewutigerpride.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://ewutigerpride.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://ewutigerpride.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://ewutigerpride.com",
+ "requests": [
+  {
+   "url": "https://ewutigerpride.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ewutigerpride.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ewutigerpride.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

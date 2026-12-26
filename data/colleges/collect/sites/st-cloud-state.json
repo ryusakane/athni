@@ -1,0 +1,102 @@
+{
+ "slug": "st-cloud-state",
+ "athletics_url": "https://scsuhuskies.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": null,
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://scsuhuskies.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://scsuhuskies.com/sports/womens-golf/roster",
+   "roster_source_url": "https://scsuhuskies.com/sports/womens-golf/roster",
+   "roster_season": null,
+   "parser": "table",
+   "roster": [
+    {
+     "name": "Emma Forsberg",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Buffalo, MN",
+     "country": "US",
+     "previous_school": "Buffalo Senior High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alexa Oliver",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Braham, MN",
+     "country": "US",
+     "previous_school": "Cambridge-Isanti High School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Emma Ryan",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "St. Joseph, Minn.",
+     "country": "US",
+     "previous_school": "ROCORI",
+     "class_raw": "So."
+    },
+    {
+     "name": "Alyssa Scherping",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Freeport, MN",
+     "country": "US",
+     "previous_school": "Melrose Area High School",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Trey Fessler",
+     "title": "Golf Head Coach",
+     "email": "trey.fessler@stcloudstate.edu",
+     "phone": null,
+     "source_url": "https://scsuhuskies.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Nick Hamer",
+     "title": "Assistant Golf Coach",
+     "email": "nick.hamer@stcloudstate.edu",
+     "phone": null,
+     "source_url": "https://scsuhuskies.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://scsuhuskies.com/",
+ "requests": [
+  {
+   "url": "https://scsuhuskies.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://scsuhuskies.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://scsuhuskies.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

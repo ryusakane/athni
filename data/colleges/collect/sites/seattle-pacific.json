@@ -1,0 +1,135 @@
+{
+ "slug": "seattle-pacific",
+ "athletics_url": "https://spufalcons.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://spufalcons.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/spuwgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://spufalcons.com/sports/womens-golf/roster",
+   "roster_source_url": "https://spufalcons.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Natalie Eklund",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Chehalis, WA",
+     "country": "US",
+     "previous_school": "W.F. West High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Zoe Garcia",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bend, OR",
+     "country": "US",
+     "previous_school": "Summit High School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Stella Johnson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Tacoma, WA",
+     "country": "US",
+     "previous_school": "Stadium High School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Alle Klemkow",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Buckley, WA",
+     "country": "US",
+     "previous_school": "White River High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Lauren Lee",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Bellevue, WA",
+     "country": "US",
+     "previous_school": "Bellevue High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Anika Schau",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Normandy Park, WA",
+     "country": "US",
+     "previous_school": "Kennedy Catholic High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Julie Wang",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Chengdu, China",
+     "country": "CN",
+     "previous_school": "Tri-City Christian School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Emma Worgum",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "La Connor, WA",
+     "country": "US",
+     "previous_school": "La Connor High School",
+     "class_raw": "Gr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tyler Copp",
+     "title": "Women's Golf Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://spufalcons.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Annie Yang",
+     "title": "Women's Golf Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://spufalcons.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Isaac Bianchini",
+     "title": "Women's Golf Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://spufalcons.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://spufalcons.com/",
+ "requests": [
+  {
+   "url": "https://spufalcons.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://spufalcons.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://spufalcons.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

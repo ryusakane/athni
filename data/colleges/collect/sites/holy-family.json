@@ -1,0 +1,117 @@
+{
+ "slug": "holy-family",
+ "athletics_url": "https://athletics.holyfamily.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://athletics.holyfamily.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.holyfamily.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://athletics.holyfamily.edu/sports/mens-golf/roster",
+   "roster_season": "2012-13",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Jonathan Burns",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Philadelphia, Pa.",
+     "country": "US",
+     "previous_school": "Archbishop Ryan",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Daniel Costello",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Richboro, Pa.",
+     "country": "US",
+     "previous_school": "Council Rock North",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Matthew DiNardo",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "William Loughlin",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Philadelphia, Pa.",
+     "country": "US",
+     "previous_school": "Father Judge",
+     "class_raw": "So."
+    },
+    {
+     "name": "Robert Moratti",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Fairless Hills, Pa.",
+     "country": "US",
+     "previous_school": "Pennsbury",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Charles Prendergast",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Philadelphia, Pa.",
+     "country": "US",
+     "previous_school": "Father Judge",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mike Sulpizio",
+     "title": "Head Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://athletics.holyfamily.edu/sports/mens-golf/roster"
+    },
+    {
+     "name": "Edward Webster",
+     "title": "Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://athletics.holyfamily.edu/sports/mens-golf/roster"
+    },
+    {
+     "name": "Dennis Ondrejka",
+     "title": "Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://athletics.holyfamily.edu/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://athletics.holyfamily.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.holyfamily.edu/",
+ "requests": [
+  {
+   "url": "https://athletics.holyfamily.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.holyfamily.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.holyfamily.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

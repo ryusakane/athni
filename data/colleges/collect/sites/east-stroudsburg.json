@@ -1,0 +1,116 @@
+{
+ "slug": "east-stroudsburg",
+ "athletics_url": "https://esuwarriors.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://esuwarriors.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://esuwarriors.com/sports/womens-golf/roster",
+   "roster_source_url": "https://esuwarriors.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Abby Beyer",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Dallas, Pa.",
+     "country": "US",
+     "previous_school": "Lake Lehman",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Samantha Boger",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Berlin, Md.",
+     "country": "US",
+     "previous_school": "Stephen Decatur",
+     "class_raw": "So."
+    },
+    {
+     "name": "Maya Flicker",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Wilmington, Del.",
+     "country": "US",
+     "previous_school": "Brandywine",
+     "class_raw": "So."
+    },
+    {
+     "name": "Marissa Goodman",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Suffern, N.Y.",
+     "country": "US",
+     "previous_school": "Suffern",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Madison Matteo",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hazleton, Pa.",
+     "country": "US",
+     "previous_school": "Hazleton Area",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Brooke Pawelski",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Scranton, Pa.",
+     "country": "US",
+     "previous_school": "Holy Cross",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Mariana Walker",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Richboro, Pa.",
+     "country": "US",
+     "previous_school": "Council Rock North",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Al McCormick",
+     "title": "Head Coach",
+     "email": "amccormick@esu.edu",
+     "phone": "(570) 422-3901",
+     "source_url": "https://esuwarriors.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://esuwarriors.com/staff-directory",
+      "phone": "https://esuwarriors.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://esuwarriors.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://esuwarriors.com/",
+ "requests": [
+  {
+   "url": "https://esuwarriors.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://esuwarriors.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://esuwarriors.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

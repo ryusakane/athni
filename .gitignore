@@ -20,6 +20,9 @@
 # production
 /build
 
+# written by scripts/split-colleges.mjs before each build
+/public/college-data/
+
 # misc
 .DS_Store
 *.pem

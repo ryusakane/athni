@@ -1,0 +1,119 @@
+{
+ "slug": "union-ny",
+ "athletics_url": "https://unionathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://unionathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/unioncollegegolf",
+   "x_url": "https://x.com/uniongolf",
+   "facebook_url": "https://www.facebook.com/UnionWGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://unionathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://unionathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Carinna Anastasio",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Shelton, Conn.",
+     "country": "US",
+     "previous_school": "Shelton",
+     "class_raw": "Jr.",
+     "major": "Neuroscience"
+    },
+    {
+     "name": "Emma Doherty",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Suffern, N.Y.",
+     "country": "US",
+     "previous_school": "Suffern",
+     "class_raw": "So.",
+     "major": "Liberal Arts"
+    },
+    {
+     "name": "Iyene Essien",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Yonkers, N.Y.",
+     "country": "US",
+     "previous_school": "The Taft School",
+     "class_raw": "Jr.",
+     "major": "Electrical Engineering"
+    },
+    {
+     "name": "Claire Giletta",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Wyckoff, N.J.",
+     "country": "US",
+     "previous_school": "Indian Hills",
+     "class_raw": "So.",
+     "major": "Biochemistry"
+    },
+    {
+     "name": "Ella Golas",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Manchester, Conn.",
+     "country": "US",
+     "previous_school": "Manchester",
+     "class_raw": "Jr.",
+     "major": "Biology"
+    },
+    {
+     "name": "Casey Mack",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Manhasset, N.Y.",
+     "country": "US",
+     "previous_school": "Manhasset",
+     "class_raw": "Fy.",
+     "major": "Economics and Political Science"
+    },
+    {
+     "name": "NaNa Simpson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Cambridge, Mass.",
+     "country": "US",
+     "previous_school": "Chapel Hill-Chauncey Hall School",
+     "class_raw": "Fy.",
+     "major": "Civil Engineering"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Sam Schuffenecker",
+     "title": "Head Women's Golf Coach",
+     "email": "schuffes@union.edu",
+     "phone": null,
+     "source_url": "https://unionathletics.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://unionathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://unionathletics.com/",
+ "requests": [
+  {
+   "url": "https://unionathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://unionathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://unionathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

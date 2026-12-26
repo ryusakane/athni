@@ -1,0 +1,137 @@
+{
+ "slug": "angelo-state",
+ "athletics_url": "https://angelosports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://angelosports.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://angelosports.com/sports/golf/roster",
+   "roster_source_url": "https://angelosports.com/sports/golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Addison Barber",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Houston, Texas",
+     "country": "US",
+     "previous_school": "Oak Ridge HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ainsley Burns",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mason, Texas",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Emma Cook",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Spring, Texas",
+     "country": "US",
+     "previous_school": "St. Thomas",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Ava Key",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Caddo Mills, Texas",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Kelsey Kline",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Keller, Texas",
+     "country": "US",
+     "previous_school": "Keller HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Kara Knight",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lubbock, Texas",
+     "country": "US",
+     "previous_school": "Frenship HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Brinley Patterson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cameron, Texas",
+     "country": "US",
+     "previous_school": "East Texas Baptist",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Bao Nghi \"Maia\" Than",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Danang, Vietnam",
+     "country": "VN",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Caitlin Vanderkruk",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Brisbane, Queensland, Australia",
+     "country": "AU",
+     "previous_school": "Kelvin Grove State College",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Barb Odale",
+     "title": "Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://angelosports.com/sports/golf/roster"
+    },
+    {
+     "name": "Valentina Nunez Butzonitch",
+     "title": "Graduate Assistant",
+     "email": null,
+     "phone": null,
+     "source_url": "https://angelosports.com/sports/golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://angelosports.com/",
+ "requests": [
+  {
+   "url": "https://angelosports.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://angelosports.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://angelosports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

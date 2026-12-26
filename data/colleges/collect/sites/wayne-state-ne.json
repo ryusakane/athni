@@ -1,0 +1,125 @@
+{
+ "slug": "wayne-state-ne",
+ "athletics_url": "https://wscwildcats.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://wscwildcats.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/waynestgolf",
+   "x_url": "https://x.com/WayneStateGolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://wscwildcats.com/sports/womens-golf/roster",
+   "roster_source_url": "https://wscwildcats.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Annabelle Bang",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Elkhorn, Neb.",
+     "country": "US",
+     "previous_school": "Elkhorn HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Molly Goc",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Columbus, Neb.",
+     "country": "US",
+     "previous_school": "Columbus HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Camryn Johnson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Berwyn, Neb.",
+     "country": "US",
+     "previous_school": "Broken Bow HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Hailey Kenkel",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Grand Island, Neb.",
+     "country": "US",
+     "previous_school": "Grand Island Senior HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Erica Lee",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Omaha, Neb.",
+     "country": "US",
+     "previous_school": "Millard North HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Bella Michels",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Sheldon, Iowa",
+     "country": "US",
+     "previous_school": "Sheldon HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Taylor Rasmussen",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Clarinda, Iowa",
+     "country": "US",
+     "previous_school": "Clarinda HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Gaia Stancikova",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Castel San Pietro Terme, Italy",
+     "country": "IT",
+     "previous_school": "Licco Scientifico Malpighi Visitandine HS",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Nick Swaney",
+     "title": "Head Women's Golf Coach",
+     "email": "niswan01@wsc.edu",
+     "phone": "402-375-7108",
+     "source_url": "https://wscwildcats.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://wscwildcats.com/staff-directory",
+      "phone": "https://wscwildcats.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://wscwildcats.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://wscwildcats.com/",
+ "requests": [
+  {
+   "url": "https://wscwildcats.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://wscwildcats.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://wscwildcats.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "slug": "texas-am-kingsville",
+ "athletics_url": "https://javelinaathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://javelinaathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": "https://x.com/JavelinaGolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://javelinaathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://javelinaathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Diana Alvarado",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cuenca, Ecuador",
+     "country": "EC",
+     "previous_school": "Barton CC",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Zoe Dean",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Schertz, Texas",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Viviana Farias",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Corpus Christi, Texas",
+     "country": "US",
+     "previous_school": "South Arkansas University",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Amelie Marling",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Amabely Rodriguez",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mission, TX",
+     "country": "US",
+     "previous_school": "Mission Veterans Memorial HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Mekdes Rozas",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Llanes, Spain",
+     "country": "ES",
+     "previous_school": "Arkansas-Monticello",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Troy Lopez",
+     "title": "Head Coach",
+     "email": "troy.lopez@tamuk.edu",
+     "phone": null,
+     "source_url": "https://javelinaathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://javelinaathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Alejandra Escobar",
+     "title": "Graduate Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://javelinaathletics.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://javelinaathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://javelinaathletics.com/",
+ "requests": [
+  {
+   "url": "https://javelinaathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://javelinaathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://javelinaathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

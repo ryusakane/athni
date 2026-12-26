@@ -1,0 +1,174 @@
+{
+ "slug": "wisconsin-platteville",
+ "athletics_url": "https://letsgopioneers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://letsgopioneers.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/uwplattevillegolf",
+   "x_url": null,
+   "facebook_url": "https://www.facebook.com/uwplattevillegolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [
+    {
+     "name": "Dirk Willis",
+     "title": "Head Golf Coach",
+     "email": "willisdi@uwplatt.edu",
+     "phone": null,
+     "source_url": "https://letsgopioneers.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://letsgopioneers.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://letsgopioneers.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/uwplattevillegolf",
+   "x_url": "https://x.com/UWPlattWGolf",
+   "facebook_url": "https://www.facebook.com/uwplattevillegolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://letsgopioneers.com/sports/womens-golf/roster",
+   "roster_source_url": "https://letsgopioneers.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Danielle Bruecker",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Greenleaf, Wis.",
+     "country": "US",
+     "previous_school": "Wrightstown",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Alison Busler",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Chloe Chappell",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lake Geneva, Wis.",
+     "country": "US",
+     "previous_school": "Badger",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Valerie Mantia",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Samantha McDermott",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Lynell Miller",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Hannah Peterson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Buffalo Grove, Ill.",
+     "country": "US",
+     "previous_school": "Adlai E. Stevenson",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Olivia Teddy",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dirk Willis",
+     "title": "Head Golf Coach",
+     "email": "willisdi@uwplatt.edu",
+     "phone": null,
+     "source_url": "https://letsgopioneers.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://letsgopioneers.com/staff-directory"
+     }
+    },
+    {
+     "name": "Pete Reif",
+     "title": "Swing Coach",
+     "email": "reifp@uwplatt.edu",
+     "phone": null,
+     "source_url": "https://letsgopioneers.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://letsgopioneers.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://letsgopioneers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://letsgopioneers.com/",
+ "requests": [
+  {
+   "url": "https://letsgopioneers.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://letsgopioneers.com/sports/mgolf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://letsgopioneers.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://letsgopioneers.com/sports/mens-golf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://letsgopioneers.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://letsgopioneers.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://letsgopioneers.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://letsgopioneers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

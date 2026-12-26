@@ -1,0 +1,175 @@
+{
+ "slug": "pittsburgh-johnstown",
+ "athletics_url": "https://pittjohnstownathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://pittjohnstownathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/upj.golf",
+   "x_url": "https://x.com/UPJ_Golf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://pittjohnstownathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://pittjohnstownathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Dom Cerilli",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Irwin, PA",
+     "country": "US",
+     "previous_school": "Norwin",
+     "class_raw": "So."
+    },
+    {
+     "name": "Griffin Hansberry",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "McMurray, PA",
+     "country": "US",
+     "previous_school": "Peters Township",
+     "class_raw": "So."
+    },
+    {
+     "name": "Grayden Laird",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Blacksburg, VA",
+     "country": "US",
+     "previous_school": "Blacksburg",
+     "class_raw": "So."
+    },
+    {
+     "name": "Kooper Mackay",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Wolfville, Nova Scotia, Canada",
+     "country": "CA",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jack Millard",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Port Dover, Ontario, Canada",
+     "country": "CA",
+     "previous_school": "Doane (NE) University",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Toby Osborne",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Leicester, Great Britain",
+     "country": "GB",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cammie Pike",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Glasgow, Scotland",
+     "country": "GB",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "David Razinskas",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Chertsey, Great Britain",
+     "country": "GB",
+     "previous_school": "Hutchinson (KS) Community College",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Eli Ropietski",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Harvey's Lake, PA",
+     "country": "US",
+     "previous_school": "Lake-Lehman",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Lucas Smith",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Ancaster, Ontario",
+     "country": "CA",
+     "previous_school": "Ancaster",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Giovanni Vezza",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Torino, Italy",
+     "country": "IT",
+     "previous_school": "Weatherford (TX) College",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Mark Yan",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Newburgh, NY",
+     "country": "US",
+     "previous_school": "Newburgh Free Academy",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Cody Trabert",
+     "title": "Head Men's Golf Coach",
+     "email": "CJT38@pitt.edu",
+     "phone": "(814) 269-2055",
+     "source_url": "https://pittjohnstownathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://pittjohnstownathletics.com/staff-directory",
+      "phone": "https://pittjohnstownathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Chris Matava",
+     "title": "Volunteer Assistant Men's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://pittjohnstownathletics.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Brock Matava",
+     "title": "Volunteer Assistant Men's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://pittjohnstownathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://pittjohnstownathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://pittjohnstownathletics.com/",
+ "requests": [
+  {
+   "url": "https://pittjohnstownathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://pittjohnstownathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://pittjohnstownathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

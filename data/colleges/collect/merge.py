@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Write data/colleges/raw/d1/<slug>.json from schools.json + sites/<slug>.json (+ alumni/*.json, history/<slug>.json).
+"""Write data/colleges/raw/<division>/<slug>.json from the division's school list + sites/<slug>.json
+(+ alumni/*.json, history/<slug>.json). Division from ATHNI_DIVISION (d1 default, d2, d3; see division.py).
 
 Keeps hand-entered values already in a raw file (nickname, name_ja, city, extra aliases) and
 replaces collected fields. Run after schools.py and collect_sites.py:
@@ -10,15 +11,19 @@ import json
 import os
 import re
 
+import division
 import geo
 import parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RAW = os.path.join(os.path.dirname(HERE), "raw", "d1")
+RAW = os.path.join(os.path.dirname(HERE), "raw", division.DIV)
 SOCIAL = ["instagram_url", "x_url", "facebook_url", "tiktok_url", "youtube_url"]
 NCAA_NOTE = ("NCAA Directory sport-sponsorship list (men's/women's golf, Division I): used for which schools sponsor golf, "
              "conference, state and official URLs. NCAA.org terms say its content may not be reposted without consent; "
              "only these facts are used.")
+NCAACOM_NOTE = ("NCAA.com school page: used for division, conference, city/state, nickname and the official athletics site. "
+                "Which golf teams the school has comes from its athletics site. NCAA.com terms restrict reuse of its content; "
+                "only these facts are used.")
 SITE_NOTE = "Official athletics site, public roster/staff pages. Site terms not reviewed individually."
 BLOCKED_NOTE = {
     "bot-wall": "Athletics site blocks automated access (bot protection); roster, coaches and team socials not collected yet.",
@@ -26,6 +31,10 @@ BLOCKED_NOTE = {
     0: "Athletics site did not respond to our requests; roster, coaches and team socials not collected yet.",
     403: "Athletics site refused automated requests; roster, coaches and team socials not collected yet.",
 }
+# D2/D3 teams are found from the athletics site's menu, which can still list a dropped team: a team whose
+# newest roster is older than this is left out (listed by verify.py). D1 comes from the NCAA's own list.
+OLDEST_ROSTER = "2024-25"
+DROPPED = {"sonoma-state": "Sonoma State ended its athletics program in 2025"}
 UNREAD_NOTE = "Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet)."
 
 
@@ -73,12 +82,23 @@ def load_history():
     return out
 
 
+def same_person(a, b):
+    """Same name on two teams: the same player unless both list a hometown in different states/countries.
+
+    Towns alone differ too often for one person (a suburb on one roster, the city on the other)."""
+    town = lambda p: re.sub(r"[^a-z]", "", (p.get("hometown") or "").split(",")[0].lower())
+    if not (a.get("hometown") and b.get("hometown")) or town(a) == town(b):
+        return True
+    ra, rb = geo.region(a["hometown"]), geo.region(b["hometown"])
+    return ra is not None and ra == rb
+
+
 def career(person, slug, gender, history, current):
-    """Estimated end of a former player's time on the team: graduated, transferred (to another D1 team) or left."""
+    """Estimated end of a former player's time on the team: graduated, transferred (to another collected NCAA team) or left."""
     last = person["seasons"][-1]
     for other, progs in history.items():
         later = progs.get(gender, {}).get("players", {}).get(key(person["name"]))
-        if other != slug and later and later["seasons"][0] > last:
+        if other != slug and later and later["seasons"][0] > last and same_person(person, later):
             return "transferred", other
     if key(person["name"]) in current:
         return "current", None
@@ -95,7 +115,7 @@ def load(path, default=None):
 
 
 def main():
-    schools = load(os.path.join(HERE, "schools.json"))
+    schools = division.schools()
     alumni = {}
     nicknames = load(os.path.join(HERE, "alumni", "nicknames.json"), {})
     for path in glob.glob(os.path.join(HERE, "alumni", "d*.json")):
@@ -119,15 +139,16 @@ def main():
             "name_ja": old.get("name_ja"),
             "short_name": s["short_name"],
             "aliases": sorted(set(s["aliases"]) | set(old.get("aliases", [])) - {s["short_name"], s["name_en"]}),
-            "nickname": old.get("nickname") or nicknames.get(s["slug"]),
-            "division": "D1",
+            "nickname": old.get("nickname") or s.get("nickname") or nicknames.get(s["slug"]),
+            "division": division.LABEL,
             "conference": s["conference"],
-            "city": old.get("city"),
+            "city": old.get("city") or s.get("city"),
             "state": s["state"],
-            "website_url": s["website_url"],
+            "website_url": s.get("website_url") or old.get("website_url"),
             "athletics_url": (site.get("athletics_url_final") or s["athletics_url"] or "").rstrip("/") or None,
             "programs": [],
-            "sources": [{"url": u, "reuse_status": "unknown", "note": NCAA_NOTE} for u in sorted(set(s["sources"]))],
+            "sources": [{"url": u, "reuse_status": "unknown", "note": NCAA_NOTE if "web3.ncaa.org" in u else NCAACOM_NOTE}
+                        for u in sorted(set(s["sources"]))],
         }
         status = site.get("home_status")
         old_progs = {p["gender"]: p for p in old.get("programs", [])}
@@ -135,18 +156,27 @@ def main():
         used = set()
         for g in s["genders"]:
             sp = site_progs.get(g, {})
+            if division.DIV != "d1" and (s["slug"] in DROPPED or (sp.get("roster_season") or "9") < OLDEST_ROSTER):
+                print("skip (no current team):", s["slug"], g, DROPPED.get(s["slug"]) or sp.get("roster_season"))
+                continue
             op = old_progs.get(g, {})
             prog = {"gender": g}
             for k in ["golf_url", "roster_url", "coaches_url", *SOCIAL, "roster_season", "roster_source_url", "collected_at"]:
                 prog[k] = sp.get(k) if sp.get(k) is not None else op.get(k)
+            m = re.fullmatch(r"(20\d\d)-20", prog["roster_season"] or "")
+            if m and m.group(1) != "2019":  # "2026-2027" once read as "2026-20"
+                prog["roster_season"] = f"{m.group(1)}-{int(m.group(1)[2:]) + 1:02d}"
             roster = sp.get("roster") or op.get("roster") or []
+            seen = set()
             prog["roster"] = [{k: r.get(k) for k in ["name", "class_year", "redshirt", "hometown", "country", "previous_school", "major", "profile_url"]}
-                              for r in roster]
+                              for r in roster if not (key(r["name"]) in seen or seen.add(key(r["name"])))]
             coaches = sp.get("coaches") or op.get("coaches") or []
             prog["coaches"] = []
             for c in coaches:
                 c = {k: c.get(k) for k in ["name", "title", "email", "phone", "source_url", "profile_url"]}
                 c["title"] = re.sub(r"\s*<br\s*/?>\s*", " / ", c["title"]) if c["title"] else None
+                if c["email"]:
+                    c["email"] = re.sub(r",(edu|com|org|net)$", r".\1", c["email"].strip())  # "name@school,edu" typo on the source
                 if c["title"] and not parse.is_coach(c["title"], "coach"):
                     continue
                 prog["coaches"].append(c)
@@ -199,6 +229,13 @@ def main():
                 if a.get("source_url"):
                     used.add(a["source_url"])
             rec["programs"].append(prog)
+        progs = {p["gender"]: p for p in rec["programs"]}
+        if len(progs) == 2 and progs["male"].get("roster_source_url") and \
+                progs["male"]["roster_source_url"] == progs["female"].get("roster_source_url"):
+            # one roster page for both (a mixed team listed once): keep it on one team only
+            f = progs["female"]
+            f.update(roster=[], coaches=[], former_players=[], past_coaches=[], roster_source_url=None, roster_url=None,
+                     roster_season=None, collection_note=UNREAD_NOTE)
         for u in sorted(used):
             if "wikipedia.org" in u:
                 rec["sources"].append({"url": u, "reuse_status": "ok", "note": "Wikipedia, CC BY-SA 4.0 (attribution required)"})
@@ -207,6 +244,10 @@ def main():
         for src in old.get("sources", []):
             if not any(x["url"] == src["url"] for x in rec["sources"]):
                 rec["sources"].append(src)
+        if not rec["programs"]:
+            if os.path.exists(path):
+                os.remove(path)
+            continue
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(rec, fh, ensure_ascii=False, indent=1)
             fh.write("\n")

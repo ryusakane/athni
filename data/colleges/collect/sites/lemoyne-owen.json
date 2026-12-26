@@ -1,0 +1,162 @@
+{
+ "slug": "lemoyne-owen",
+ "athletics_url": "https://athletics.loc.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://athletics.loc.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/locgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.loc.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://athletics.loc.edu/sports/mens-golf/roster",
+   "roster_season": "2025-26",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Ryan Broderick",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Dundalk, Ontario, Canada",
+     "country": "CA",
+     "previous_school": "Grey Highlands Secondary School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Carter Burgin",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Memphis, TN",
+     "country": "US",
+     "previous_school": "Bowie Reading and Learning",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ryan Darland",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Wesley Chapel, FL",
+     "country": "US",
+     "previous_school": "Wiregrass Ranch H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "William Ferguson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Jonesboro, AR",
+     "country": "US",
+     "previous_school": "Westside Consolidated H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Felipe Guido",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Buenos Aires, Argentina",
+     "country": "AR",
+     "previous_school": "Benito Quinquela Martin",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Corey Hairston",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Detroit, MI",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Zion Hall",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Montgomery, AL",
+     "country": "US",
+     "previous_school": "Valiant Cross Academy H.S.",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Maximus Knight",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Wesley Chapel, FL",
+     "country": "US",
+     "previous_school": "Cypress Creek Middle H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Joao \"Lucky\" Skolnik",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Camaçari, Brazil",
+     "country": "BR",
+     "previous_school": "Frostproof Middle-Senior H.S.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Albert Svane Laursen",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Copenhagen, Denmark",
+     "country": "DK",
+     "previous_school": "Niels Brock Business School, JTP",
+     "class_raw": "So."
+    },
+    {
+     "name": "Dalton Wilkes",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Tampa, FL",
+     "country": "US",
+     "previous_school": "Cypress Creek H.S.",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dominique Worthen",
+     "title": "Head Men's Golf Coach",
+     "email": "dominique_worthen@loc.edu",
+     "phone": "(901) 810-3293",
+     "source_url": "https://athletics.loc.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.loc.edu/staff-directory",
+      "phone": "https://athletics.loc.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Jerry Brooks",
+     "title": "Assistant Men's Golf Coach",
+     "email": "jerry_brooks@loc.edu",
+     "phone": null,
+     "source_url": "https://athletics.loc.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.loc.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://athletics.loc.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.loc.edu/",
+ "requests": [
+  {
+   "url": "https://athletics.loc.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.loc.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.loc.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

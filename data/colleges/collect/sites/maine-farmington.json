@@ -1,0 +1,192 @@
+{
+ "slug": "maine-farmington",
+ "athletics_url": "https://athletics.umf.maine.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://goumfbeavers.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/umf_golf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://goumfbeavers.com/sports/golf/roster",
+   "roster_source_url": "https://goumfbeavers.com/sports/golf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Armando Absalom",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Columbia, ME",
+     "country": "US",
+     "previous_school": "Narraguagus",
+     "class_raw": "So.",
+     "major": "Community and Public Health"
+    },
+    {
+     "name": "Landon Arthers",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Lincoln, ME",
+     "country": "US",
+     "previous_school": "Mattanawcook Academy",
+     "class_raw": "Fr.",
+     "major": "Undeclared"
+    },
+    {
+     "name": "Trent Beaudoin",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Farmington, ME",
+     "country": "US",
+     "previous_school": "Mt. Blue",
+     "class_raw": "Jr.",
+     "major": "Business Administration"
+    },
+    {
+     "name": "Sam Binette",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "South Paris, ME",
+     "country": "US",
+     "previous_school": "Oxford Hills",
+     "class_raw": "Fr.",
+     "major": "Secondary Education - History"
+    },
+    {
+     "name": "Jackson Forrest",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Portland, ME",
+     "country": "US",
+     "previous_school": "Deering",
+     "class_raw": "Jr.",
+     "major": "Elementary Education"
+    },
+    {
+     "name": "Owen Harper",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Mattascontis, ME",
+     "country": "US",
+     "previous_school": "Mattanawcook Academy",
+     "class_raw": "So.",
+     "major": "Business Administration"
+    },
+    {
+     "name": "Caleb Harvey",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bath, ME",
+     "country": "US",
+     "previous_school": "Morse",
+     "class_raw": "So.",
+     "major": "Early Childhood Education"
+    },
+    {
+     "name": "Kaleb Hussey",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Topsham, ME",
+     "country": "US",
+     "previous_school": "Mt. Ararat",
+     "class_raw": "So.",
+     "major": "Business Administration"
+    },
+    {
+     "name": "Kyle Ingalls",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Bowdoin, ME",
+     "country": "US",
+     "previous_school": "Mt. Ararat",
+     "class_raw": "Jr.",
+     "major": "ORBA"
+    },
+    {
+     "name": "Andrew Oliver",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Lincoln, ME",
+     "country": "US",
+     "previous_school": "Mattanawcook Academy",
+     "class_raw": "Fr.",
+     "major": "Undeclared"
+    },
+    {
+     "name": "Chase Raven",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Hudson, WI",
+     "country": "US",
+     "previous_school": "Hudson",
+     "class_raw": "Sr.",
+     "major": "Business Psychology"
+    },
+    {
+     "name": "Gage Suitter",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bath, ME",
+     "country": "US",
+     "previous_school": "Morse",
+     "class_raw": "So.",
+     "major": "Elementary Education"
+    },
+    {
+     "name": "Joseph Wellman-Clouse",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Mount Desert Island, ME",
+     "country": "US",
+     "previous_school": "MDI",
+     "class_raw": "Jr.",
+     "major": "Business Psychology"
+    },
+    {
+     "name": "Ben Wrigley",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Farmington, ME",
+     "country": "US",
+     "previous_school": "Mt. Blue",
+     "class_raw": "Fr.",
+     "major": "Undeclared"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Roger Adams",
+     "title": "Head Golf Coach",
+     "email": "roger.adams@maine.edu",
+     "phone": null,
+     "source_url": "https://goumfbeavers.com/sports/golf/roster",
+     "field_sources": {
+      "email": "https://goumfbeavers.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://goumfbeavers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://goumfbeavers.com/",
+ "requests": [
+  {
+   "url": "https://goumfbeavers.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://goumfbeavers.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://goumfbeavers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

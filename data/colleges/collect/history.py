@@ -9,7 +9,7 @@ other pages must have the season in their final URL and not name a different one
 Each player keeps name, class, hometown, previous school, major (when listed) and profile link.
 Writes history/<slug>.json.
 
-Run: python3 data/colleges/collect/history.py [slug ...]   (no args = all schools)
+Run: [ATHNI_DIVISION=d2] python3 data/colleges/collect/history.py [slug ...]   (no args = all schools of the division)
 Env: ATHNI_WORKERS (parallel hosts, default 8), ATHNI_SEASONS (e.g. "2016-2025", first-last start years).
 """
 import concurrent.futures as cf
@@ -21,6 +21,7 @@ import re
 import sys
 from urllib.parse import urljoin, urlsplit
 
+import division
 import fetch
 import parse
 import profiles
@@ -137,7 +138,8 @@ def collect(path):
 
 
 def main():
-    paths = sorted(glob.glob(os.path.join(HERE, "sites", "*.json")))
+    mine = {s["slug"] for s in division.schools()}
+    paths = sorted(p for p in glob.glob(os.path.join(HERE, "sites", "*.json")) if os.path.basename(p)[:-5] in mine)
     if len(sys.argv) > 1:
         paths = [p for p in paths if os.path.basename(p)[:-5] in sys.argv[1:]]
     with cf.ThreadPoolExecutor(int(os.environ.get("ATHNI_WORKERS", "8"))) as ex:
