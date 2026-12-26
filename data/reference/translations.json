@@ -4768,6 +4768,18 @@
   {
    "id_pattern": "^hga-open-",
    "name_en": "{year} Hokkaido Open Golf Championship"
+  },
+  {
+   "id_pattern": "^hyogo-gu-junior-",
+   "name_en": "{year} Hyogo Junior Golf Championship, High School {category}"
+  },
+  {
+   "id_pattern": "^hyogo-gu-amateur-.*-junior-prelim",
+   "name_en": "{year} Hyogo Amateur Golf Championship Qualifier, Junior {category}"
+  },
+  {
+   "id_pattern": "^hyogo-gu-amateur-.*-junior-final",
+   "name_en": "{year} Hyogo Amateur Golf Championship Final, Junior {category}"
   }
  ],
  "players": {},
