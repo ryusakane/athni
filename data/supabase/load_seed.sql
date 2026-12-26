@@ -18,6 +18,10 @@ do $$
 declare
   refs int;
 begin
+  -- seed が読めていない (取得失敗・status 200 の行なし) まま流すと全部消えるので、先に止める。
+  if (select coalesce(sum(jsonb_array_length(j->'players')), 0) from seed_src) = 0 then
+    raise exception 'seed_src has no players: fetch seed.json again before loading';
+  end if;
   select count(*) into refs from (
     select player_id from player_claims
     union all select player_id from coach_saved_players
