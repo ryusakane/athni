@@ -11,6 +11,7 @@ import type {
   PlayerClaim,
   StudentDocument,
   StudentProfile,
+  StudentVideo,
   TargetCollege,
   TestScore,
 } from "@/lib/supabase/account-types";
@@ -24,6 +25,7 @@ type Inputs = {
   targets: TargetCollege[];
   claims: PlayerClaim[];
   docs: StudentDocument[];
+  videos: StudentVideo[];
 };
 
 
@@ -35,7 +37,7 @@ const stepLinks: Partial<Record<StepKey, { section: SectionId; docs?: DocumentKi
   results: { section: "golf" },
   ncaa: { section: "academics" },
   profile: { section: "profile" },
-  video: { section: "golf" },
+  video: { section: "videos" },
   list: { section: "targets" },
   contact: { section: "targets" },
   visits: { section: "targets" },
@@ -52,7 +54,7 @@ const englishTests: TestScore["test"][] = ["toefl_ibt", "ielts", "duolingo", "ei
 const admissionTests: TestScore["test"][] = ["sat", "act"];
 
 // What the student has already entered for a step, as short "label: value" lines.
-function entered(key: StepKey, { student, tests, targets, claims }: Inputs, lang: Locale): string[] {
+function entered(key: StepKey, { student, tests, targets, claims, videos }: Inputs, lang: Locale): string[] {
   const t = getAccountDictionary(lang);
   const s = t.student;
   const r = getRoadmapDictionary(lang);
@@ -94,7 +96,9 @@ function entered(key: StepKey, { student, tests, targets, claims }: Inputs, lang
       line(s.nameEn, student.name_en),
       line(t.signup.graduationYear, student.graduation_year),
     ],
-    video: [line(s.video, student.video_url)],
+    video: videos.length
+      ? videos.map((v) => `${t.videos.kinds[v.kind]}: ${v.url}`)
+      : [line(s.video, student.video_url)],
     list: targetLines(),
     contact: targetLines(),
     visits: targetLines(),
@@ -114,7 +118,7 @@ const reached = (targets: TargetCollege[], statuses: TargetCollege["status"][]) 
   targets.some((t) => statuses.includes(t.status));
 
 // Steps the profile data already shows as done.
-function autoDone({ student, tests, targets, claims }: Inputs): Partial<Record<StepKey, boolean>> {
+function autoDone({ student, tests, targets, claims, videos }: Inputs): Partial<Record<StepKey, boolean>> {
   const has = (...names: TestScore["test"][]) => tests.some((t) => names.includes(t.test));
   return {
     goal: student.entry_year != null && student.target_divisions.length > 0,
@@ -127,7 +131,7 @@ function autoDone({ student, tests, targets, claims }: Inputs): Partial<Record<S
       Boolean(student.name_en) &&
       student.graduation_year != null &&
       student.scoring_average != null,
-    video: Boolean(student.video_url),
+    video: videos.length > 0 || Boolean(student.video_url),
     list: targets.filter((t) => t.status !== "dropped").length >= 5,
     contact: reached(targets, ["contacted", "applied", "offer", "committed"]),
     tests: has("sat", "act"),
