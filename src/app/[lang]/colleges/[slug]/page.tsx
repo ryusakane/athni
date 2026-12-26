@@ -10,6 +10,8 @@ import {
   collegeSlugs,
   focusPlayersSince2016,
   getCollege,
+  INTERNATIONAL_CAP,
+  internationalSummary,
   listColleges,
   rankingSeason,
   rosterSummary,
@@ -253,6 +255,7 @@ function ProgramSection({
               <Stat label={t.japanese} value={summary.japanese.length} />
               <Stat label={t.japaneseSince2016} value={focusPlayersSince2016(program)} />
             </dl>
+            <InternationalBlock lang={lang} program={program} />
             <div className="mt-4 overflow-x-auto">
               <table className="w-full text-sm">
                 <thead className="border-b border-black/10 text-left text-foreground/60 dark:border-white/10">
@@ -418,5 +421,62 @@ function ProgramSection({
         </div>
       )}
     </section>
+  );
+}
+
+const INTL_SOURCE_URL = "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained";
+
+function InternationalBlock({ lang, program }: { lang: "en" | "ja"; program: Program }) {
+  const t = getDictionary(lang).college.intl;
+  const s = internationalSummary(program);
+  const names = new Intl.DisplayNames([lang], { type: "region" });
+  const pct = (x: number) => `${(x * 100).toFixed(1)}%`;
+  return (
+    <div data-international className="mt-6 rounded-md border border-black/10 p-4 dark:border-white/10">
+      <h4 className="font-semibold">{t.title}</h4>
+      <dl className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div>
+          <dt className="text-xs text-foreground/60">{t.share}</dt>
+          <dd className="text-2xl font-semibold tabular-nums">{s.share == null ? "—" : pct(s.share)}</dd>
+          <dd className="text-xs text-foreground/60">{t.players(s.international, s.total)}</dd>
+        </div>
+        <div>
+          <dt className="text-xs text-foreground/60">{t.cap(INTERNATIONAL_CAP.fromSeason)}</dt>
+          <dd className="text-2xl font-semibold tabular-nums">{t.capValue(s.cap, s.total)}</dd>
+          <dd className={`text-xs ${s.overCap ? "font-medium text-red-600 dark:text-red-400" : "text-foreground/60"}`}>
+            {s.overCap ? t.over(s.overCap) : t.within}
+          </dd>
+        </div>
+      </dl>
+      {s.byCountry.length === 0 ? (
+        <p className="mt-3 text-sm text-foreground/60">{t.none}</p>
+      ) : (
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead className="border-b border-black/10 text-left text-foreground/60 dark:border-white/10">
+              <tr>
+                <th className={th}>{t.byCountry}</th>
+                <th className={thNum}>{t.count}</th>
+                <th className={thNum}>{t.ofRoster}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {s.byCountry.map((c) => (
+                <tr key={c.country} className="border-b border-black/5 dark:border-white/5">
+                  <td className={td}>{names.of(c.country) ?? c.country}</td>
+                  <td className={`${td} text-right tabular-nums`}>{c.count}</td>
+                  <td className={`${td} text-right tabular-nums`}>{pct(c.share)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {s.unknown > 0 && <p className="mt-3 text-xs text-foreground/60">{t.unknown(s.unknown)}</p>}
+      <p className="mt-3 text-xs text-foreground/50">
+        {t.note}{" "}
+        <ExternalLink href={INTL_SOURCE_URL}>{t.source}</ExternalLink>
+      </p>
+    </div>
   );
 }
