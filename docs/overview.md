@@ -2,7 +2,7 @@
 
 サービスの目的、サイトの構成、データ、アカウントと本人確認、運営作業をまとめた説明書です。
 **機能や運用ルールを変えるPRでは、同じPRでこのファイルも更新します**（`CLAUDE.md` のルール）。
-最終更新: 2026-10-25
+最終更新: 2026-12-26
 
 ## 1. サービス
 
@@ -18,11 +18,13 @@
 | サイト | Next.js（App Router）+ TypeScript + Tailwind。静的ファイルとして書き出し（`output: "export"`） | 0円 |
 | 公開 | Cloudflare Workers（Worker 名 `athni`、静的アセット配信）。main にマージすると自動で本番に反映。PRごとにプレビューURLが出る。Worker のコード（`worker/index.js`）は Next の画面遷移用ファイル（名前に `__next.` を含むもの）のときだけ動き、それ以外は静的ファイルをそのまま返す | 無料枠（Worker は1日10万リクエストまで） |
 | DB・ログイン | Supabase（無料プラン、project `ynapxeymwrhtijbnijaz`） | 無料枠 |
-| CI | GitHub Actions（`npm run lint` と `npm run build`） | 無料 |
+| CI | GitHub Actions（`npm run lint` と `npm run build`）。週1回の DB バックアップ（`.github/workflows/db-backup.yml`） | 無料 |
 | メール | Google Workspace（athtouni.com） | 契約中 |
 
 - 方針: 費用はできるだけかけない。有料サービスは必要になるまで使わない。
 - Cloudflare 無料枠は 1回のデプロイで 2万ファイルまで。ページを増やすときはファイル数に注意する。
+- Supabase の無料プランは、7日間 DB へのアクセスが少ないと自動で止まる（2026-10〜12 に実際に止まり、ログインと選手・大会の詳細ページが動かなくなった）。Worker の Cron（`wrangler.jsonc` の `triggers.crons`、毎日 12:17 JST）が1日1回 Supabase を軽く読み、止まらないようにしている（`worker/index.js` の `scheduled`）。止まったときは Supabase の画面か MCP の restore で再開する。
+- 無料プランには DB の自動バックアップがない。GitHub Actions が毎週日曜 12:40 JST に `public` と `auth` を書き出し、暗号化して Actions の成果物として90日保存する（リポジトリが公開なので必ず暗号化）。リポジトリのシークレット `SUPABASE_DB_URL`（Session pooler の接続文字列）と `BACKUP_PASSPHRASE` が必要で、無い間は何もしない。戻し方はワークフローのファイルの先頭に書いてある。
 - ログイン機能はブラウザから Supabase に直接つながる。だれが何を見られるかは、DB の行レベルセキュリティ（RLS）ですべて決めている。
 
 ## 3. ページ構成
