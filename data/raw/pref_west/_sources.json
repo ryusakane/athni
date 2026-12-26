@@ -64,12 +64,12 @@
   "url": "https://hgu1995.com/",
   "organizer_type": "golf_association",
   "region": "kinki",
-  "publishes": "schedule/results",
-  "years_available": "",
-  "robots_ok": null,
-  "terms_note": "not checked",
-  "collected": false,
-  "reason": "not processed (time)"
+  "publishes": "兵庫県ジュニアゴルフ選手権 (高校生の部 男女, 2021-2026 PDFs on the competition's 過去の成績表 page; 2024 is a scanned image) and 兵庫県アマチュアゴルフ選手権 少年の部 (予選 男女 2023-2026 with school; 決勝 少年男子 2021-2026). Files are served from api.hgu1995.com",
+  "years_available": "2021-2026",
+  "robots_ok": true,
+  "terms_note": "hgu1995.com and api.hgu1995.com have no robots.txt (SPA returns the index page / 404). Footer: All rights reserved; no terms-of-use page about reuse found (規約 = association bylaws).",
+  "collected": true,
+  "reason": "2026-12-26: collected into hyogo-gu-junior-* and hyogo-gu-amateur-* files. 予選 2021/2022 sheets print no affiliation and mix junior-high players, so they were not used."
  },
  {
   "name": "京都府ゴルフ連盟 old",
