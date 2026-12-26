@@ -237,11 +237,25 @@ export function getTournament(ix: Indexes, id: string) {
 
   const teeIds = new Set(allRounds.map((r) => r.course_tee_id).filter((t) => t != null));
   const tees = [...teeIds].map((teeId) => ix.tees.get(teeId)).filter((t) => t != null);
+  // When no round is tied to a tee, the course's published tees for this field are shown as reference.
+  const publishedTees =
+    tees.length === 0 && tournament.course_id
+      ? [...ix.tees.values()]
+          .filter(
+            (t) =>
+              t.course_id === tournament.course_id &&
+              (tournament.gender == null ||
+                tournament.gender === "mixed" ||
+                t.gender === tournament.gender),
+          )
+          .sort((a, b) => (b.yardage ?? 0) - (a.yardage ?? 0))
+      : [];
 
   return {
     tournament,
     course: tournament.course_id ? (ix.courses.get(tournament.course_id) ?? null) : null,
     tees,
+    publishedTees,
     leaderboard,
     roundNumbers,
     conditions,

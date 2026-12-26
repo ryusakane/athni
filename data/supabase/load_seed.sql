@@ -55,19 +55,22 @@ select id, name_ja, name_en, prefecture
 from seed_src, jsonb_to_recordset(j->'schools') as r(id uuid, name_ja text, name_en text, prefecture text)
 on conflict (id) do update set name_ja = excluded.name_ja, name_en = excluded.name_en, prefecture = excluded.prefecture;
 
-insert into courses (id, name_ja, name_en, prefecture, latitude, longitude)
-select id, name_ja, name_en, prefecture, latitude, longitude
+insert into courses (id, name_ja, name_en, prefecture, latitude, longitude, source_url)
+select id, name_ja, name_en, prefecture, latitude, longitude, source_url
 from seed_src, jsonb_to_recordset(j->'courses')
-  as r(id uuid, name_ja text, name_en text, prefecture text, latitude numeric, longitude numeric)
+  as r(id uuid, name_ja text, name_en text, prefecture text, latitude numeric, longitude numeric, source_url text)
 on conflict (id) do update set name_ja = excluded.name_ja, name_en = excluded.name_en,
-  prefecture = excluded.prefecture, latitude = excluded.latitude, longitude = excluded.longitude;
+  prefecture = excluded.prefecture, latitude = excluded.latitude, longitude = excluded.longitude,
+  source_url = excluded.source_url;
 
-insert into course_tees (id, course_id, tee_name, gender, par, yardage, course_rating, slope_rating)
-select id, course_id, tee_name, gender, par, yardage, course_rating, slope_rating
+insert into course_tees (id, course_id, tee_name, gender, par, yardage, course_rating, slope_rating, source_url, note)
+select id, course_id, tee_name, gender, par, yardage, course_rating, slope_rating, source_url, note
 from seed_src, jsonb_to_recordset(j->'course_tees')
-  as r(id uuid, course_id uuid, tee_name text, gender text, par int, yardage int, course_rating numeric, slope_rating int)
+  as r(id uuid, course_id uuid, tee_name text, gender text, par int, yardage int, course_rating numeric, slope_rating int,
+       source_url text, note text)
 on conflict (id) do update set course_id = excluded.course_id, tee_name = excluded.tee_name, gender = excluded.gender,
-  par = excluded.par, yardage = excluded.yardage, course_rating = excluded.course_rating, slope_rating = excluded.slope_rating;
+  par = excluded.par, yardage = excluded.yardage, course_rating = excluded.course_rating, slope_rating = excluded.slope_rating,
+  source_url = excluded.source_url, note = excluded.note;
 
 insert into players (id, school_id, name_ja, name_kana, name_en, gender, graduation_year, prefecture)
 select id, school_id, name_ja, name_kana, name_en, gender, graduation_year, prefecture
