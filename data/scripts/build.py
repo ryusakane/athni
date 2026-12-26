@@ -15,6 +15,7 @@ UUID の代わりに人が読める *_key を主キー/外部キーに使う。�
   team_results.csv       (スキーマ未対応の団体戦。拡張用)
   team_members.csv       (同上)
   player_name_review.csv 同姓同名でまとめなかった選手の組 (人が判断する)
+  player_ids.csv         選手の公式ID (JGA 選手プロフィール・JGA ランキング戦歴・WAGR)。名寄せに使う
   ISSUES.md              書き起こし・名寄せの要確認事項
 
 実行: python3 data/scripts/build.py   (要 pykakasi)
@@ -27,6 +28,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -264,12 +266,19 @@ def school_year(date_str, season_year):
 # まとめなかった同姓同名は player_name_review.csv に出し、人が判断する。
 # 判断結果は reference/player_merge_decisions.csv (player_key_a, player_key_b, decision=same|different) に書くと、
 # 次の build から反映される (same はまとめる、different はまとめない)。
-NAME_VARIANTS = str.maketrans("髙﨑德濵邊邉齋齊嶋櫻澤廣藏眞", "高崎徳浜辺辺斎斉島桜沢広蔵真")
+# 異体字・旧字。斎/斉/齋/齊は同じ人が大会ごとに書き分けられている例が JGA の同一プロフィールで複数あったので同じ字とみなす
+NAME_VARIANTS = str.maketrans("髙﨑德濵濱邊邉齋齊斎嶋櫻澤廣藏眞圓凜黑國澁⻄栁桒瀨曾惠條增靜",
+                              "高崎徳浜浜辺辺斉斉斉島桜沢広蔵真円凛黒国渋西柳桑瀬曽恵条増静")
+NAME_VARIANTS_EXTRA = {"\U00020BB7": "吉"}  # 𠮷 (つちよし)
 SCHOOL_PREFIX = re.compile(r"^(東京都立|都立|道立|府立|私立|.{2,3}?[県市]立)")
 
 
 def name_norm(name):
-    return squash(name).translate(NAME_VARIANTS)
+    """名寄せ用の名前。空白・半角カナ・互換漢字 (NFKC)・異体字をそろえる。player_key の計算には使わない。"""
+    s = squash(unicodedata.normalize("NFKC", VARIATION_SELECTORS.sub("", name or ""))).translate(NAME_VARIANTS)
+    for a, b in NAME_VARIANTS_EXTRA.items():
+        s = s.replace(a, b)
+    return s
 
 
 def pref_norm(pref):
@@ -290,6 +299,7 @@ def school_pref(name):
 
 def school_norm(name):
     s = re.sub(r"[0-9０-９]年$", "", school_core(name))  # 「開志国際２年」
+    s = re.sub(r"^シード", "", unicodedata.normalize("NFKC", s))  # 「ｼｰﾄﾞ誉」 (シード選手の印が校名に付いた)
     s = s.replace("附属", "付属").translate(str.maketrans("1２2３3", "一二二三三")).replace("１", "一")
     return SCHOOL_PREFIX.sub("", s) or s
 
@@ -314,9 +324,22 @@ def load_merge_decisions():
                 for r in csv.DictReader(fh) if r.get("player_key_a") and r.get("player_key_b")}
 
 
-def dedup_players(players, schools, results, rounds, members):
-    """同姓同名の選手をまとめ、成績を残す方の選手に付け替える。返り値は人の確認が要る同姓同名の一覧。"""
+def dedup_players(players, schools, results, rounds, members, ext_ids=None):
+    """同姓同名の選手をまとめ、成績を残す方の選手に付け替える。返り値は人の確認が要る同姓同名の一覧。
+
+    ext_ids は {player_key: {(system, id), ...}}。同じ公式ID (JGA 選手プロフィールなど) を持つ記録は、
+    名前の表記や学校・県が食い違っていても同一人物として扱う (人の判断 same と同じ)。"""
     decisions = load_merge_decisions()
+    by_id = defaultdict(set)
+    for k, ids in (ext_ids or {}).items():
+        for i in ids:
+            by_id[i].add(k)
+    same_id = set()
+    for ks in by_id.values():
+        ks = sorted(ks)
+        for i, x in enumerate(ks):
+            for y in ks[i + 1:]:
+                same_id.add(frozenset((x, y)))
     events = defaultdict(set)
     for r in results:
         events[r["player_key"]].add(r["tournament_key"])
@@ -351,6 +374,13 @@ def dedup_players(players, schools, results, rounds, members):
             k = parent[k]
         return k
 
+    for pair in same_id:  # 公式IDが同じなのに名前の正規化後も違う組は、同じ名前の組として扱う
+        x, y = sorted(pair)
+        nx, ny = name_norm(players[x]["name_ja"]), name_norm(players[y]["name_ja"])
+        if nx != ny and x in by_name.get(nx, []) and y in by_name.get(ny, []):
+            by_name[ny].remove(y)
+            by_name[nx].append(y)
+
     review, merged_into = [], {}
     for name, keys in by_name.items():
         if len(keys) < 2:
@@ -364,10 +394,13 @@ def dedup_players(players, schools, results, rounds, members):
             for y in keys[i + 1:]:
                 m = matches(a[x], a[y])
                 decision = decisions.get(frozenset((x, y)))
+                if decision is None and frozenset((x, y)) in same_id:
+                    decision = "same"
                 gx, gy = players[x]["gender"], players[y]["gender"]
                 compatible = gx == gy or "mixed" in (gx, gy)
                 pairs.append((x, y, m, decision, compatible))
-        # 人の判断 → ルール (2項目以上一致) の順に、同じ大会に両方出ている組は除いてまとめる
+        # 人の判断・公式ID → ルール (2項目以上一致) の順に、同じ大会に両方出ている組は除いてまとめる
+        grad_differs = []
         for x, y, m, decision, compatible in sorted(pairs, key=lambda p: (p[3] != "same", -len(p[2]))):
             rx, ry = find(x), find(y)
             if rx == ry or decision == "different" or not compatible:
@@ -379,6 +412,9 @@ def dedup_players(players, schools, results, rounds, members):
             if ex & ey:
                 continue
             keep, drop = (rx, ry) if keys.index(rx) < keys.index(ry) else (ry, rx)
+            if decision != "same" and a[x]["graduation_year"] and a[y]["graduation_year"] \
+                    and str(a[x]["graduation_year"]) != str(a[y]["graduation_year"]):
+                grad_differs.append((x, y, m))
             parent[drop] = keep
             groups[keep] |= groups.pop(drop)
         def ev(root):
@@ -410,7 +446,12 @@ def dedup_players(players, schools, results, rounds, members):
             return bool(ax["school"] and ay["school"] and ax["prefecture"] and ay["prefecture"]
                         and ax["prefecture"] != ay["prefecture"])
 
-        sparse = {k for k in keys if sum(bool(v) for v in a[k].values()) < 2}
+        for x, y, m in grad_differs:
+            review.append(row(x, y, m, "統合済み (要確認)", "学校と県が一致したのでまとめたが、卒業年度が違う"))
+
+        # 学校のわからない記録 (国スポ・JGA の一般の大会など) の県は代表県や居住地で、学校の県と違うことが多い。
+        # 学校のわからない記録も「わかっている項目が少ない記録」として、食い違いのない同名の1人にまとめる。
+        sparse = {k for k in keys if sum(bool(v) for v in a[k].values()) < 2 or not a[k]["school"]}
         for x in [k for k in reversed(keys) if find(k) == k and k in sparse]:
             cands = [y for y in {find(k) for k in keys if k not in sparse}
                      if (players[x]["gender"] == players[y]["gender"] or "mixed" in
@@ -419,8 +460,10 @@ def dedup_players(players, schools, results, rounds, members):
                      and decisions.get(frozenset((x, y))) != "different"]
             if len(cands) == 1:
                 y = cands[0]
-                review.append(row(y, x, matches(a[y], a[x]), "統合済み (要確認)",
-                                  "わかっている項目が1つ以下の記録を、食い違いのない同名の1人にまとめた"))
+                why = ("わかっている項目が1つ以下の記録を、食い違いのない同名の1人にまとめた"
+                       if sum(bool(v) for v in a[x].values()) < 2
+                       else "学校のわからない記録を、食い違いのない同名の1人にまとめた")
+                review.append(row(y, x, matches(a[y], a[x]), "統合済み (要確認)", why))
                 parent[x] = y
                 groups[y] |= groups.pop(x)
 
@@ -432,6 +475,8 @@ def dedup_players(players, schools, results, rounds, members):
             if x in left and y in left and decision != "different":
                 why = ("同じ大会に両方出場" if ev(x) & ev(y) else "性別が違う" if not compatible
                        else "一致が2項目未満")
+                if decision == "same":
+                    why = ("公式IDが同じ" if frozenset((x, y)) in same_id else "人の判断は同一") + "だが、" + why
                 review.append(row(x, y, m, "未統合", why))
 
     # まとめた選手の空欄を、まとめられた側の情報で埋めてから消す
@@ -482,6 +527,15 @@ def main():
     schools, players, tournaments, results, rounds = {}, {}, [], [], []
     teams, members, issues = [], [], []
     tees_used = defaultdict(set)
+    ext_ids = defaultdict(set)  # player_key -> {(system, id)}。名寄せに使う公式ID
+
+    def add_ids(pk, text):
+        for m in re.finditer(r"jga\.or\.jp/profile\.php\?id=(\d+)", text or ""):
+            ext_ids[pk].add(("jga_profile", m.group(1)))
+        for m in re.finditer(r"戦歴: glid (\d+)", text or ""):
+            ext_ids[pk].add(("jga_ranking_glid", m.group(1)))
+        for m in re.finditer(r"wagr\.com/playerprofile/([\w-]+)", text or ""):
+            ext_ids[pk].add(("wagr", m.group(1)))
 
     def school_row(name, pref):
         core = school_core(name)
@@ -501,11 +555,13 @@ def main():
             schools[k]["prefecture"] = pref
         return k
 
-    def player_row(name, school, pref, grade, gender, t, pkey=None):
+    def player_row(name, school, pref, grade, gender, t, pkey=None, jhs=False):
         if not name:
             return None
         if pkey in players:  # 選手プロフィールから取った行は照合済みの選手に付ける
             return pkey
+        if jhs:  # 中学生の部: 学校は中学校なので高校として登録しない。卒業年度は高校卒業の年
+            school = None
         sk = school_row(school, pref)
         k = key("p", squash(name), canonical_school(school) if school_core(school) else "", gender)
         if not sk:
@@ -515,7 +571,7 @@ def main():
             if len(cands) == 1:
                 return cands[0]["player_key"]
         sy = school_year(t.get("start_date"), t.get("season_year"))
-        grad = sy + 4 - int(grade) if grade else None
+        grad = sy + (7 if jhs else 4) - int(grade) if grade else None
         if k not in players:
             en, src = player_name_en(name)
             players[k] = {"player_key": k, "school_key": sk, "name_ja": name.strip(),
@@ -588,14 +644,17 @@ def main():
             continue
 
         rows = d.get("results", [])
+        jhs = t.get("school_level") == "jhs"
         source = "self_reported" if (d.get("verification") or {}).get("status") == "self_reported" else "public"
         rank_counts = Counter(parse_rank(r.get("rank"))[0] for r in rows)
         seen = set()
         for r in rows:
             pk = player_row(r.get("player_name"), r.get("school"), r.get("school_prefecture"),
-                            r.get("grade"), gender, t, r.get("player_key"))
+                            r.get("grade"), gender, t, r.get("player_key"), jhs)
             if not pk:
                 continue
+            if "/profiles_" in f:
+                add_ids(pk, (r.get("note") or "") + (" " + (t.get("source_url") or "") if len(rows) == 1 else ""))
             if pk in seen:
                 issues.append((tid, f"同一選手が重複: {r.get('player_name')}"))
                 continue
@@ -657,7 +716,15 @@ def main():
         if not p["prefecture"] and p["school_key"]:
             p["prefecture"] = schools[p["school_key"]]["prefecture"]
 
-    merged, review = dedup_players(players, schools, results, rounds, members)
+    # JGA 選手プロフィールの公式名 (照合済み) と WAGR の選手ページも公式IDとして使う
+    for k, v in load_ref("player_names_official.json", {}).items():
+        if k in players and isinstance(v, dict):
+            add_ids(k, v.get("source_url"))
+    for x in load_ref("player_rankings.json", []):
+        if x["player_key"] in players and x.get("system") == "wagr":
+            add_ids(x["player_key"], x.get("source_url"))
+
+    merged, review = dedup_players(players, schools, results, rounds, members, ext_ids)
     for drop, keep in sorted(merged.items()):
         issues.append(("player-dedup", f"同一人物としてまとめた: {drop} → {keep} ({players[keep]['name_ja']})"))
 
@@ -670,12 +737,15 @@ def main():
             p["name_kana"] = v.get("name_kana") or p["name_kana"]
 
     # アマチュアランキング (WAGR・JGA など)。player_key は前回の players.csv のもの。統合された選手は残った方へ
-    rankings = []
+    rankings, seen_rank = [], set()
     for x in load_ref("player_rankings.json", []):
         pk = merged.get(x["player_key"], x["player_key"])
         if pk not in players:
             issues.append(("player-rankings", f"選手が見つからない: {x['player_key']} ({x.get('name_ja')})"))
             continue
+        if (pk, x["system"], x.get("category")) in seen_rank:  # 同一人物の2つの記録に同じ順位が付いていた
+            continue
+        seen_rank.add((pk, x["system"], x.get("category")))
         rankings.append({"player_key": pk, "system": x["system"], "category": x.get("category"),
                          "rank": x["rank"], "points": x.get("points"), "as_of": x["as_of"],
                          "source_url": x.get("source_url")})
@@ -715,6 +785,12 @@ def main():
     write("team_results.csv", teams)
     write("team_members.csv", members)
     write("player_name_review.csv", review)
+    id_url = {"jga_profile": "https://www.jga.or.jp/profile.php?id={}",
+              "jga_ranking_glid": "https://www.jga.or.jp/amateur_ranking/",
+              "wagr": "https://www.wagr.com/playerprofile/{}"}
+    id_rows = sorted({(merged.get(k, k), sys_, i) for k, ids in ext_ids.items() for sys_, i in ids})
+    write("player_ids.csv", [{"player_key": k, "system": sys_, "external_id": i,
+                              "source_url": id_url[sys_].format(i)} for k, sys_, i in id_rows])
     with open(os.path.join(ROOT, "ISSUES.md"), "w", encoding="utf-8") as fh:
         fh.write("# 要確認事項 (build.py が自動生成)\n\n")
         for tid, i in issues:
