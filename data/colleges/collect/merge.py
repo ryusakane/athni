@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Write data/colleges/raw/d1/<slug>.json from schools.json + sites/<slug>.json (+ alumni/*.json, history/<slug>.json).
+"""Write data/colleges/raw/<division>/<slug>.json from the division's school list + sites/<slug>.json
+(+ alumni/*.json, history/<slug>.json). Division from ATHNI_DIVISION (d1 default, d2, d3; see division.py).
 
 Keeps hand-entered values already in a raw file (nickname, name_ja, city, extra aliases) and
 replaces collected fields. Run after schools.py and collect_sites.py:
@@ -10,15 +11,19 @@ import json
 import os
 import re
 
+import division
 import geo
 import parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RAW = os.path.join(os.path.dirname(HERE), "raw", "d1")
+RAW = os.path.join(os.path.dirname(HERE), "raw", division.DIV)
 SOCIAL = ["instagram_url", "x_url", "facebook_url", "tiktok_url", "youtube_url"]
 NCAA_NOTE = ("NCAA Directory sport-sponsorship list (men's/women's golf, Division I): used for which schools sponsor golf, "
              "conference, state and official URLs. NCAA.org terms say its content may not be reposted without consent; "
              "only these facts are used.")
+NCAACOM_NOTE = ("NCAA.com school page: used for division, conference, city/state, nickname and the official athletics site. "
+                "Which golf teams the school has comes from its athletics site. NCAA.com terms restrict reuse of its content; "
+                "only these facts are used.")
 SITE_NOTE = "Official athletics site, public roster/staff pages. Site terms not reviewed individually."
 BLOCKED_NOTE = {
     "bot-wall": "Athletics site blocks automated access (bot protection); roster, coaches and team socials not collected yet.",
@@ -74,7 +79,7 @@ def load_history():
 
 
 def career(person, slug, gender, history, current):
-    """Estimated end of a former player's time on the team: graduated, transferred (to another D1 team) or left."""
+    """Estimated end of a former player's time on the team: graduated, transferred (to another collected NCAA team) or left."""
     last = person["seasons"][-1]
     for other, progs in history.items():
         later = progs.get(gender, {}).get("players", {}).get(key(person["name"]))
@@ -95,7 +100,7 @@ def load(path, default=None):
 
 
 def main():
-    schools = load(os.path.join(HERE, "schools.json"))
+    schools = division.schools()
     alumni = {}
     nicknames = load(os.path.join(HERE, "alumni", "nicknames.json"), {})
     for path in glob.glob(os.path.join(HERE, "alumni", "d*.json")):
@@ -119,15 +124,16 @@ def main():
             "name_ja": old.get("name_ja"),
             "short_name": s["short_name"],
             "aliases": sorted(set(s["aliases"]) | set(old.get("aliases", [])) - {s["short_name"], s["name_en"]}),
-            "nickname": old.get("nickname") or nicknames.get(s["slug"]),
-            "division": "D1",
+            "nickname": old.get("nickname") or s.get("nickname") or nicknames.get(s["slug"]),
+            "division": division.LABEL,
             "conference": s["conference"],
-            "city": old.get("city"),
+            "city": old.get("city") or s.get("city"),
             "state": s["state"],
-            "website_url": s["website_url"],
+            "website_url": s.get("website_url") or old.get("website_url"),
             "athletics_url": (site.get("athletics_url_final") or s["athletics_url"] or "").rstrip("/") or None,
             "programs": [],
-            "sources": [{"url": u, "reuse_status": "unknown", "note": NCAA_NOTE} for u in sorted(set(s["sources"]))],
+            "sources": [{"url": u, "reuse_status": "unknown", "note": NCAA_NOTE if "web3.ncaa.org" in u else NCAACOM_NOTE}
+                        for u in sorted(set(s["sources"]))],
         }
         status = site.get("home_status")
         old_progs = {p["gender"]: p for p in old.get("programs", [])}

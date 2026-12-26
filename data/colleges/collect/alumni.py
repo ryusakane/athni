@@ -10,8 +10,8 @@ Also records the team nickname found in the category name.
 Uses only /wiki/ pages (category listings and ?action=raw), which Wikipedia's robots.txt allows.
 Category listings longer than 200 members are only read up to their first page.
 
-Writes alumni/d1.json and alumni/nicknames.json.
-Run: python3 data/colleges/collect/alumni.py
+Writes alumni/<division>.json and adds to alumni/nicknames.json.
+Run: [ATHNI_DIVISION=d2] python3 data/colleges/collect/alumni.py
 """
 import concurrent.futures as cf
 import json
@@ -19,6 +19,7 @@ import os
 import re
 from urllib.parse import quote, unquote
 
+import division
 import fetch
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -134,10 +135,11 @@ def golfer(title):
 
 
 def main():
-    with open(os.path.join(HERE, "schools.json"), encoding="utf-8") as fh:
-        schools = json.load(fh)
+    schools = division.schools()
     genders = {s["slug"]: s["genders"] for s in schools}
-    rows, nicknames, unmatched, members = [], {}, [], []
+    rows, unmatched, members = [], [], []
+    nick_path = os.path.join(OUT, "nicknames.json")
+    nicknames = json.load(open(nick_path, encoding="utf-8")) if os.path.exists(nick_path) else {}
     done = set()
     for gender in ("male", "female"):
         for team in team_categories(gender):
@@ -171,10 +173,10 @@ def main():
                      "team_category": wiki_url("Category:" + team)})
     rows.sort(key=lambda r: (r["slug"], r["gender"], r["name"]))
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, "d1.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, division.DIV + ".json"), "w", encoding="utf-8") as fh:
         json.dump(rows, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
-    with open(os.path.join(OUT, "nicknames.json"), "w", encoding="utf-8") as fh:
+    with open(nick_path, "w", encoding="utf-8") as fh:
         json.dump(dict(sorted(nicknames.items())), fh, ensure_ascii=False, indent=1)
         fh.write("\n")
     print(len(rows), "pro alumni;", len(nicknames), "nicknames; unmatched teams:", unmatched)

@@ -1,36 +1,19 @@
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { ProgramOrder } from "@/components/colleges/program-order";
-import { Stat } from "@/components/golf/stat";
-import { hasLocale } from "@/i18n/config";
-import { getDictionary } from "@/i18n/dictionaries";
+"use client";
+
 import Link from "next/link";
-import {
-  CLASS_YEARS,
-  collegeSlugs,
-  focusPlayersSince2016,
-  getCollege,
-  listColleges,
-  rankingSeason,
-  rosterSummary,
-} from "@/lib/colleges/queries";
-import type { Program, TourLink } from "@/lib/colleges/types";
+import { useEffect, useState } from "react";
+import { ProgramOrder } from "@/components/colleges/program-order";
+import { BrowseStatus } from "@/components/golf/browse-status";
+import { Stat } from "@/components/golf/stat";
+import type { Locale } from "@/i18n/config";
+import { getDictionary } from "@/i18n/dictionaries";
+import { CLASS_YEARS, focusPlayersSince2016, rankingSeason, rosterSummary } from "@/lib/colleges/summary";
+import type { College, Program, TourLink } from "@/lib/colleges/types";
 import { formatDate } from "@/lib/golf/format";
 
-export const dynamicParams = false;
-
-export async function generateStaticParams() {
-  return (await collegeSlugs()).map((slug) => ({ slug }));
-}
-
-export async function generateMetadata({
-  params,
-}: PageProps<"/[lang]/colleges/[slug]">): Promise<Metadata> {
-  const { lang, slug } = await params;
-  if (!hasLocale(lang)) return {};
-  const college = await getCollege(slug);
-  return college ? { title: lang === "ja" && college.name_ja ? college.name_ja : college.name_en } : {};
-}
+/** public/college-data/<slug>.json, written by scripts/split-colleges.mjs. */
+type CollegeFile = { generated_at: string; college: College; names: Record<string, string> };
+type State = { status: "loading" | "error" | "notFound" } | { status: "ready"; file: CollegeFile };
 
 const th = "py-2 pr-4 font-medium";
 const thNum = `${th} text-right`;
@@ -90,14 +73,38 @@ const socials = [
   ["youtube_url", "YouTube"],
 ] as const;
 
-export default async function CollegePage({ params }: PageProps<"/[lang]/colleges/[slug]">) {
-  const { lang, slug } = await params;
-  if (!hasLocale(lang)) notFound();
-  const college = await getCollege(slug);
-  if (!college) notFound();
+/** /[lang]/college/?id=<slug> : loads one college's file (public/college-data/<slug>.json) in the browser. */
+export function CollegeView({ lang }: { lang: Locale }) {
+  const [state, setState] = useState<State>({ status: "loading" });
+  useEffect(() => {
+    // Read on mount; useSearchParams would need a Suspense boundary in a static export.
+    const id = new URLSearchParams(window.location.search).get("id");
+    let live = true;
+    const load: Promise<CollegeFile | null> =
+      id && /^[a-z0-9-]+$/.test(id)
+        ? fetch(`/college-data/${id}.json`).then((res) =>
+            res.status === 404 ? null : res.ok ? res.json() : Promise.reject(res.status),
+          )
+        : Promise.resolve(null);
+    load
+      .then((file) => live && setState(file ? { status: "ready", file } : { status: "notFound" }))
+      .catch(() => live && setState({ status: "error" }));
+    return () => {
+      live = false;
+    };
+  }, []);
+  const college = state.status === "ready" ? state.file.college : null;
+  const title = college ? (lang === "ja" && college.name_ja ? college.name_ja : college.name_en) : null;
+  useEffect(() => {
+    if (title) document.title = `${title} | AthNi`;
+  }, [title]);
+  if (state.status !== "ready") return <BrowseStatus lang={lang} status={state.status} />;
+  return <CollegeDetail lang={lang} college={state.file.college} names={state.file.names} />;
+}
+
+function CollegeDetail({ lang, college, names }: { lang: Locale; college: College; names: Record<string, string> }) {
   const dict = getDictionary(lang);
   const t = dict.college;
-  const names = Object.fromEntries((await listColleges()).colleges.map((c) => [c.slug, c.short_name ?? c.name_en]));
 
   const name = lang === "ja" && college.name_ja ? college.name_ja : college.name_en;
   const place = [college.city, college.state].filter(Boolean).join(", ");
@@ -139,7 +146,7 @@ function ProgramSection({
   program,
   names,
 }: {
-  lang: "en" | "ja";
+  lang: Locale;
   program: Program;
   names: Record<string, string>;
 }) {
@@ -368,7 +375,7 @@ function ProgramSection({
                       <td className={td}>
                         <div className="text-foreground/70">
                           {p.career_status === "transferred" && p.transferred_to ? (
-                            <Link href={`/${lang}/colleges/${p.transferred_to}/`} className={link}>
+                            <Link href={`/${lang}/college/?id=${p.transferred_to}`} className={link}>
                               {t.transferredTo(names[p.transferred_to] ?? p.transferred_to)}
                             </Link>
                           ) : (

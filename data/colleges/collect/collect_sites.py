@@ -5,7 +5,7 @@ For every school in schools.json: golf page URL, golf-team social accounts, curr
 (name, class year, hometown, previous school) and coaching staff (title, email, phone as published),
 plus the athletics staff directory to fill in emails/phones. Writes sites/<slug>.json.
 
-Run: python3 data/colleges/collect/collect_sites.py [slug ...]   (no args = all schools)
+Run: [ATHNI_DIVISION=d2] python3 data/colleges/collect/collect_sites.py [slug ...]   (no args = all schools of the division)
 Env: ATHNI_WORKERS (parallel hosts, default 8), ATHNI_HOST_DELAY (seconds between requests per host).
 """
 import concurrent.futures as cf
@@ -17,6 +17,7 @@ import sys
 from urllib.parse import urljoin, urlsplit
 
 import discover
+import division
 import fetch
 import parse
 
@@ -115,8 +116,7 @@ def collect(school):
 
 
 def main():
-    with open(os.path.join(HERE, "schools.json"), encoding="utf-8") as fh:
-        schools = json.load(fh)
+    schools = division.schools()
     if len(sys.argv) > 1:
         schools = [s for s in schools if s["slug"] in sys.argv[1:]]
     with cf.ThreadPoolExecutor(int(os.environ.get("ATHNI_WORKERS", "8"))) as ex:

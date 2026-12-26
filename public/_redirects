@@ -7,3 +7,6 @@
 /ja/players/:id/ /ja/player/?id=:id 301
 /en/tournaments/:id/ /en/tournament/?id=:id 301
 /ja/tournaments/:id/ /ja/tournament/?id=:id 301
+# College pages moved the same way (one /college/ page, ?id=<slug>; files in /college-data/).
+/en/colleges/:slug/ /en/college/?id=:slug 301
+/ja/colleges/:slug/ /ja/college/?id=:slug 301
