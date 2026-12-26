@@ -1,0 +1,192 @@
+{
+ "slug": "hope-international",
+ "athletics_url": "https://www.hiuroyals.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://hiuroyals.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/hiugolf",
+   "x_url": "https://x.com/HIUGolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://hiuroyals.com/sports/mens-golf/roster",
+   "roster_source_url": "https://hiuroyals.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Zaydan Blanchard",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Tustin, CA",
+     "country": "US",
+     "previous_school": "Mater Dei HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Matt Grimonprez",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jacob Gutierrez",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Chino Hills, CA",
+     "country": "US",
+     "previous_school": "Chino Hills HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Evan Lambert",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Strathmore, Alberta, Canada",
+     "country": "CA",
+     "previous_school": "Holy Cross Collegiate",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ethan Long",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Las Vegas, NV",
+     "country": "US",
+     "previous_school": "Durango HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Noah Neuschwanger",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "McMinnville, OR",
+     "country": "US",
+     "previous_school": "McMinnville HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dominick Rivera",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Oak Hills, CA",
+     "country": "US",
+     "previous_school": "Victor Valley CC",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Kaden Robinson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "McMinnville, OR",
+     "country": "US",
+     "previous_school": "Western Christian School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Drew Young",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Redlands, CA",
+     "country": "US",
+     "previous_school": "Arrowhead Christian Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Mateusz Zarzycki",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Warsaw, Poland",
+     "country": "PL",
+     "previous_school": "Providence Christian",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff Anderson",
+     "title": "Head Coach",
+     "email": "jeanderson@hiu.edu",
+     "phone": null,
+     "source_url": "https://hiuroyals.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://hiuroyals.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://hiuroyals.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://hiuroyals.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/hiugolf",
+   "x_url": "https://x.com/HIUGolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://hiuroyals.com/sports/womens-golf/roster",
+   "roster_source_url": "https://hiuroyals.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Ivana Escobar",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff Anderson",
+     "title": "Head Coach",
+     "email": "jeanderson@hiu.edu",
+     "phone": null,
+     "source_url": "https://hiuroyals.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://hiuroyals.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://hiuroyals.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://hiuroyals.com/",
+ "requests": [
+  {
+   "url": "https://hiuroyals.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://hiuroyals.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://hiuroyals.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://hiuroyals.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://hiuroyals.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://hiuroyals.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

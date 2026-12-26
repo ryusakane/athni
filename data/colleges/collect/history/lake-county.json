@@ -1,0 +1,276 @@
+{
+ "slug": "lake-county",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://clclancers.com/sports/mens-golf",
+   "seasons": {
+    "2025-26": {
+     "url": "https://clclancers.com/sports/mens-golf/roster/2025-26",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Jack Calhoun",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Grayslake, IL",
+       "country": "US",
+       "previous_school": "Grayslake North H.S.",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/jack-calhoun/1827"
+      },
+      {
+       "name": "Adam Joseph",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Libertyville, IL",
+       "country": "US",
+       "previous_school": "Libertyville H.S.",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/adam-joseph/1915"
+      },
+      {
+       "name": "Samuel Miehle",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Wauconda, IL",
+       "country": "US",
+       "previous_school": "Wauconda H.S.",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/samuel-miehle/1829"
+      },
+      {
+       "name": "Dylan Radke",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Spring Grove, IL",
+       "country": "US",
+       "previous_school": "Richmond-Burton H.S.",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/dylan-radke/1830"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Chris Wyniawskyj",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/coaches/chris-wyniawskyj/115"
+      }
+     ]
+    },
+    "2024-25": {
+     "url": "https://clclancers.com/sports/mens-golf/roster/2024-25",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Kevin Crow",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Mundelein, IL",
+       "country": "US",
+       "previous_school": "Carmel Catholic HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/kevin-crow/1605"
+      },
+      {
+       "name": "David Hernandez",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": null,
+       "country": null,
+       "previous_school": "Grant Community HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/david-hernandez/1608"
+      },
+      {
+       "name": "Tristan Knoll",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Wadsworth, IL",
+       "country": "US",
+       "previous_school": "Warren TWP HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/tristan-knoll/1631"
+      },
+      {
+       "name": "Presley Reiner",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Grayslake, IL",
+       "country": "US",
+       "previous_school": "Grayslake Central HS",
+       "class_raw": "So.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/presley-reiner/1610"
+      },
+      {
+       "name": "Kevin Sanks",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Wauconda, IL",
+       "country": "US",
+       "previous_school": "Wauconda HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/kevin-sanks/1606"
+      },
+      {
+       "name": "Damien Seiler",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Wauconda, IL",
+       "country": "US",
+       "previous_school": "Wauconda HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://clclancers.com/sports/mens-golf/roster/damien-seiler/1607"
+      }
+     ],
+     "coaches": []
+    }
+   }
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2026",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2023",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2023",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2022-23",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2022-23",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2022",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2022",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2021-22",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2021-22",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2021",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2021",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2020-21",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2020-21",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2020",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2020",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2019-20",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2019-20",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2019",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2019",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2018-19",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2018-19",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2018",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2018",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2017-18",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2017-18",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2017",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2017",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/2016-17",
+   "status": 200
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2016-17",
+   "status": 404
+  },
+  {
+   "url": "https://clclancers.com/sports/mens-golf/roster/season/2016",
+   "status": 200
+  }
+ ]
+}

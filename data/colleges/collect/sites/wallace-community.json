@@ -1,0 +1,47 @@
+{
+ "slug": "wallace-community",
+ "athletics_url": "https://wallacegovs.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://wallacegovs.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [
+    {
+     "name": "Scott Stephens",
+     "title": "Head Men's Golf Coach",
+     "email": "fstephens@wallace.edu",
+     "phone": "334-556-2452",
+     "source_url": "https://wallacegovs.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://wallacegovs.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://wallacegovs.com/",
+ "requests": [
+  {
+   "url": "https://wallacegovs.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://wallacegovs.com/sports/golf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://wallacegovs.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://wallacegovs.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

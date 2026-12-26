@@ -1,0 +1,134 @@
+{
+ "slug": "jones-county-junior",
+ "athletics_url": "https://jcbobcats.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://jcbobcats.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/jc_bobcatsmgolf",
+   "x_url": "https://x.com/JC_BobcatsMGOLF",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://jcbobcats.com/sports/mgolf/roster",
+   "roster_source_url": "https://jcbobcats.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "John Walker Brinson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hattiesburg, Miss.",
+     "country": "US",
+     "previous_school": "Presbyterian Christian School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Brody Chandler",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Stringer, Miss.",
+     "country": "US",
+     "previous_school": "West Jones",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ethan Culbertson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Madison, Miss.",
+     "country": "US",
+     "previous_school": "Germantown",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Matthew Eubank",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Petal, Miss.",
+     "country": "US",
+     "previous_school": "Petal",
+     "class_raw": "So."
+    },
+    {
+     "name": "Pelle Fox",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "London, England",
+     "country": "GB",
+     "previous_school": "Godalming College",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Julius Hautmann",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Olpe, Germany",
+     "country": "DE",
+     "previous_school": "Städtisches Gymnasium Olpe",
+     "class_raw": "So."
+    },
+    {
+     "name": "Mack Hutson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Sumrall, Miss.",
+     "country": "US",
+     "previous_school": "Homeschooled",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jax Poole",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hurley, Miss.",
+     "country": "US",
+     "previous_school": "East Central",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Oban Webber",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Callington, England",
+     "country": "GB",
+     "previous_school": "Callington Community College",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Bob Herrington",
+     "title": "Head Coach",
+     "email": "bob.herrington@jcjc.edu",
+     "phone": "601-498-4148",
+     "source_url": "https://jcbobcats.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://jcbobcats.com/staff-directory",
+      "phone": "https://jcbobcats.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://jcbobcats.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://jcbobcats.com/",
+ "requests": [
+  {
+   "url": "https://jcbobcats.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://jcbobcats.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://jcbobcats.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

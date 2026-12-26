@@ -21,6 +21,8 @@ SOCIAL = ["instagram_url", "x_url", "facebook_url", "tiktok_url", "youtube_url"]
 NCAA_NOTE = ("NCAA Directory sport-sponsorship list (men's/women's golf, Division I): used for which schools sponsor golf, "
              "conference, state and official URLs. NCAA.org terms say its content may not be reposted without consent; "
              "only these facts are used.")
+WIKI_NOTE = ("Wikipedia (CC BY-SA 4.0): member list and the school's article, used for membership, nickname, city/state, "
+             "conference and official website. Which golf teams the school has comes from its athletics site.")
 NCAACOM_NOTE = ("NCAA.com school page: used for division, conference, city/state, nickname and the official athletics site. "
                 "Which golf teams the school has comes from its athletics site. NCAA.com terms restrict reuse of its content; "
                 "only these facts are used.")
@@ -118,7 +120,7 @@ def main():
     schools = division.schools()
     alumni = {}
     nicknames = load(os.path.join(HERE, "alumni", "nicknames.json"), {})
-    for path in glob.glob(os.path.join(HERE, "alumni", "d*.json")):
+    for path in [os.path.join(HERE, "alumni", f"{d}.json") for d in division.DIVISIONS]:
         for a in load(path, []):
             alumni.setdefault((a["slug"], a["gender"]), []).append({k: a.get(k) for k in
                                                                    ["name", "tours", "final_college_year", "country", "source_url"]})
@@ -147,7 +149,7 @@ def main():
             "website_url": s.get("website_url") or old.get("website_url"),
             "athletics_url": (site.get("athletics_url_final") or s["athletics_url"] or "").rstrip("/") or None,
             "programs": [],
-            "sources": [{"url": u, "reuse_status": "unknown", "note": NCAA_NOTE if "web3.ncaa.org" in u else NCAACOM_NOTE}
+            "sources": [{"url": u, "reuse_status": "ok" if "wikipedia.org" in u else "unknown", "note": NCAA_NOTE if "web3.ncaa.org" in u else WIKI_NOTE if "wikipedia.org" in u else NCAACOM_NOTE}
                         for u in sorted(set(s["sources"]))],
         }
         status = site.get("home_status")

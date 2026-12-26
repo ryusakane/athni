@@ -1,0 +1,203 @@
+{
+ "slug": "evangel",
+ "athletics_url": "https://evangelathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://evangelathletics.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/evangelgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://evangelathletics.com/sports/mgolf/roster",
+   "roster_source_url": "https://evangelathletics.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Austin King",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Cabot, Ark.",
+     "country": "US",
+     "previous_school": "Cabot HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Trenton King",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Springfield, Mo.",
+     "country": "US",
+     "previous_school": "Gloria Deo Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cooper Mehl",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Cuba, Mo.",
+     "country": "US",
+     "previous_school": "Cuba HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Nick Thompson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Springfield, Mo.",
+     "country": "US",
+     "previous_school": "Kickapoo HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Andrew Tillman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bettendorf, Iowa",
+     "country": "US",
+     "previous_school": "Pleasant Valley HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Eli Verning",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Collinsville, Ill.",
+     "country": "US",
+     "previous_school": "Collinsville HS",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jon Jenkins",
+     "title": "Head Coach",
+     "email": "jenkinsj@evangel.edu",
+     "phone": "Ext. 7359",
+     "source_url": "https://evangelathletics.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://evangelathletics.com/staff-directory",
+      "phone": "https://evangelathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://evangelathletics.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://evangelathletics.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/evangelgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://evangelathletics.com/sports/wgolf/roster",
+   "roster_source_url": "https://evangelathletics.com/sports/wgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Addison Dickerson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Galena, Ohio",
+     "country": "US",
+     "previous_school": "Big Walnut HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cally Gibson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "St. James, Mo.",
+     "country": "US",
+     "previous_school": "John F. Hodge HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Haylie Hurst",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": "Fishers, Ind.",
+     "country": "US",
+     "previous_school": "Hamilton Southeastern HS",
+     "class_raw": "R-Fr."
+    },
+    {
+     "name": "Lillie Mannering",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Warrensburg, Mo.",
+     "country": "US",
+     "previous_school": "Warrensburg HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Sage McCullough",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "El Dorado Springs, Mo.",
+     "country": "US",
+     "previous_school": "El Dorado Springs HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sophie Nall",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "St. Louis, Mo.",
+     "country": "US",
+     "previous_school": "Westminster Christian Academy",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jon Jenkins",
+     "title": "Head Coach",
+     "email": "jenkinsj@evangel.edu",
+     "phone": "Ext. 7359",
+     "source_url": "https://evangelathletics.com/sports/wgolf/roster",
+     "field_sources": {
+      "email": "https://evangelathletics.com/staff-directory",
+      "phone": "https://evangelathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://evangelathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://evangelathletics.com/",
+ "requests": [
+  {
+   "url": "https://evangelathletics.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://evangelathletics.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://evangelathletics.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://evangelathletics.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://evangelathletics.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://evangelathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

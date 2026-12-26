@@ -1,0 +1,47 @@
+{
+ "slug": "southwest-mississippi-community",
+ "athletics_url": "https://southwestbearathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://southwestbearathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [
+    {
+     "name": "Dr. Shane Hinckley",
+     "title": "Head Coach",
+     "email": "shinckley@smcc.edu",
+     "phone": null,
+     "source_url": "https://southwestbearathletics.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://southwestbearathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://southwestbearathletics.com/",
+ "requests": [
+  {
+   "url": "https://southwestbearathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://southwestbearathletics.com/sports/mens-golf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://southwestbearathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://southwestbearathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "slug": "hinds-community",
+ "athletics_url": "https://sports.hindscc.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://sports.hindscc.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://sports.hindscc.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://sports.hindscc.edu/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Guillermo Barrado",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": null,
+     "country": null,
+     "previous_school": "I.E.S Padre Luis Coloma",
+     "class_raw": "R-Fr."
+    },
+    {
+     "name": "Bradley Cohen",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": null,
+     "country": null,
+     "previous_school": "Starkville HS",
+     "class_raw": "R-Fr."
+    },
+    {
+     "name": "Bryce Fairley",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": null,
+     "country": null,
+     "previous_school": "Stone HS",
+     "class_raw": "R-Fr."
+    },
+    {
+     "name": "Leandro Izquierdoz",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": null,
+     "country": null,
+     "previous_school": "CARD, IES Ortega y Gasset",
+     "class_raw": "R-Fr."
+    },
+    {
+     "name": "Matthew Jones",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": null,
+     "country": null,
+     "previous_school": "St. Geogres",
+     "class_raw": "R-Fr."
+    },
+    {
+     "name": "Landon Maples",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": null,
+     "country": null,
+     "previous_school": "George County HS",
+     "class_raw": "R-Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Chad Davis",
+     "title": "Head Golf Coach",
+     "email": "Chad.Davis@hindscc.edu",
+     "phone": "601-857-3719",
+     "source_url": "https://sports.hindscc.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://sports.hindscc.edu/staff-directory",
+      "phone": "https://sports.hindscc.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://sports.hindscc.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://sports.hindscc.edu/",
+ "requests": [
+  {
+   "url": "https://sports.hindscc.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://sports.hindscc.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://sports.hindscc.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

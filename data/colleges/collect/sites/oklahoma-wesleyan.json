@@ -1,0 +1,125 @@
+{
+ "slug": "oklahoma-wesleyan",
+ "athletics_url": "https://okwueagles.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://okwueagles.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": "https://x.com/OKWUeagles_GOLF",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://okwueagles.com/sports/mgolf/roster",
+   "roster_source_url": "https://okwueagles.com/sports/mgolf/roster",
+   "roster_season": "2025-26",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Blain Bird",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dallas, TX",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Bowen Jones",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Roswell, NM",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ryan Roudon",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Decatur, TX",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Brady Rucker",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bartlesville, OK",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Trace Thomason",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Indiahoma, Oklahoma",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [],
+   "coaches_url": "https://okwueagles.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://okwueagles.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": "https://x.com/OKWUeagles_GOLF",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://okwueagles.com/sports/wgolf/roster",
+   "roster_source_url": "https://okwueagles.com/sports/wgolf/roster",
+   "roster_season": "2025-26",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Maeve Fardel",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Granges, Switzerland",
+     "country": "CH",
+     "previous_school": null,
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [],
+   "coaches_url": "https://okwueagles.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://okwueagles.com/",
+ "requests": [
+  {
+   "url": "https://okwueagles.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://okwueagles.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://okwueagles.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://okwueagles.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://okwueagles.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://okwueagles.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

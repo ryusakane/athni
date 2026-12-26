@@ -1,0 +1,142 @@
+{
+ "slug": "carroll-community",
+ "athletics_url": "https://www.carrolllynx.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://carrolllynx.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://carrolllynx.com/sports/mens-golf/roster",
+   "roster_source_url": "https://carrolllynx.com/sports/mens-golf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Hayden Brilhart",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": "Winters Mill HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ben Davidson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Micah Ozgar",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Adam Slivosky",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Lee Bopst",
+     "title": "Head Coach",
+     "email": "lbopst2@carrollcc.edu",
+     "phone": null,
+     "source_url": "https://carrolllynx.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://carrolllynx.com/staff-directory"
+     }
+    },
+    {
+     "name": "Kyle Walker",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://carrolllynx.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://carrolllynx.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://carrolllynx.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://carrolllynx.com/sports/womens-golf/roster",
+   "roster_source_url": "https://carrolllynx.com/sports/womens-golf/roster",
+   "roster_season": null,
+   "parser": "table",
+   "roster": [],
+   "coaches": [
+    {
+     "name": "Lee Bopst",
+     "title": "Head Coach",
+     "email": "lbopst2@carrollcc.edu",
+     "phone": null,
+     "source_url": "https://carrolllynx.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://carrolllynx.com/staff-directory"
+     }
+    },
+    {
+     "name": "Kyle Walker",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://carrolllynx.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://carrolllynx.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://carrolllynx.com/",
+ "requests": [
+  {
+   "url": "https://carrolllynx.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://carrolllynx.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://carrolllynx.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://carrolllynx.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://carrolllynx.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://carrolllynx.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "slug": "columbia-international",
+ "athletics_url": "https://ciurams.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://ciurams.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/ciuramsgolf",
+   "x_url": "https://x.com/Ciuramsgolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ciurams.com/sports/mens-golf/roster",
+   "roster_source_url": "https://ciurams.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Austin Carter",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Rock Hill, South Carolina",
+     "country": "US",
+     "previous_school": "Westminster Catawba Christian School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Nate Caughman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lexington, S.C",
+     "country": "US",
+     "previous_school": "River Bluff High School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Santos Espinosa",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cordoba, Argentina",
+     "country": "AR",
+     "previous_school": "Gabriel Taborin",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Cal Henry",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Chapin, South Carolina",
+     "country": "US",
+     "previous_school": "Chapin High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Braydon Hileman",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lexington, SC",
+     "country": "US",
+     "previous_school": "Legacy Academy",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Tucker Williams",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Columbia, South Carolina",
+     "country": "US",
+     "previous_school": "Irmo High School",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Major McWhorter",
+     "title": "Head Men's Golf Coach",
+     "email": "major.mcwhorter@ciu.edu",
+     "phone": null,
+     "source_url": "https://ciurams.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://ciurams.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://ciurams.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://ciurams.com/",
+ "requests": [
+  {
+   "url": "https://ciurams.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ciurams.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ciurams.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

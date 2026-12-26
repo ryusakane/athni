@@ -1,0 +1,107 @@
+{
+ "slug": "nassau-community",
+ "athletics_url": "https://nassaulions.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://nassaulions.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://nassaulions.com/sports/mens-golf/roster",
+   "roster_source_url": "https://nassaulions.com/sports/mens-golf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Kevin Canto",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jack Falco",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Michael Kondyra",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Conor Mylett",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bellmore, NY",
+     "country": "US",
+     "previous_school": "Mepham",
+     "class_raw": "So."
+    },
+    {
+     "name": "Anand Vikram",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Thomas Wildeman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bellmore, NY",
+     "country": "US",
+     "previous_school": "Mepham",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "John Jordan",
+     "title": "Head Coach",
+     "email": "John.Jordan@ncc.edu",
+     "phone": "516-572-7522",
+     "source_url": "https://nassaulions.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://nassaulions.com/staff-directory",
+      "phone": "https://nassaulions.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://nassaulions.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://nassaulions.com/",
+ "requests": [
+  {
+   "url": "https://nassaulions.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://nassaulions.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://nassaulions.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "bryan",
+ "athletics_url": "https://www.bryan.edu/athletics",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://bryanlions.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://bryanlions.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.bryan.edu/athletics/",
+ "requests": [
+  {
+   "url": "https://bryanlions.com/sports/mgolf",
+   "status": 403
+  },
+  {
+   "url": "https://bryanlions.com/sports/mgolf/roster",
+   "status": 403
+  },
+  {
+   "url": "https://bryanlions.com/sports/mgolf",
+   "status": 403
+  },
+  {
+   "url": "https://www.bryan.edu/staff-directory",
+   "status": 404
+  },
+  {
+   "url": "https://bryanlions.com/sports/wgolf",
+   "status": 403
+  },
+  {
+   "url": "https://bryanlions.com/sports/wgolf/roster",
+   "status": 403
+  },
+  {
+   "url": "https://bryanlions.com/sports/wgolf",
+   "status": 403
+  },
+  {
+   "url": "https://www.bryan.edu/staff-directory",
+   "status": 404
+  }
+ ]
+}

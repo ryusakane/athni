@@ -125,7 +125,7 @@ const en = {
   },
   colleges: {
     title: "US College Golf Programs",
-    lead: "NCAA golf programs with team rankings, coaching staff contacts, current rosters, and former players on professional tours. Divisions I, II and III.",
+    lead: "College golf programs with team rankings, coaching staff contacts, current rosters, and former players on professional tours. NCAA Divisions I, II and III, NAIA, and NJCAA junior colleges.",
     search: "Search by school, conference, or state",
     allDivisions: "All divisions",
     allConferences: "All conferences",
@@ -204,7 +204,7 @@ const en = {
     major: "Major",
     formerPlayers: "Former players (since 2016–17)",
     formerNote:
-      "From the team's past-season rosters. “After college” is estimated from those rosters: graduated when last listed as a senior or graduate student, transferred when the player appears on another Division I roster later. Tour links open each player's profile on the tour's official site.",
+      "From the team's past-season rosters. “After college” is estimated from those rosters: graduated when last listed as a senior or graduate student, transferred when the player appears on another college's roster later. Tour links open each player's profile on the tour's official site.",
     noFormer: "Past-season rosters not collected yet.",
     seasons: "Seasons",
     afterCollege: "After college",
@@ -349,7 +349,7 @@ const ja: Dictionary = {
   },
   colleges: {
     title: "アメリカの大学ゴルフ部",
-    lead: "NCAA の大学ゴルフ部のチームランキング、コーチの連絡先、現在のロスター、プロツアーで活躍する卒業生をまとめています（ディビジョン I・II・III）。",
+    lead: "米国の大学ゴルフ部のチームランキング、コーチの連絡先、現在のロスター、プロツアーで活躍する卒業生をまとめています（NCAA ディビジョン I・II・III、NAIA、NJCAA の短大）。",
     search: "大学名・カンファレンス・州で検索",
     allDivisions: "すべてのディビジョン",
     allConferences: "すべてのカンファレンス",
@@ -426,7 +426,7 @@ const ja: Dictionary = {
     major: "専攻",
     formerPlayers: "元選手（2016–17シーズン以降）",
     formerNote:
-      "各シーズンの公式ロスターから作成しています。「その後」はロスターからの推定です（最後の在籍シーズンが4年生・大学院生なら卒業、その後ほかのD1大学のロスターに載っていれば転校）。ツアーのリンクは各ツアー公式サイトの選手プロフィールを開きます。",
+      "各シーズンの公式ロスターから作成しています。「その後」はロスターからの推定です（最後の在籍シーズンが4年生・大学院生なら卒業、その後ほかの大学のロスターに載っていれば転校）。ツアーのリンクは各ツアー公式サイトの選手プロフィールを開きます。",
     noFormer: "過去のロスターは未収集です。",
     seasons: "在籍シーズン",
     afterCollege: "その後",

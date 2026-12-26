@@ -1,0 +1,37 @@
+{
+ "slug": "johnson",
+ "athletics_url": "https://johnsonu.edu/athletics",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://johnsonroyals.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://johnsonu.edu/athletics/",
+ "requests": [
+  {
+   "url": "https://johnsonroyals.com/sports/mgolf",
+   "status": 403
+  },
+  {
+   "url": "https://johnsonroyals.com/sports/mgolf/roster",
+   "status": 403
+  },
+  {
+   "url": "https://johnsonroyals.com/sports/mgolf",
+   "status": 403
+  },
+  {
+   "url": "https://johnsonu.edu/staff-directory",
+   "status": 404
+  }
+ ]
+}

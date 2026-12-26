@@ -1,0 +1,193 @@
+{
+ "slug": "soka-university-of-america",
+ "athletics_url": "https://www.soka.edu/student-life/athletics-soka",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://sokaathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://sokaathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://sokaathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Joaquin Belmonte",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Pasadena, Calif.",
+     "country": "US",
+     "previous_school": "La Salle College Preparatory",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Elijah Delacruz",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Elk Grove, Calif.",
+     "country": "US",
+     "previous_school": "Franklin High School",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Tse-Shiun Ho",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Irvine, Calif.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Nobuaki Mita",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Torrance, Calif.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "3rd"
+    },
+    {
+     "name": "Ethan Tseng",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "3rd"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Curtis Robinson",
+     "title": "Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://sokaathletics.com/sports/mens-golf/roster"
+    }
+   ]
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://sokaathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://sokaathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://sokaathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Enkhjargal Batjargal",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "1st"
+    },
+    {
+     "name": "Mariah Brooks",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Buena Park, Calif.",
+     "country": "US",
+     "previous_school": "Los Alamitos High School",
+     "class_raw": "3rd"
+    },
+    {
+     "name": "Erkhbilguun Byarbaya",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "1st"
+    },
+    {
+     "name": "Gabriela Diaz",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Tustin, Cali.",
+     "country": null,
+     "previous_school": "Tustin High School",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Ryanne Padayhag",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Ewa Beach, Hawaii",
+     "country": "US",
+     "previous_school": "James Campbell High School",
+     "class_raw": "4th"
+    },
+    {
+     "name": "Beini Tang",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Shenzhen, China",
+     "country": "CN",
+     "previous_school": "Shenzhen Academy of International Education",
+     "class_raw": "4th"
+    },
+    {
+     "name": "Mizuki Yano",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Hyogo, Japan",
+     "country": "JP",
+     "previous_school": "Kansai Soka High School",
+     "class_raw": "4th"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Curtis Robinson",
+     "title": "Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://sokaathletics.com/sports/womens-golf/roster"
+    }
+   ]
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.soka.edu/student-life/athletics-soka",
+ "requests": [
+  {
+   "url": "https://sokaathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://sokaathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.soka.edu/staff-directory",
+   "status": 404
+  },
+  {
+   "url": "https://sokaathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://sokaathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.soka.edu/staff-directory",
+   "status": 404
+  }
+ ]
+}
