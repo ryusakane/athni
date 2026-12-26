@@ -9,6 +9,10 @@ type ProgramCell = {
   rank: number | null;
   season: string | null;
   roster: number | null;
+  /** International players' share of the current roster, 0–1. */
+  intlShare: number | null;
+  /** More international players than the proposed 2029–30 cap allows for this roster size. */
+  intlOverCap: boolean;
   japanese: number;
   japaneseSince2016: number;
   collected: boolean;
@@ -124,6 +128,7 @@ export function CollegeTable({ lang, rows }: { lang: Locale; rows: CollegeRow[] 
                 <th className="py-2 pr-4 font-medium">{t.conference}</th>
                 <th className="py-2 pr-4 font-medium">{t.state}</th>
                 <th className="py-2 pr-4 text-right font-medium">{t.roster}</th>
+                <th className="whitespace-nowrap py-2 pr-4 text-right font-medium">{t.intlShare}</th>
                 <th className="whitespace-nowrap py-2 pr-4 text-right font-medium">{t.japanese}</th>
                 <th className="whitespace-nowrap py-2 text-right font-medium">{t.japaneseSince2016}</th>
               </tr>
@@ -153,6 +158,11 @@ export function CollegeTable({ lang, rows }: { lang: Locale; rows: CollegeRow[] 
                     <td className="py-2 pr-4 text-foreground/70">{r.conference ?? "—"}</td>
                     <td className="py-2 pr-4 text-foreground/70">{r.state ?? "—"}</td>
                     <td className="py-2 pr-4 text-right tabular-nums">{p?.roster ?? "—"}</td>
+                    <td
+                      className={`py-2 pr-4 text-right tabular-nums ${p?.intlOverCap ? "text-red-600 dark:text-red-400" : ""}`}
+                    >
+                      {p?.intlShare == null ? "—" : `${Math.round(p.intlShare * 100)}%`}
+                    </td>
                     <td className="py-2 pr-4 text-right tabular-nums">{p?.japanese || ""}</td>
                     <td className="py-2 text-right tabular-nums">{p?.japaneseSince2016 || ""}</td>
                   </tr>
