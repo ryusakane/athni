@@ -17,6 +17,9 @@
 | 気象庁 過去の気象データ | https://www.data.jma.go.jp/stats/etrn/ | 観測所ごとの日別天候・気温・風・降水量 | HTML | 各大会日 | 政府標準利用規約 (出典明記で利用可) |
 | tenki.jp 過去の天気 (日本気象協会) | https://tenki.jp/past/ | 気象庁観測値に基づく日別の天気・最高/最低気温 | HTML | 気象庁ページが取得できなかった日 (大半) | 規約未確認。気温などの観測値自体は気象庁データ |
 | 各ゴルフ場の公式サイト・100yardage.com・GDO・楽天GORA | 各 `reference/courses.json` の source_url | コースレート・スロープ・ヤーデージ・所在地 | HTML | 19コース | 未確認 (数値の事実情報として利用) |
+| ゴルフ場ランキング倶楽部 (100yardage.com) | https://www.100yardage.com/ (各コースページ) | 男子コースレート・スロープ・ヤーデージ (ティー別) | HTML | 約190コース (スロープは約100コース) | robots.txt の Crawl-delay 5秒を守って取得。数値の事実情報として利用 |
+| 楽天GORA コース情報 (JGA ハンディキャップ倶楽部連携) | https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/{id} | 男女コースレート・ヤーデージ・パー (ルート・グリーン・ティー別) | HTML | 約190コース | 数値の事実情報として利用 |
+| USGA National Course Rating Database | https://ncrdb.usga.org/ | 米国会場のコースレート・スロープ | HTML | 22コース | 数値の事実情報として利用 |
 
 ## 2026-10-05 追加分
 

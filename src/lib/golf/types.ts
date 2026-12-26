@@ -38,6 +38,10 @@ export type CourseTee = {
   yardage: number | null;
   course_rating: number | null;
   slope_rating: number | null;
+  /** Page the rating and slope were taken from. */
+  source_url?: string | null;
+  /** Internal note on how the values were checked. */
+  note?: string | null;
 };
 
 export type Tournament = {
