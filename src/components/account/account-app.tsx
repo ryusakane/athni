@@ -108,7 +108,7 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
       </div>
       <div className="mt-8 space-y-6">
         {/* Messages with coaches and notifications (0020_messages_notifications.sql). */}
-        <InboxLinks lang={lang} />
+        {profile.role !== "admin" && <InboxLinks lang={lang} />}
         {profile.role === "student" && (
           <IdentityStep lang={lang} studentId={profile.id}>
             <StudentDashboard lang={lang} studentId={profile.id} asParent={false} view="home" />
@@ -122,6 +122,11 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
           />
         )}
         {profile.role === "coach" && <CoachDashboard lang={lang} coachId={profile.id} />}
+        {profile.role === "admin" && (
+          <Link href={`/${lang}/admin/`} className={secondaryButtonClass}>
+            {t.account.adminLink}
+          </Link>
+        )}
       </div>
     </div>
   );
