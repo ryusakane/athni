@@ -111,5 +111,14 @@ export async function loadTournamentRows(id: string): Promise<Dataset> {
     "id",
     results.map((r) => r.player_id),
   );
-  return around({ ...empty(), tournaments, tournament_results: results, players });
+  const data = await around({ ...empty(), tournaments, tournament_results: results, players });
+  // The course's published tees, shown when the tee used at the tournament is not known.
+  const courseTees = await byIds<Dataset["course_tees"][number]>(
+    "course_tees",
+    "course_id",
+    tournaments.map((t) => t.course_id),
+  );
+  const known = new Set(data.course_tees.map((t) => t.id));
+  data.course_tees.push(...courseTees.filter((t) => !known.has(t.id)));
+  return normalizeNumbers(data);
 }

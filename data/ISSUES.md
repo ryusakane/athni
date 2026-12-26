@@ -1,6 +1,418 @@
 # 要確認事項 (build.py が自動生成)
 
-- `jga-japan-amateur-2016-boys`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `hga-amateur-2016-boys`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-amateur-2016-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2016-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2016-boys`: source header: 171名 (欠場6名); field_size_total = starters (165)
+- `hga-amateur-2017-boys`: コース情報未登録: 早来カントリー倶楽部（北）
+- `hga-amateur-2017-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2017-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2017-boys`: source header: 168名 (欠場5名); field_size_total = starters (163)
+- `hga-amateur-2018-boys`: 使用ティー不明: hokkaido-brooks-cc 7232y
+- `hga-amateur-2018-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2018-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2018-boys`: source header: 173名 (欠場5名); field_size_total = starters (168)
+- `hga-amateur-2019-boys`: コース情報未登録: 札幌ベイゴルフ倶楽部
+- `hga-amateur-2019-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2019-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2019-boys`: source header: 167名 (欠場2名); field_size_total = starters (165)
+- `hga-amateur-2021-boys`: コース情報未登録: GOLF5カントリー美唄コース
+- `hga-amateur-2021-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2021-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2021-boys`: source header: 154名 (欠場18名); field_size_total = starters (136)
+- `hga-amateur-2022-boys`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-amateur-2022-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2022-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2022-boys`: source header: 115名 (欠場6名); field_size_total = starters (109)
+- `hga-amateur-2023-boys`: 使用ティー不明: hokkaido-brooks-cc 7237y
+- `hga-amateur-2023-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2023-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2023-boys`: source header: 107名 (欠場8名); field_size_total = starters (99)
+- `hga-amateur-2024-boys`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-amateur-2024-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2024-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2024-boys`: source header: 145名 (欠場2名); field_size_total = starters (143)
+- `hga-amateur-2025-boys`: コース情報未登録: 恵庭カントリー倶楽部（支笏・摩周）
+- `hga-amateur-2025-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2025-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2025-boys`: source header: 172名 (欠場1名); field_size_total = starters (171)
+- `hga-amateur-2026-boys`: コース情報未登録: 小樽カントリー倶楽部（新）
+- `hga-amateur-2026-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2026-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2026-boys`: source header: 174名 (欠場7名); field_size_total = starters (167)
+- `hga-amateur-qualifier-2016-02-boys`: コース情報未登録: 滝のカントリークラブ（中・西）
+- `hga-amateur-qualifier-2016-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2016-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2016-02-boys`: source title names the following season ('2016'); qualifier was played in 2016
+- `hga-amateur-qualifier-2016-02-boys`: source header: 70名 (欠場1名); field_size_total = starters (69)
+- `hga-amateur-qualifier-2016-06-boys`: コース情報未登録: 大雪山カントリークラブ（東）
+- `hga-amateur-qualifier-2016-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2016-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2016-06-boys`: source title names the following season ('2016'); qualifier was played in 2016
+- `hga-amateur-qualifier-2016-06-boys`: source header: 67名 (欠場2名); field_size_total = starters (65)
+- `hga-amateur-qualifier-2016-07-boys`: コース情報未登録: 帯広カントリークラブ
+- `hga-amateur-qualifier-2016-07-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2016-07-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2016-07-boys`: source title names the following season ('2016'); qualifier was played in 2016
+- `hga-amateur-qualifier-2016-07-boys`: source header: 49名 (欠場2名); field_size_total = starters (47)
+- `hga-amateur-qualifier-2017-01-boys`: コース情報未登録: クラークカントリークラブ(西→東)
+- `hga-amateur-qualifier-2017-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2017-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2017-01-boys`: source title names the following season ('2017'); qualifier was played in 2017
+- `hga-amateur-qualifier-2017-01-boys`: source header: 42名 (欠場1名); field_size_total = starters (41)
+- `hga-amateur-qualifier-2017-04-boys`: コース情報未登録: 札幌北広島ゴルフ倶楽部（東）
+- `hga-amateur-qualifier-2017-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2017-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2017-04-boys`: source title names the following season ('2017'); qualifier was played in 2017
+- `hga-amateur-qualifier-2017-04-boys`: source header: 87名 (欠場4名); field_size_total = starters (83)
+- `hga-amateur-qualifier-2017-08-boys`: コース情報未登録: 釧路カントリークラブ（東）
+- `hga-amateur-qualifier-2017-08-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2017-08-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2017-08-boys`: source title names the following season ('2017'); qualifier was played in 2017
+- `hga-amateur-qualifier-2017-08-boys`: source header: 94名 (欠場3名); field_size_total = starters (91)
+- `hga-amateur-qualifier-2018-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2018-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2018-02-boys`: source title names the following season ('2018'); qualifier was played in 2018
+- `hga-amateur-qualifier-2018-02-boys`: source header: 66名 (欠場3名); field_size_total = starters (63)
+- `hga-amateur-qualifier-2018-03-boys`: コース情報未登録: シャトレーゼカントリークラブマサリカップ
+- `hga-amateur-qualifier-2018-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2018-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2018-03-boys`: source title names the following season ('2018'); qualifier was played in 2018
+- `hga-amateur-qualifier-2018-03-boys`: source header: 89名 (欠場3名); field_size_total = starters (86)
+- `hga-amateur-qualifier-2018-07-boys`: コース情報未登録: 北見カントリークラブ
+- `hga-amateur-qualifier-2018-07-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2018-07-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2018-07-boys`: source title names the following season ('2018'); qualifier was played in 2018
+- `hga-amateur-qualifier-2018-07-boys`: source header: 42名 (欠場0名); field_size_total = starters (42)
+- `hga-amateur-qualifier-2019-01-boys`: コース情報未登録: 札幌南ゴルフクラブ
+- `hga-amateur-qualifier-2019-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-01-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-01-boys`: source header: 73名 (欠場1名); field_size_total = starters (72)
+- `hga-amateur-qualifier-2019-02-boys`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-amateur-qualifier-2019-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-02-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-02-boys`: source header: 68名 (欠場1名); field_size_total = starters (67)
+- `hga-amateur-qualifier-2019-03-boys`: コース情報未登録: 新奈井江カントリークラブ
+- `hga-amateur-qualifier-2019-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-03-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-03-boys`: source header: 57名 (欠場2名); field_size_total = starters (55)
+- `hga-amateur-qualifier-2019-05-boys`: コース情報未登録: 北海道クラシックゴルフクラブ帯広
+- `hga-amateur-qualifier-2019-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-05-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-05-boys`: source header: 73名 (欠場1名); field_size_total = starters (72)
+- `hga-amateur-qualifier-2020-04-boys`: コース情報未登録: ハッピーバレーゴルフクラブ札幌
+- `hga-amateur-qualifier-2020-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2020-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2020-04-boys`: source title names the following season ('2021'); qualifier was played in 2020
+- `hga-amateur-qualifier-2020-04-boys`: source header: 97名 (欠場6名); field_size_total = starters (91)
+- `hga-amateur-qualifier-2020-05-boys`: コース情報未登録: 北海道ゴルフ倶楽部
+- `hga-amateur-qualifier-2020-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2020-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2020-05-boys`: source title names the following season ('2021'); qualifier was played in 2020
+- `hga-amateur-qualifier-2020-05-boys`: source header: 61名 (欠場7名); field_size_total = starters (54)
+- `hga-amateur-qualifier-2020-07-boys`: コース情報未登録: フォレスト旭川カントリークラブ
+- `hga-amateur-qualifier-2020-07-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2020-07-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2020-07-boys`: source title names the following season ('2021'); qualifier was played in 2020
+- `hga-amateur-qualifier-2020-07-boys`: source header: 68名 (欠場1名); field_size_total = starters (67)
+- `hga-amateur-qualifier-2021-01-boys`: コース情報未登録: 札幌ゴルフ倶楽部（由仁）
+- `hga-amateur-qualifier-2021-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2021-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2021-01-boys`: source title names the following season ('2022'); qualifier was played in 2021
+- `hga-amateur-qualifier-2021-01-boys`: source header: 114名 (欠場5名); field_size_total = starters (109)
+- `hga-amateur-qualifier-2021-06-boys`: コース情報未登録: 旭川ゴルフ俱楽部
+- `hga-amateur-qualifier-2021-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2021-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2021-06-boys`: source title names the following season ('2022'); qualifier was played in 2021
+- `hga-amateur-qualifier-2021-06-boys`: source header: 55名 (欠場2名); field_size_total = starters (53)
+- `hga-amateur-qualifier-2022-01-boys`: コース情報未登録: エムズゴルフクラブ
+- `hga-amateur-qualifier-2022-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-01-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-01-boys`: source header: 116名 (欠場5名); field_size_total = starters (111)
+- `hga-amateur-qualifier-2022-02-boys`: コース情報未登録: 真駒内カントリークラブ（藻岩コース）
+- `hga-amateur-qualifier-2022-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-02-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-02-boys`: source header: 75名 (欠場6名); field_size_total = starters (69)
+- `hga-amateur-qualifier-2022-03-boys`: コース情報未登録: 札幌南ゴルフクラブ駒丘コース
+- `hga-amateur-qualifier-2022-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-03-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-03-boys`: source header: 66名 (欠場3名); field_size_total = starters (63)
+- `hga-amateur-qualifier-2022-04-boys`: 使用ティー不明: hokkaido-brooks-cc 6982y
+- `hga-amateur-qualifier-2022-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-04-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-04-boys`: source header: 96名 (欠場10名); field_size_total = starters (86)
+- `hga-amateur-qualifier-2023-01-boys`: コース情報未登録: 札幌エルムカントリークラブ（東コース）
+- `hga-amateur-qualifier-2023-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-01-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-01-boys`: source header: 98名 (欠場5名); field_size_total = starters (93)
+- `hga-amateur-qualifier-2023-03-boys`: コース情報未登録: 札幌エルムカントリークラブ（東コース）
+- `hga-amateur-qualifier-2023-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-03-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-03-boys`: source header: 109名 (欠場4名); field_size_total = starters (105)
+- `hga-amateur-qualifier-2023-04-boys`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-amateur-qualifier-2023-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-04-boys`: source prints the date as '2023/09/20 - 2022/09/20'; one-day qualifier, end date set to start date
+- `hga-amateur-qualifier-2023-04-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-04-boys`: source header: 93名 (欠場5名); field_size_total = starters (88)
+- `hga-amateur-qualifier-2023-06-boys`: コース情報未登録: 旭川国際カントリークラブ
+- `hga-amateur-qualifier-2023-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-06-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-06-boys`: source header: 38名 (欠場3名); field_size_total = starters (35)
+- `hga-amateur-qualifier-2024-01-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-amateur-qualifier-2024-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2024-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2024-01-boys`: source title names the following season ('2025'); qualifier was played in 2024
+- `hga-amateur-qualifier-2024-01-boys`: source header: 133名 (欠場6名); field_size_total = starters (127)
+- `hga-amateur-qualifier-2024-02-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-amateur-qualifier-2024-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2024-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2024-02-boys`: source title names the following season ('2025'); qualifier was played in 2024
+- `hga-amateur-qualifier-2024-02-boys`: source header: 129名 (欠場6名); field_size_total = starters (123)
+- `hga-amateur-qualifier-2024-03-boys`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-amateur-qualifier-2024-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2024-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2024-03-boys`: source title names the following season ('2025'); qualifier was played in 2024
+- `hga-amateur-qualifier-2024-03-boys`: source header: 64名 (欠場4名); field_size_total = starters (60)
+- `hga-amateur-qualifier-2025-02-boys`: コース情報未登録: ハッピーバレーゴルフクラブ札幌（伊達山・金沢）
+- `hga-amateur-qualifier-2025-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-02-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-02-boys`: source header: 146名 (欠場10名); field_size_total = starters (136)
+- `hga-amateur-qualifier-2025-03-boys`: コース情報未登録: 千歳空港カントリークラブ（せきれい・はくちょう）
+- `hga-amateur-qualifier-2025-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-03-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-03-boys`: source header: 102名 (欠場7名); field_size_total = starters (95)
+- `hga-amateur-qualifier-2025-04-boys`: コース情報未登録: オホーツクカントリークラブ
+- `hga-amateur-qualifier-2025-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-04-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-04-boys`: source header: 90名 (欠場2名); field_size_total = starters (88)
+- `hga-amateur-qualifier-2025-05-boys`: コース情報未登録: 旭川ゴルフ倶楽部
+- `hga-amateur-qualifier-2025-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-05-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-05-boys`: source header: 58名 (欠場6名); field_size_total = starters (52)
+- `hga-amateur-qualifier-2026-01-boys`: コース情報未登録: 札幌ベイゴルフ倶楽部
+- `hga-amateur-qualifier-2026-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-01-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-01-boys`: source header: 72名 (欠場2名); field_size_total = starters (70)
+- `hga-amateur-qualifier-2026-03-boys`: コース情報未登録: 北海道クラシックゴルフクラブ帯広（クラシック）
+- `hga-amateur-qualifier-2026-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-03-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-03-boys`: source header: 82名 (欠場2名); field_size_total = starters (80)
+- `hga-amateur-qualifier-2026-05-boys`: コース情報未登録: 登別カントリー倶楽部
+- `hga-amateur-qualifier-2026-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-05-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-05-boys`: source header: 98名 (欠場8名); field_size_total = starters (90)
+- `hga-amateur-qualifier-2026-06-boys`: コース情報未登録: 旭川大雪山カントリークラブ（東）
+- `hga-amateur-qualifier-2026-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-06-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-06-boys`: source header: 56名 (欠場3名); field_size_total = starters (53)
+- `hga-junior-2016-boys-15-17`: コース情報未登録: 樽前カントリークラブ（南・中）
+- `hga-junior-2016-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2016-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2016-boys-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2016-boys-15-17`: source note: 3 以上3名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2016-boys-15-17`: source header: 14名 (欠場0名); field_size_total = starters (14)
+- `hga-junior-2016-girls-15-17`: コース情報未登録: 樽前カントリークラブ（南・中）
+- `hga-junior-2016-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2016-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2016-girls-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2016-girls-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2016-girls-15-17`: source header: 12名 (欠場1名); field_size_total = starters (11)
+- `hga-junior-2017-boys-15-17`: コース情報未登録: 札幌エルムカントリークラブ（東）
+- `hga-junior-2017-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2017-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2017-boys-15-17`: source note: 2 以上２名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2017-boys-15-17`: source header: 18名 (欠場2名); field_size_total = starters (16)
+- `hga-junior-2017-girls-15-17`: コース情報未登録: 札幌エルムカントリークラブ（東）
+- `hga-junior-2017-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2017-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2017-girls-15-17`: source note: 4 以上４名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2017-girls-15-17`: source header: 11名 (欠場0名); field_size_total = starters (11)
+- `hga-junior-2018-boys-15-17`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-junior-2018-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2018-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2018-boys-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2018-boys-15-17`: source header: 27名 (欠場0名); field_size_total = starters (27)
+- `hga-junior-2018-girls-15-17`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-junior-2018-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2018-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2018-girls-15-17`: source note: 3 以上3名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2018-girls-15-17`: source header: 19名 (欠場0名); field_size_total = starters (19)
+- `hga-junior-2019-boys-15-17`: コース情報未登録: 新千歳カントリークラブ（ハマナス）
+- `hga-junior-2019-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2019-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2019-boys-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2019-boys-15-17`: source note: 4 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2019-boys-15-17`: source header: 22名 (欠場0名); field_size_total = starters (22)
+- `hga-junior-2019-girls-15-17`: コース情報未登録: 新千歳カントリークラブ（ハマナス）
+- `hga-junior-2019-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2019-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2019-girls-15-17`: source note: 3 以上3名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2019-girls-15-17`: source header: 18名 (欠場0名); field_size_total = starters (18)
+- `hga-junior-2021-boys-15-17`: コース情報未登録: エムズゴルフクラブ
+- `hga-junior-2021-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2021-boys-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2021-boys-15-17`: source header: 17名 (欠場1名); field_size_total = starters (16)
+- `hga-junior-2021-girls-15-17`: コース情報未登録: エムズゴルフクラブ
+- `hga-junior-2021-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2021-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2021-girls-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2021-girls-15-17`: source header: 13名 (欠場0名); field_size_total = starters (13)
+- `hga-junior-2022-boys-15-17`: コース情報未登録: 札幌スコットヒルゴルフ倶楽部
+- `hga-junior-2022-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2022-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2022-boys-15-17`: source note: 4 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2022-boys-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2022-girls-15-17`: コース情報未登録: 札幌スコットヒルゴルフ倶楽部
+- `hga-junior-2022-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2022-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2022-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2022-girls-15-17`: source header: 15名 (欠場1名); field_size_total = starters (14)
+- `hga-junior-2023-boys-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2023-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2023-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2023-boys-15-17`: source note: 4 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2023-boys-15-17`: source header: 25名 (欠場2名); field_size_total = starters (23)
+- `hga-junior-2023-girls-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2023-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2023-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2023-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2023-girls-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2024-boys-15-17`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-junior-2024-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2024-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2024-boys-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2024-boys-15-17`: source header: 27名 (欠場0名); field_size_total = starters (27)
+- `hga-junior-2024-girls-15-17`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-junior-2024-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2024-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2024-girls-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2024-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2024-girls-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2025-boys-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2025-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2025-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2025-boys-15-17`: source note: 3 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2025-boys-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2025-girls-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2025-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2025-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2025-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2025-girls-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2026-boys-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2026-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2026-boys-15-17`: source note: 4 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2026-boys-15-17`: source header: 14名 (欠場1名); field_size_total = starters (13)
+- `hga-junior-2026-girls-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2026-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2026-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2026-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2026-girls-15-17`: source header: 13名 (欠場1名); field_size_total = starters (12)
+- `hga-open-2016-boys`: 使用ティー不明: hokkaido-brooks-cc 7188y
+- `hga-open-2016-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2016-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2016-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2016-boys`: source header: 142名 (欠場7名); field_size_total = starters (135)
+- `hga-open-2017-boys`: コース情報未登録: 桂ゴルフ倶楽部
+- `hga-open-2017-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2017-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2017-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2017-boys`: source header: 142名 (欠場0名); field_size_total = starters (142)
+- `hga-open-2018-boys`: コース情報未登録: 桂ゴルフ倶楽部
+- `hga-open-2018-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2018-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2018-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2018-boys`: par not derivable from to-par column
+- `hga-open-2018-boys`: source header: 147名 (欠場3名); field_size_total = starters (144)
+- `hga-open-2021-boys`: コース情報未登録: エミナゴルフクラブ
+- `hga-open-2021-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2021-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2021-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2021-boys`: source header: 93名 (欠場2名); field_size_total = starters (91)
+- `hga-open-2022-boys`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-open-2022-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2022-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2022-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2022-boys`: source header: 78名 (欠場5名); field_size_total = starters (73)
+- `hga-open-2023-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2023-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2023-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2023-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2023-boys`: source header: 93名 (欠場1名); field_size_total = starters (92)
+- `hga-open-2024-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2024-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2024-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2024-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2024-boys`: source header: 89名 (欠場5名); field_size_total = starters (84)
+- `hga-open-2025-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2025-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2025-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2025-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2025-boys`: source header: 106名 (欠場1名); field_size_total = starters (105)
+- `hga-open-2026-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2026-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2026-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2026-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2026-boys`: source header: 108名 (欠場4名); field_size_total = starters (104)
+- `hga-womens-amateur-2016-girls`: 使用ティー不明: tsukisappu-gc 6303y
+- `hga-womens-amateur-2016-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2016-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2016-girls`: source header: 57名 (欠場0名); field_size_total = starters (57)
+- `hga-womens-amateur-2017-girls`: コース情報未登録: 札幌南ゴルフクラブ
+- `hga-womens-amateur-2017-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2017-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2017-girls`: source header: 53名 (欠場3名); field_size_total = starters (50)
+- `hga-womens-amateur-2018-girls`: コース情報未登録: 茨戸カントリークラブ
+- `hga-womens-amateur-2018-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2018-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2018-girls`: source header: 56名 (欠場0名); field_size_total = starters (56)
+- `hga-womens-amateur-2019-girls`: コース情報未登録: シャムロックカントリー倶楽部
+- `hga-womens-amateur-2019-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2019-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2019-girls`: source header: 39名 (欠場0名); field_size_total = starters (39)
+- `hga-womens-amateur-2021-girls`: 使用ティー不明: tsukisappu-gc 6321y
+- `hga-womens-amateur-2021-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2021-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2021-girls`: source header: 34名 (欠場2名); field_size_total = starters (32)
+- `hga-womens-amateur-2022-girls`: コース情報未登録: ハッピーバレーゴルフクラブ札幌（OUT/青山・IN/金沢）
+- `hga-womens-amateur-2022-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2022-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2022-girls`: source header: 38名 (欠場1名); field_size_total = starters (37)
+- `hga-womens-amateur-2023-girls`: コース情報未登録: 札幌南ゴルフクラブ駒丘コース
+- `hga-womens-amateur-2023-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2023-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2023-girls`: source header: 47名 (欠場1名); field_size_total = starters (46)
+- `hga-womens-amateur-2024-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2024-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2024-girls`: source header: 44名 (欠場1名); field_size_total = starters (43)
+- `hga-womens-amateur-2025-girls`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-womens-amateur-2025-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2025-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2025-girls`: source header: 38名 (欠場0名); field_size_total = starters (38)
+- `hga-womens-amateur-2026-girls`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-womens-amateur-2026-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2026-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2026-girls`: source header: 42名 (欠場0名); field_size_total = starters (42)
+- `jga-japan-amateur-2016-boys`: 使用ティー不明: hokkaido-brooks-cc Noney
 - `jga-japan-amateur-2016-boys`: source page title: 2016年度(第101回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2016-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-amateur-2016-boys`: 107 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -8,7 +420,7 @@
 - `jga-japan-amateur-2016-boys`: school_prefecture not published
 - `jga-japan-amateur-2016-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-amateur-2016-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2016/03-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2016/03-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2016/03-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2016/03-0/pairing1.html
-- `jga-japan-amateur-2017-boys`: コース情報未登録: 広島カンツリー倶楽部 八本松コース
+- `jga-japan-amateur-2017-boys`: 使用ティー不明: hiroshima-cc-hachihommatsu Noney
 - `jga-japan-amateur-2017-boys`: source page title: 2017年度(第102回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2017-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-amateur-2017-boys`: 106 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -16,7 +428,7 @@
 - `jga-japan-amateur-2017-boys`: school_prefecture not published
 - `jga-japan-amateur-2017-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-amateur-2017-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2017/03-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2017/03-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2017/03-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2017/03-0/pairing1.html
-- `jga-japan-amateur-2019-boys`: コース情報未登録: 伊勢カントリークラブ
+- `jga-japan-amateur-2019-boys`: 使用ティー不明: ise-cc Noney
 - `jga-japan-amateur-2019-boys`: source page title: 2019年度(第104回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2019-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-amateur-2019-boys`: 128 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -24,7 +436,7 @@
 - `jga-japan-amateur-2019-boys`: school_prefecture not published
 - `jga-japan-amateur-2019-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-amateur-2019-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2019/03-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2019/03-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2019/03-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2019/03-0/pairing1.html
-- `jga-japan-amateur-2021-boys`: コース情報未登録: 大利根カントリークラブ 西コース
+- `jga-japan-amateur-2021-boys`: 使用ティー不明: otone-cc-west Noney
 - `jga-japan-amateur-2021-boys`: source page title: 2021年度(第105回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2021-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-amateur-2021-boys`: 117 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -33,7 +445,7 @@
 - `jga-japan-amateur-2021-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-amateur-2021-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2021/03-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2021/03-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2021/03-0/pairing1.html
 - `jga-japan-amateur-2021-boys`: Round 4 suspended at 11:10 and cancelled (rain); championship decided over 54 holes (JGA news on top.html); round-4 column on fullreaderboard4.html is empty, results from fullreaderboard3.html
-- `jga-japan-amateur-2022-boys`: コース情報未登録: 広島カンツリー倶楽部 八本松コース
+- `jga-japan-amateur-2022-boys`: 使用ティー不明: hiroshima-cc-hachihommatsu Noney
 - `jga-japan-amateur-2022-boys`: source page title: 2022年度(第106回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2022-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-amateur-2022-boys`: 107 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -41,7 +453,7 @@
 - `jga-japan-amateur-2022-boys`: school_prefecture not published
 - `jga-japan-amateur-2022-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-amateur-2022-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2022/03-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2022/03-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2022/03-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2022/03-0/pairing1.html
-- `jga-japan-amateur-2023-boys`: コース情報未登録: ツキサップゴルフクラブ
+- `jga-japan-amateur-2023-boys`: 使用ティー不明: tsukisappu-gc Noney
 - `jga-japan-amateur-2023-boys`: source page title: 2023年度(第107回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2023-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-amateur-2023-boys`: 120 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -50,20 +462,20 @@
 - `jga-japan-amateur-2023-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-amateur-2023-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2023/03-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2023/03-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2023/03-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2023/03-0/pairing1.html
 - `jga-japan-amateur-2023-boys`: 卒業年度が一致しない: 丸尾 怜央 (日章学園高等学校) 2025 vs 2024
-- `jga-japan-amateur-2024-boys`: コース情報未登録: 廣野ゴルフ倶楽部
+- `jga-japan-amateur-2024-boys`: 使用ティー不明: hirono-gc Noney
 - `jga-japan-amateur-2024-boys`: source page title: Golf Genius :: 第108回 日本アマチュアゴルフ選手権競技
 - `jga-japan-amateur-2024-boys`: only 3 rounds (54 holes) shown in Golf Genius results; check whether a round was cancelled
 - `jga-japan-amateur-2024-boys`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-amateur-2024-boys`: school_prefecture not published
-- `jga-japan-amateur-2025-boys`: コース情報未登録: 横浜カントリークラブ 西コース
+- `jga-japan-amateur-2025-boys`: 使用ティー不明: yokohama-cc-west Noney
 - `jga-japan-amateur-2025-boys`: source page title: Golf Genius :: 第109回 日本アマチュアゴルフ選手権
 - `jga-japan-amateur-2025-boys`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-amateur-2025-boys`: school_prefecture not published
-- `jga-japan-amateur-2026-boys`: コース情報未登録: 四日市カンツリー倶楽部
+- `jga-japan-amateur-2026-boys`: 使用ティー不明: yokkaichi-cc Noney
 - `jga-japan-amateur-2026-boys`: source page title: Golf Genius :: 第110回 日本アマチュアゴルフ選手権競技 Presented by カープレミア
 - `jga-japan-amateur-2026-boys`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-amateur-2026-boys`: school_prefecture not published
-- `jga-japan-open-2016-boys`: コース情報未登録: 狭山ゴルフ・クラブ
+- `jga-japan-open-2016-boys`: 使用ティー不明: sayama-gc Noney
 - `jga-japan-open-2016-boys`: source page title: 2016年度(第81回)日本オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-open-2016-boys`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-open-2016-boys`: 11 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -71,7 +483,7 @@
 - `jga-japan-open-2016-boys`: school_prefecture not published
 - `jga-japan-open-2016-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-open-2016-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2016/08-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2016/08-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2016/08-0/fullreaderboard3.html
-- `jga-japan-open-2018-boys`: コース情報未登録: 横浜カントリークラブ
+- `jga-japan-open-2018-boys`: 使用ティー不明: yokohama-cc-west Noney
 - `jga-japan-open-2018-boys`: source page title: 2018年度(第83回)日本オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-open-2018-boys`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-open-2018-boys`: 10 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -79,7 +491,7 @@
 - `jga-japan-open-2018-boys`: school_prefecture not published
 - `jga-japan-open-2018-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-open-2018-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2018/08-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2018/08-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2018/08-0/fullreaderboard3.html
-- `jga-japan-open-2019-boys`: コース情報未登録: 古賀ゴルフ・クラブ
+- `jga-japan-open-2019-boys`: 使用ティー不明: koga-gc Noney
 - `jga-japan-open-2019-boys`: source page title: 2019年度(第84回)日本オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-open-2019-boys`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-open-2019-boys`: 10 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -87,7 +499,7 @@
 - `jga-japan-open-2019-boys`: school_prefecture not published
 - `jga-japan-open-2019-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-open-2019-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2019/08-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2019/08-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2019/08-0/fullreaderboard3.html
-- `jga-japan-open-2021-boys`: コース情報未登録: 琵琶湖カントリー倶楽部
+- `jga-japan-open-2021-boys`: 使用ティー不明: biwako-cc Noney
 - `jga-japan-open-2021-boys`: source page title: 2021年度(第86回)日本オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-open-2021-boys`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-open-2021-boys`: 14 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -95,7 +507,7 @@
 - `jga-japan-open-2021-boys`: school_prefecture not published
 - `jga-japan-open-2021-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-open-2021-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2021/08-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2021/08-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2021/08-0/fullreaderboard3.html
-- `jga-japan-open-2022-boys`: コース情報未登録: 三甲ゴルフ倶楽部ジャパンコース
+- `jga-japan-open-2022-boys`: 使用ティー不明: sanko-gc-japan Noney
 - `jga-japan-open-2022-boys`: source page title: 2022年度(第87回)日本オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-open-2022-boys`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-open-2022-boys`: 8 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -103,7 +515,7 @@
 - `jga-japan-open-2022-boys`: school_prefecture not published
 - `jga-japan-open-2022-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-open-2022-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2022/08-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2022/08-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2022/08-0/fullreaderboard3.html
-- `jga-japan-open-2023-boys`: コース情報未登録: 茨木カンツリー倶楽部 西コース
+- `jga-japan-open-2023-boys`: 使用ティー不明: ibaraki-cc-west Noney
 - `jga-japan-open-2023-boys`: source page title: 2023年度(第88回)日本オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-open-2023-boys`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-open-2023-boys`: 9 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -111,16 +523,16 @@
 - `jga-japan-open-2023-boys`: school_prefecture not published
 - `jga-japan-open-2023-boys`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-open-2023-boys`: extra source pages: https://www.jga.or.jp/jga/jsp/2023/08-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2023/08-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2023/08-0/fullreaderboard3.html
-- `jga-japan-open-2024-boys`: コース情報未登録: 東京ゴルフ倶楽部
+- `jga-japan-open-2024-boys`: 使用ティー不明: tokyo-gc Noney
 - `jga-japan-open-2024-boys`: source page title: Golf Genius :: 第89回 日本オープンゴルフ選手権競技
 - `jga-japan-open-2024-boys`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-open-2024-boys`: school_prefecture not published
-- `jga-japan-open-2025-boys`: コース情報未登録: 日光カンツリー倶楽部
+- `jga-japan-open-2025-boys`: 使用ティー不明: nikko-cc Noney
 - `jga-japan-open-2025-boys`: source page title: Golf Genius :: 第90回 日本オープンゴルフ選手権
 - `jga-japan-open-2025-boys`: 8 amateur(s) could not be matched to a same-season school record and were excluded (affiliation not published in this result)
 - `jga-japan-open-2025-boys`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-open-2025-boys`: school_prefecture not published
-- `jga-japan-womens-amateur-2016-girls`: コース情報未登録: グランディ那須白河ゴルフクラブ EAST・SOUTHコース
+- `jga-japan-womens-amateur-2016-girls`: 使用ティー不明: grandee-nasu-shirakawa-gc Noney
 - `jga-japan-womens-amateur-2016-girls`: source page title: 2016年度(第58回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2016-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2016-girls`: 76 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -128,7 +540,7 @@
 - `jga-japan-womens-amateur-2016-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2016-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2016-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2016/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2016/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2016/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2016/02-0/pairing1.html
-- `jga-japan-womens-amateur-2017-girls`: コース情報未登録: 奈良国際ゴルフ倶楽部
+- `jga-japan-womens-amateur-2017-girls`: 使用ティー不明: nara-kokusai-gc Noney
 - `jga-japan-womens-amateur-2017-girls`: source page title: 2017年度(第59回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2017-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2017-girls`: 78 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -136,7 +548,7 @@
 - `jga-japan-womens-amateur-2017-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2017-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2017-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2017/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2017/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2017/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2017/02-0/pairing1.html
-- `jga-japan-womens-amateur-2018-girls`: コース情報未登録: 嵐山カントリークラブ
+- `jga-japan-womens-amateur-2018-girls`: 使用ティー不明: ranzan-cc Noney
 - `jga-japan-womens-amateur-2018-girls`: source page title: 2018年度(第60回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2018-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2018-girls`: 76 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -144,7 +556,7 @@
 - `jga-japan-womens-amateur-2018-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2018-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2018-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2018/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2018/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2018/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2018/02-0/pairing1.html
-- `jga-japan-womens-amateur-2019-girls`: コース情報未登録: エリエールゴルフクラブ松山
+- `jga-japan-womens-amateur-2019-girls`: 使用ティー不明: elleair-gc-matsuyama Noney
 - `jga-japan-womens-amateur-2019-girls`: source page title: 2019年度(第61回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2019-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2019-girls`: 91 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -152,7 +564,7 @@
 - `jga-japan-womens-amateur-2019-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2019-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2019-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2019/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2019/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2019/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2019/02-0/pairing1.html
-- `jga-japan-womens-amateur-2021-girls`: コース情報未登録: 大山ゴルフクラブ
+- `jga-japan-womens-amateur-2021-girls`: 使用ティー不明: daisen-gc Noney
 - `jga-japan-womens-amateur-2021-girls`: source page title: 2021年度(第62回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2021-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2021-girls`: 81 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -160,7 +572,7 @@
 - `jga-japan-womens-amateur-2021-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2021-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2021-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2021/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2021/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2021/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2021/02-0/pairing1.html
-- `jga-japan-womens-amateur-2022-girls`: コース情報未登録: 岐阜関カントリー倶楽部 東コース
+- `jga-japan-womens-amateur-2022-girls`: 使用ティー不明: gifu-seki-cc-east Noney
 - `jga-japan-womens-amateur-2022-girls`: source page title: 2022年度(第63回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2022-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2022-girls`: 94 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -168,7 +580,7 @@
 - `jga-japan-womens-amateur-2022-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2022-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2022-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2022/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2022/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2022/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2022/02-0/pairing1.html
-- `jga-japan-womens-amateur-2023-girls`: コース情報未登録: 秋田カントリー倶楽部
+- `jga-japan-womens-amateur-2023-girls`: 使用ティー不明: akita-cc Noney
 - `jga-japan-womens-amateur-2023-girls`: source page title: 2023年度(第64回)日本女子アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-amateur-2023-girls`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-amateur-2023-girls`: 96 player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -176,19 +588,19 @@
 - `jga-japan-womens-amateur-2023-girls`: school_prefecture not published
 - `jga-japan-womens-amateur-2023-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-amateur-2023-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2023/02-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2023/02-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2023/02-0/fullreaderboard3.html, https://www.jga.or.jp/jga/jsp/2023/02-0/pairing1.html
-- `jga-japan-womens-amateur-2024-girls`: コース情報未登録: 我孫子ゴルフ倶楽部
+- `jga-japan-womens-amateur-2024-girls`: 使用ティー不明: abiko-gc Noney
 - `jga-japan-womens-amateur-2024-girls`: source page title: Golf Genius :: 第65回 日本女子アマチュアゴルフ選手権競技
 - `jga-japan-womens-amateur-2024-girls`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-womens-amateur-2024-girls`: school_prefecture not published
-- `jga-japan-womens-amateur-2025-girls`: コース情報未登録: 名神八日市カントリー倶楽部
+- `jga-japan-womens-amateur-2025-girls`: 使用ティー不明: meishin-yokaichi-cc Noney
 - `jga-japan-womens-amateur-2025-girls`: source page title: Golf Genius :: 第66回 日本女子アマチュアゴルフ選手権
 - `jga-japan-womens-amateur-2025-girls`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-womens-amateur-2025-girls`: school_prefecture not published
-- `jga-japan-womens-amateur-2026-girls`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `jga-japan-womens-amateur-2026-girls`: 使用ティー不明: hokkaido-brooks-cc Noney
 - `jga-japan-womens-amateur-2026-girls`: source page title: Golf Genius :: 第67回 日本女子アマチュアゴルフ選手権競技 Presented by カープレミア
 - `jga-japan-womens-amateur-2026-girls`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-womens-amateur-2026-girls`: school_prefecture not published
-- `jga-japan-womens-open-2016-girls`: コース情報未登録: 烏山城カントリークラブ 二の丸・三の丸コース
+- `jga-japan-womens-open-2016-girls`: 使用ティー不明: karasuyamajo-cc Noney
 - `jga-japan-womens-open-2016-girls`: source page title: 2016年度(第49回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2016-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2016-girls`: 12 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -196,7 +608,7 @@
 - `jga-japan-womens-open-2016-girls`: school_prefecture not published
 - `jga-japan-womens-open-2016-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2016-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2016/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2016/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2016/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2017-girls`: コース情報未登録: 我孫子ゴルフ倶楽部
+- `jga-japan-womens-open-2017-girls`: 使用ティー不明: abiko-gc Noney
 - `jga-japan-womens-open-2017-girls`: source page title: 2017年度(第50回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2017-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2017-girls`: 11 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -204,7 +616,7 @@
 - `jga-japan-womens-open-2017-girls`: school_prefecture not published
 - `jga-japan-womens-open-2017-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2017-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2017/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2017/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2017/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2018-girls`: コース情報未登録: 千葉カントリークラブ 野田コース
+- `jga-japan-womens-open-2018-girls`: 使用ティー不明: chiba-cc-noda Noney
 - `jga-japan-womens-open-2018-girls`: source page title: 2018年度(第51回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2018-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2018-girls`: 7 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -212,7 +624,7 @@
 - `jga-japan-womens-open-2018-girls`: school_prefecture not published
 - `jga-japan-womens-open-2018-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2018-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2018/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2018/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2018/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2019-girls`: コース情報未登録: COCOPA RESORT CLUB 白山ヴィレッジゴルフコース Queenコース
+- `jga-japan-womens-open-2019-girls`: 使用ティー不明: hakusan-village-queen Noney
 - `jga-japan-womens-open-2019-girls`: source page title: 2019年度(第52回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2019-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2019-girls`: 10 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -220,7 +632,7 @@
 - `jga-japan-womens-open-2019-girls`: school_prefecture not published
 - `jga-japan-womens-open-2019-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2019-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2019/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2019/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2019/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2021-girls`: コース情報未登録: 烏山城カントリークラブ
+- `jga-japan-womens-open-2021-girls`: 使用ティー不明: karasuyamajo-cc Noney
 - `jga-japan-womens-open-2021-girls`: source page title: 2021年度(第54回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2021-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2021-girls`: 15 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -228,7 +640,7 @@
 - `jga-japan-womens-open-2021-girls`: school_prefecture not published
 - `jga-japan-womens-open-2021-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2021-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2021/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2021/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2021/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2022-girls`: コース情報未登録: 紫カントリークラブ すみれコース
+- `jga-japan-womens-open-2022-girls`: 使用ティー不明: murasaki-cc-sumire Noney
 - `jga-japan-womens-open-2022-girls`: source page title: 2022年度(第55回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2022-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2022-girls`: 19 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -236,7 +648,7 @@
 - `jga-japan-womens-open-2022-girls`: school_prefecture not published
 - `jga-japan-womens-open-2022-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2022-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2022/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2022/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2022/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2023-girls`: コース情報未登録: 芦原ゴルフクラブ 海コース
+- `jga-japan-womens-open-2023-girls`: 使用ティー不明: awara-gc-umi Noney
 - `jga-japan-womens-open-2023-girls`: source page title: 2023年度(第56回)日本女子オープンゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-womens-open-2023-girls`: leaderboards and pairing sheets publish no affiliation (pairing shows romaji names only); amateurs (@) included only where a same-school-year high-school record elsewhere in data/raw matched by exact name (see note)
 - `jga-japan-womens-open-2023-girls`: 15 amateur player(s) whose pairing affiliation is not a high school and who have no same-season high-school record were excluded (some may still be high-school students registered via a club)
@@ -244,7 +656,7 @@
 - `jga-japan-womens-open-2023-girls`: school_prefecture not published
 - `jga-japan-womens-open-2023-girls`: ranks are positions in the whole field; ties expanded to T-ranks from printed positions; cut = missed 36-hole cut
 - `jga-japan-womens-open-2023-girls`: extra source pages: https://www.jga.or.jp/jga/jsp/2023/07-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2023/07-0/fullreaderboard2.html, https://www.jga.or.jp/jga/jsp/2023/07-0/fullreaderboard3.html
-- `jga-japan-womens-open-2024-girls`: コース情報未登録: 大利根カントリークラブ 西コース
+- `jga-japan-womens-open-2024-girls`: 使用ティー不明: otone-cc-west Noney
 - `jga-japan-womens-open-2024-girls`: source page title: Golf Genius :: 第57回 日本女子オープンゴルフ選手権競技
 - `jga-japan-womens-open-2024-girls`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-womens-open-2024-girls`: school_prefecture not published
@@ -253,7 +665,7 @@
 - `jga-japan-womens-open-2025-girls`: 14 amateur(s) could not be matched to a same-season school record and were excluded (affiliation not published in this result)
 - `jga-japan-womens-open-2025-girls`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
 - `jga-japan-womens-open-2025-girls`: school_prefecture not published
-- `jga-japan-womens-open-2026-girls`: コース情報未登録: 宝塚ゴルフ倶楽部 旧コース
+- `jga-japan-womens-open-2026-girls`: 使用ティー不明: takarazuka-gc-old Noney
 - `jga-japan-womens-open-2026-girls`: source page title: Golf Genius :: 日本女子オープンゴルフ選手権
 - `jga-japan-womens-open-2026-girls`: 15 amateur(s) could not be matched to a same-season school record and were excluded (affiliation not published in this result)
 - `jga-japan-womens-open-2026-girls`: grade not published in this result; filled only where a same-school-year record elsewhere in data/raw (JGA junior preferred, else 高ゴ連/prefectural files) matched by exact name (see note)
@@ -264,7 +676,6 @@
 - `jga-junior-2016-boys-15-17`: yardage = round-1 total from https://www.jga.or.jp/jga/jsp/2016/04-0/summary1.html
 - `jga-junior-2016-boys-15-17`: Round 2 suspended by lightning and resumed 8/19; championship reduced to 36 holes (round 3 not played) per JGA news on top.html
 - `jga-junior-2016-boys-15-17`: Parsed programmatically from the HTML tables (python); totals checked against printed totals
-- `jga-junior-2016-girls-15-17`: コース情報未登録: 東京ゴルフ倶楽部
 - `jga-junior-2016-girls-15-17`: Final page prints rank only for first of tied group (★ = seed marker dropped); ties expanded to T-ranks from printed positions; to_par as printed
 - `jga-junior-2016-girls-15-17`: Missed-cut rows from fullreaderboard2.html; WD = in an earlier round board but not in the next
 - `jga-junior-2016-girls-15-17`: school_prefecture not published by JGA; extra source pages: https://www.jga.or.jp/jga/jsp/2016/04-2/fullreaderboard1.html
@@ -301,13 +712,12 @@
 - `jga-junior-2019-girls-15-17`: school_prefecture not published by JGA; extra source pages: https://www.jga.or.jp/jga/jsp/2019/04-2/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2019/04-2/fullreaderboard2.html
 - `jga-junior-2019-girls-15-17`: yardage = round-1 total from https://www.jga.or.jp/jga/jsp/2019/04-2/summary1.html
 - `jga-junior-2019-girls-15-17`: Parsed programmatically from the HTML tables (python); totals checked against printed totals
-- `jga-junior-2021-boys-15-17`: コース情報未登録: 日高カントリークラブ 東・西コース
 - `jga-junior-2021-boys-15-17`: Final page prints rank only for first of tied group (★ = seed marker dropped); ties expanded to T-ranks from printed positions; to_par as printed
 - `jga-junior-2021-boys-15-17`: Missed-cut rows from fullreaderboard2.html; WD = in an earlier round board but not in the next
 - `jga-junior-2021-boys-15-17`: school_prefecture not published by JGA; extra source pages: https://www.jga.or.jp/jga/jsp/2021/04-0/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2021/04-0/fullreaderboard2.html
 - `jga-junior-2021-boys-15-17`: yardage = round-1 total from https://www.jga.or.jp/jga/jsp/2021/04-0/summary1.html
 - `jga-junior-2021-boys-15-17`: Parsed programmatically from the HTML tables (python); totals checked against printed totals
-- `jga-junior-2021-girls-15-17`: コース情報未登録: 東京ゴルフ倶楽部
+- `jga-junior-2021-girls-15-17`: 使用ティー不明: tokyo-gc 6508y
 - `jga-junior-2021-girls-15-17`: Final page prints rank only for first of tied group (★ = seed marker dropped); ties expanded to T-ranks from printed positions; to_par as printed
 - `jga-junior-2021-girls-15-17`: Missed-cut rows from fullreaderboard2.html; WD = in an earlier round board but not in the next
 - `jga-junior-2021-girls-15-17`: school_prefecture not published by JGA; extra source pages: https://www.jga.or.jp/jga/jsp/2021/04-2/fullreaderboard1.html, https://www.jga.or.jp/jga/jsp/2021/04-2/fullreaderboard2.html
@@ -347,46 +757,45 @@
 - `jga-junior-2025-girls-15-17`: R1 and R2 published as 9-hole scores (format changed to 9+9+18 = 36 holes as a heat-stroke countermeasure per press reports); to_par as published
 - `jga-junior-2025-girls-15-17`: school_prefecture not published by JGA; extra source pages: https://www.jga.or.jp/championship/?evid=11856836161530022575
 - `jga-junior-2025-girls-15-17`: Transcribed via WebFetch summarization model in chunks; spot-checked row counts and sums only
-- `kougoren-special-2020-boys-team`: コース情報未登録: COCOPA RESORT CLUB白山ヴィレッジゴルフコース KINGコース
+- `kougoren-special-2020-boys-team`: 使用ティー不明: hakusan-village-king 6794y
 - `kougoren-special-2020-boys-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-special-2020-boys-team`: 2020年度 夏の全国高等学校ゴルフ選手権大会 (個人・団体) は新型コロナウイルス感染拡大のため中止。代わりに12月に団体のみの「全国高等学校ゴルフ選手権 特別大会」を開催 (https://nihon-kougoren.jp/2020extra/). This file is that special team event; there was no individual event.
-- `kougoren-special-2020-girls-team`: コース情報未登録: COCOPA RESORT CLUB白山ヴィレッジゴルフコース QUEENコース
 - `kougoren-special-2020-girls-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-special-2020-girls-team`: 2020年度 夏の全国高等学校ゴルフ選手権大会 (個人・団体) は新型コロナウイルス感染拡大のため中止。代わりに12月に団体のみの「全国高等学校ゴルフ選手権 特別大会」を開催 (https://nihon-kougoren.jp/2020extra/). This file is that special team event; there was no individual event.
 - `kougoren-special-2020-girls-team`: 広島国際学院: one member's name is blank in both result PDFs (glyph not embedded; row shows ③ 168 = 91 77). Name 栁 星空 (③) taken from the official 第1日 pairing sheet https://nihon-kougoren.jp/kougoren/wp-content/uploads/2020/09/dantai_kumi_1st_women.pdf (the only 広島国際学院 player not otherwise listed). Team days check: 254 = 83+80+91, 245 = 81+87+77.
-- `kougoren-spring-2016-boys-individual`: コース情報未登録: 富士スタジアムゴルフ倶楽部 南コース
+- `kougoren-spring-2016-boys-individual`: 使用ティー不明: fuji-stadium-south 7006y
 - `kougoren-spring-2016-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2016-boys-individual`: season_year = 年度 2016; this 春季大会 was played in March 2017 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2016-boys-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 144.
 - `kougoren-spring-2016-boys-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS; rounds actually played are kept in rounds (total null).
 - `kougoren-spring-2016-boys-individual`: Boys final PDF header is dated 2017年3月29日 but the schedule (and girls final PDF) gives 3月30日 as the final day; 2017-03-30 used.
-- `kougoren-spring-2016-girls-individual`: コース情報未登録: 富士スタジアムゴルフ倶楽部 北コース
+- `kougoren-spring-2016-girls-individual`: 使用ティー不明: fuji-stadium-north 6173y
 - `kougoren-spring-2016-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2016-girls-individual`: season_year = 年度 2016; this 春季大会 was played in March 2017 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2016-girls-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 142.
 - `kougoren-spring-2016-girls-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS; rounds actually played are kept in rounds (total null).
 - `kougoren-spring-2016-girls-individual`: Boys final PDF header is dated 2017年3月29日 but the schedule (and girls final PDF) gives 3月30日 as the final day; 2017-03-30 used.
 - `kougoren-spring-2016-girls-individual`: 卒業年度が一致しない: 薮田 梨花 (大阪桐蔭) 2019 vs 2018
-- `kougoren-spring-2017-boys-individual`: コース情報未登録: 富士スタジアムゴルフ倶楽部 南コース
+- `kougoren-spring-2017-boys-individual`: 使用ティー不明: fuji-stadium-south Noney
 - `kougoren-spring-2017-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2017-boys-individual`: season_year = 年度 2017; this 春季大会 was played in March 2018 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2017-boys-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 144.
 - `kougoren-spring-2017-boys-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS; rounds actually played are kept in rounds (total null).
 - `kougoren-spring-2017-boys-individual`: PDF has no yardage/par line; par 72 inferred from the printed to-par column.
-- `kougoren-spring-2017-girls-individual`: コース情報未登録: 富士スタジアムゴルフ倶楽部 北コース
+- `kougoren-spring-2017-girls-individual`: 使用ティー不明: fuji-stadium-north Noney
 - `kougoren-spring-2017-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2017-girls-individual`: season_year = 年度 2017; this 春季大会 was played in March 2018 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2017-girls-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 142.
 - `kougoren-spring-2017-girls-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS; rounds actually played are kept in rounds (total null).
 - `kougoren-spring-2017-girls-individual`: PDF has no yardage/par line; par 71 inferred from the printed to-par column.
 - `kougoren-spring-2017-girls-individual`: The 第1日目 girls PDF has no extractable names (text layer only has scores); R1 taken from the 2日目 PDF.
-- `kougoren-spring-2018-boys-individual`: コース情報未登録: 富士スタジアムゴルフ倶楽部 南コース
+- `kougoren-spring-2018-boys-individual`: 使用ティー不明: fuji-stadium-south 7001y
 - `kougoren-spring-2018-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2018-boys-individual`: season_year = 年度 2018; this 春季大会 was played in March 2019 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2018-boys-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 144.
 - `kougoren-spring-2018-boys-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS; rounds actually played are kept in rounds (total null).
 - `kougoren-spring-2018-boys-individual`: Final PDFs are dated 2019年3月28日 (same as the 2日目 PDFs); the event page schedule gives 3月29日 as the final day; 2019-03-29 used.
-- `kougoren-spring-2018-girls-individual`: コース情報未登録: 富士スタジアムゴルフ倶楽部 北コース
+- `kougoren-spring-2018-girls-individual`: 使用ティー不明: fuji-stadium-north 6302y
 - `kougoren-spring-2018-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2018-girls-individual`: season_year = 年度 2018; this 春季大会 was played in March 2019 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2018-girls-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 142.
@@ -412,7 +821,6 @@
 - `kougoren-spring-2022-boys-individual`: season_year = 年度 2022; this 春季大会 was played in March 2023 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2022-boys-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 144.
 - `kougoren-spring-2022-boys-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS; rounds actually played are kept in rounds (total null).
-- `kougoren-spring-2022-girls-individual`: コース情報未登録: 三木よかわカントリークラブ
 - `kougoren-spring-2022-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-spring-2022-girls-individual`: season_year = 年度 2022; this 春季大会 was played in March 2023 (dates from the event page schedule / PDFs).
 - `kougoren-spring-2022-girls-individual`: Players below the 36-hole cut (= 以上が最終日に進出 =) have rank 'cut'; their published 36-hole position (from the 2日目 PDF) is in note. to_par for cut rows is vs par 144.
@@ -445,55 +853,39 @@
 - `kougoren-spring-2025-girls-individual`: Players below the 36-hole cut (= 以上が予選通過者 =) have rank 'cut'; their published position is in note. to_par for cut rows is vs par 144.
 - `kougoren-spring-2025-girls-individual`: Status words: 棄権→WD, 失格→DQ, 欠場→DNS.
 - `kougoren-spring-2025-girls-individual`: 1st/2nd tied at 219; winner decided by playoff (優勝はプレーオフにより決定).
-- `kougoren-summer-2016-boys-individual`: コース情報未登録: 宇部７２カントリークラブ 阿知須コース
 - `kougoren-summer-2016-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2016-boys-individual`: 高橋宝将 (日本ウェルネス) appears only in the 第1日 PDF as 棄権; added.
 - `kougoren-summer-2016-boys-individual`: Invited Hawaii (USA) high-school players appear in the field with school "Hawaii" and prefecture "USA"; recorded with school_prefecture null.
-- `kougoren-summer-2016-boys-team`: コース情報未登録: 宇部７２カントリークラブ 阿知須コース
 - `kougoren-summer-2016-boys-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
-- `kougoren-summer-2016-girls-individual`: コース情報未登録: 宇部７２カントリークラブ 万年池東コース
 - `kougoren-summer-2016-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2016-girls-individual`: Invited Hawaii (USA) high-school players appear in the field with school "Hawaii" and prefecture "USA"; recorded with school_prefecture null.
 - `kougoren-summer-2016-girls-individual`: 卒業年度が一致しない: 薮田梨花 (大阪桐蔭) 2019 vs 2018
-- `kougoren-summer-2016-girls-team`: コース情報未登録: 宇部７２カントリークラブ 万年池東コース
 - `kougoren-summer-2016-girls-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2016-girls-team`: 卒業年度が一致しない: 薮田梨花 (大阪桐蔭) 2019 vs 2018
-- `kougoren-summer-2017-boys-individual`: コース情報未登録: 宇部７２カントリークラブ 阿知須コース
 - `kougoren-summer-2017-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2017-boys-individual`: Invited Hawaii (USA) high-school players appear in the field with school "Hawaii" and prefecture "USA"; recorded with school_prefecture null.
-- `kougoren-summer-2017-boys-team`: コース情報未登録: 宇部７２カントリークラブ 阿知須コース
 - `kougoren-summer-2017-boys-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2017-boys-team`: 埼玉栄 第1日: 植木 祥多 76 and 宮城 慎太郎 76 are both marked ※ in the PDF, but team day-1 225 = 74+75+76, so one of the two 76s counted (tie for the dropped score).
 - `kougoren-summer-2017-boys-team`: 卒業年度が一致しない: 中村 聡泰 (大阪桐蔭) 2019 vs 2018
 - `kougoren-summer-2017-boys-team`: 卒業年度が一致しない: 溝口 丞 (大阪桐蔭) 2019 vs 2018
-- `kougoren-summer-2017-girls-individual`: コース情報未登録: 宇部７２カントリークラブ 万年池東コース
 - `kougoren-summer-2017-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2017-girls-individual`: Invited Hawaii (USA) high-school players appear in the field with school "Hawaii" and prefecture "USA"; recorded with school_prefecture null.
 - `kougoren-summer-2017-girls-individual`: 卒業年度が一致しない: 薮田 梨花 (大阪桐蔭) 2019 vs 2018
-- `kougoren-summer-2017-girls-team`: コース情報未登録: 宇部７２カントリークラブ 万年池東コース
 - `kougoren-summer-2017-girls-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2017-girls-team`: 卒業年度が一致しない: 薮田 梨花 (大阪桐蔭) 2019 vs 2018
-- `kougoren-summer-2018-boys-individual`: コース情報未登録: セントラルゴルフクラブ 東コース
 - `kougoren-summer-2018-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2018-boys-individual`: Only one 18-hole round was published (PDF dated 2018-08-11; schedule was 8/10-8/11). The team PDFs state the championship was shortened to one day because of an approaching typhoon; the individual PDF itself gives no reason. start_date unknown.
-- `kougoren-summer-2018-boys-team`: コース情報未登録: セントラルゴルフクラブ 東コース
 - `kougoren-summer-2018-boys-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2018-boys-team`: 台風接近のため団体の部は1日競技として実施 (PDF注記「※大会は台風接近のため、１日競技として実施」); member score = the single round. Final ranking from the 結果 PDF (ties broken per 大会規定).
-- `kougoren-summer-2018-girls-individual`: コース情報未登録: セントラルゴルフクラブ 西コース
 - `kougoren-summer-2018-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2018-girls-individual`: Only one 18-hole round was published (PDF dated 2018-08-11; schedule was 8/10-8/11). The team PDFs state the championship was shortened to one day because of an approaching typhoon; the individual PDF itself gives no reason. start_date unknown.
 - `kougoren-summer-2018-girls-individual`: 1位・2位 both 66; 優勝はプレーオフにより決定 (PDF note). Printed ranks 1 and 2 kept.
-- `kougoren-summer-2018-girls-team`: コース情報未登録: セントラルゴルフクラブ 西コース
 - `kougoren-summer-2018-girls-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2018-girls-team`: 台風接近のため団体の部は1日競技として実施 (PDF注記「※大会は台風接近のため、１日競技として実施」); member score = the single round. Final ranking from the 結果 PDF (ties broken per 大会規定).
-- `kougoren-summer-2019-boys-individual`: コース情報未登録: セントラルゴルフクラブ 東コース
 - `kougoren-summer-2019-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
-- `kougoren-summer-2019-boys-team`: コース情報未登録: セントラルゴルフクラブ 東コース
 - `kougoren-summer-2019-boys-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
-- `kougoren-summer-2019-girls-individual`: コース情報未登録: セントラルゴルフクラブ 西コース
 - `kougoren-summer-2019-girls-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2019-girls-individual`: 4 players tied at 135; 優勝はプレーオフにて決定 (山下 美夢有). The PDF prints ranks 1/2/1/1 for the four; recorded as 1 (山下) and T2 for the other three (printed rank in note).
-- `kougoren-summer-2019-girls-team`: コース情報未登録: セントラルゴルフクラブ 西コース
 - `kougoren-summer-2019-girls-team`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2021-boys-individual`: サイトのフッターに「個人情報等も含まれています。無断の転載等はご遠慮下さい。」の一般的な表記あり (明示的な利用規約ページなし)。
 - `kougoren-summer-2021-boys-individual`: Rows printed with rank '-' and no scores are recorded as DNS (did not start).
@@ -549,52 +941,48 @@
 - `kougoren-summer-2026-girls-team`: Qualifying: 大阪桐蔭 中越百々香 day-1 71 was transcribed with ※ but must be counted (team 209 = 69+71+69); 杉田琉羽 day-1 cell garbled, recorded as day-2 only 72.
 - `kougoren-summer-2026-girls-team`: Most outstanding player per PDF: 岩永 杏奈 (大阪桐蔭, 3年) 201 strokes; 36H medalist 福田 美来 (滝川第二) 133.
 - `kougoren-summer-2026-girls-team`: Ranks 1-8 = final-day (決勝) standings, total = best-3-of-4 final-round strokes COMPUTED from member scores (published team totals in the final PDF were not reliably machine-readable); member score = final-round score. Ranks 9+ = 36-hole qualifying standings from the 第2日 PDF, total = published 2-day team total; member score = sum of days played.
-- `aichi-ga-amateur-2025-boys`: コース情報未登録: 三好カントリー倶楽部 西コース
-- `aichi-ga-amateur-2026-boys`: コース情報未登録: ロイヤルカントリークラブ
-- `aichi-ga-junior-2025-boys`: コース情報未登録: 東名古屋カントリークラブ
+- `aichi-ga-amateur-2025-boys`: 使用ティー不明: miyoshi-cc-west Noney
+- `aichi-ga-amateur-2026-boys`: 使用ティー不明: royal-cc-aichi Noney
+- `aichi-ga-junior-2025-boys`: 使用ティー不明: higashi-nagoya-cc-west Noney
 - `aichi-ga-junior-2025-boys`: non-HS affiliation in HS division skipped: 北名古屋市立北熊野中3年
 - `aichi-ga-junior-2025-boys`: non-HS affiliation in HS division skipped: 豊田市立竜神中3年
 - `aichi-ga-junior-2025-boys`: non-HS affiliation in HS division skipped: 犬山市立東部中3年
-- `aichi-ga-junior-2025-girls`: コース情報未登録: 東名古屋カントリークラブ
+- `aichi-ga-junior-2025-girls`: 使用ティー不明: higashi-nagoya-cc-west Noney
 - `aichi-ga-junior-2025-girls`: non-HS affiliation in HS division skipped: 豊田市立若園中3年
 - `aichi-ga-junior-2025-girls`: non-HS affiliation in HS division skipped: 犬山市立犬山中3年
 - `aichi-ga-junior-2025-girls`: non-HS affiliation in HS division skipped: 長久手市立南中3年
 - `aichi-ga-junior-2025-girls`: non-HS affiliation in HS division skipped: 豊川市立中部中3年
 - `aichi-ga-junior-2025-girls`: non-HS affiliation in HS division skipped: 名古屋市立宝神中3年
-- `aichi-ga-junior-2026-boys`: コース情報未登録: ウッドフレンズ森林公園ゴルフ場
-- `aichi-ga-junior-2026-girls`: コース情報未登録: ウッドフレンズ森林公園ゴルフ場
-- `aichi-ga-womens-amateur-2025-girls`: コース情報未登録: 新南愛知カントリークラブ 美浜コース
-- `aichi-ga-womens-amateur-2026-girls`: コース情報未登録: 南山カントリークラブ
+- `aichi-ga-junior-2026-boys`: 使用ティー不明: woodfriends-shinrin-koen-west Noney
+- `aichi-ga-junior-2026-girls`: 使用ティー不明: woodfriends-shinrin-koen-west Noney
+- `aichi-ga-womens-amateur-2025-girls`: 使用ティー不明: shin-minami-aichi-mihama Noney
+- `aichi-ga-womens-amateur-2026-girls`: 使用ティー不明: nanzan-cc Noney
 - `aichi-ga-womens-amateur-2026-girls`: Affiliations printed without 高 suffix (e.g. ルネサンス豊田3年); players with a grade and no 中/大 suffix treated as high-school students.
-- `akita-ga-junior-2026-boys`: コース情報未登録: 大野台ゴルフクラブ
+- `akita-ga-junior-2026-boys`: 使用ティー不明: onodai-gc Noney
 - `akita-ga-junior-2026-boys`: 5 of 8 players in the 15～17歳 division are listed with junior-high schools (中学校); excluded
 - `akita-ga-junior-2026-boys`: Sheet ranks equal totals sequentially (5/6 at 104); kept as published
 - `akita-ga-junior-2026-boys`: Yardage and par not printed; par 72 assumed for to_par
 - `akita-ga-junior-2026-boys`: School names kept as printed, with 高等学校/高校 shortened to 高
-- `akita-ga-junior-2026-girls`: コース情報未登録: 大野台ゴルフクラブ
+- `akita-ga-junior-2026-girls`: 使用ティー不明: onodai-gc Noney
 - `akita-ga-junior-2026-girls`: Yardage and par not printed; par 72 assumed for to_par
-- `akita-ga-junior-autumn-2025-boys`: コース情報未登録: 大野台ゴルフクラブ
+- `akita-ga-junior-autumn-2025-boys`: 使用ティー不明: onodai-gc Noney
 - `akita-ga-junior-autumn-2025-boys`: Sheet prints names with a space between every character; surname/given split inferred from other TGA sheets for the same players
 - `akita-ga-junior-autumn-2025-boys`: Name printed 塩谷 凛太郎 here (凜太郎 on Aomori sheets); kept as printed
 - `akita-ga-junior-autumn-2025-boys`: Yardage and par not printed on the sheet; par 72 assumed for to_par
-- `akita-ga-junior-autumn-2025-girls`: コース情報未登録: 大野台ゴルフクラブ
+- `akita-ga-junior-autumn-2025-girls`: 使用ティー不明: onodai-gc Noney
 - `akita-ga-junior-autumn-2025-girls`: Sheet prints names with a space between every character; surname/given split inferred from other TGA sheets for the same players
 - `akita-ga-junior-autumn-2025-girls`: Sheet ranks equal totals sequentially (6/7 at 104); kept as published
 - `akita-ga-junior-autumn-2025-girls`: Yardage and par not printed on the sheet; par 72 assumed for to_par
-- `akita-ga-kenmin-sports-2025-girls`: コース情報未登録: 秋田北空港クラシックゴルフ倶楽部
 - `akita-ga-kenmin-sports-2025-girls`: start_date unknown: only the final-round sheet (dated 2025-07-06) was posted
 - `akita-ga-kenmin-sports-2025-girls`: School printed as 令和高 (秋田令和高)
 - `aomori-ga-amateur-2025-boys`: Final-round sheet is a scanned image; values transcribed manually from the image (round 1 cross-checked against the R1 text sheet where available)
 - `aomori-ga-amateur-2025-boys`: Final sheet header says 参加者数 78; it lists 78 ranked players plus 1 棄権, so field_size_total=79 (starters)
 - `aomori-ga-amateur-2025-boys`: Ranks are published without ties (countback); e.g. 2 and 3 both 148; kept as published
-- `aomori-ga-amateur-2026-boys`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-ga-amateur-2026-boys`: field_size_total = 参加者数 65 from the R1 sheet
 - `aomori-ga-amateur-2026-boys`: Sheet ranks equal totals sequentially (1 斎藤 優空 / 2 大澤 琉稀, 148); kept as published (countback/playoff)
 - `aomori-ga-amateur-2026-boys`: Sheet ranks equal totals sequentially (3 大西 康仁 / 4 峯田 竜空, 156); kept as published (countback/playoff)
-- `aomori-ga-junior-2023-boys`: コース情報未登録: びわの平ゴルフ倶楽部
 - `aomori-ga-junior-2023-boys`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-ga-junior-2023-boys`: Sheet title misprinted as 青森県ジュアニゴルフ選手権
-- `aomori-ga-junior-2023-girls`: コース情報未登録: びわの平ゴルフ倶楽部
 - `aomori-ga-junior-2023-girls`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-ga-junior-2023-girls`: Sheet title misprinted as 青森県ジュアニゴルフ選手権
 - `aomori-ga-junior-2024-boys`: to_par computed assuming par 72 (par not printed on sheet)
@@ -605,48 +993,37 @@
 - `aomori-ga-junior-2026-boys`: Sheet header says 参加者数 5 but lists 4 players (no 欠場/棄権 row shown)
 - `aomori-ga-junior-2026-girls`: 使用ティー不明: touou-cc 6259y
 - `aomori-ga-junior-2026-girls`: Sheet ranks equal totals sequentially (4 北岡 優菜 / 5 守山 真央, 80); kept as published (countback/playoff)
-- `aomori-ga-kokusupo-selection-2023-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-ga-kokusupo-selection-2023-girls`: Open selection event: only players whose affiliation is a high school are included; ranks are positions in the whole field (no ties printed; 3rd decided by playoff)
 - `aomori-ga-kokusupo-selection-2023-girls`: Affiliation printed as <school><grade>; grade parsed from it
 - `aomori-ga-kokusupo-selection-2023-girls`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-ga-kokusupo-selection-2023-girls`: Junior-high player 小山 萌々香 (堀口中3, rank 1) excluded
-- `aomori-ga-kokusupo-selection-2024-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-ga-kokusupo-selection-2024-girls`: Open selection event: only players whose affiliation is a high school are included; ranks are positions in the whole field (published without ties, e.g. 1 and 2 both 158)
 - `aomori-ga-kokusupo-selection-2024-girls`: Affiliation printed as 光星高校 without grade
 - `aomori-ga-kokusupo-selection-2024-girls`: to_par computed assuming par 72 (par not printed on sheet)
-- `aomori-ga-kokusupo-selection-2025-girls`: コース情報未登録: 青森カントリー倶楽部
-- `aomori-ga-kokusupo-selection-2026-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-ga-kokusupo-selection-2026-girls`: R1 sheet shows 6,311Y; R2 sheet shows 6,288Y
 - `aomori-ga-kokusupo-selection-2026-girls`: Sheet ranks equal totals sequentially (3 佐藤 心々 / 4 小山 萌々香, 154); kept as published (countback/playoff)
 - `aomori-ga-kokusupo-selection-2026-girls`: Sheet ranks equal totals sequentially (7 守山 真央 / 8 島川 桃子, 162); kept as published (countback/playoff)
-- `aomori-ga-tohoku-amateur-qualifier-2025-boys`: コース情報未登録: 夏泊ゴルフリンクス
 - `aomori-ga-tohoku-amateur-qualifier-2025-boys`: Both R1 and final sheets are scanned images; final transcribed manually
 - `aomori-ga-tohoku-amateur-qualifier-2025-boys`: No 参加者数 printed; field_size_total = 48 players listed on the final sheet (any R1 withdrawals not visible)
 - `aomori-ga-tohoku-amateur-qualifier-2025-boys`: Ranks are published without ties (countback), e.g. 3-6 all 159; kept as published
-- `aomori-ga-tohoku-amateur-qualifier-2026-boys`: コース情報未登録: 津軽カントリークラブ
 - `aomori-ga-tohoku-amateur-qualifier-2026-boys`: Sheet ranks equal totals sequentially (1 塩谷 凜太郎 / 2 斎藤 優空, 153); kept as published (countback/playoff)
 - `aomori-ga-tohoku-amateur-qualifier-2026-boys`: Sheet ranks equal totals sequentially (6 小山田 遼雅 / 7 峯田 竜空, 158); kept as published (countback/playoff)
 - `aomori-ga-tohoku-amateur-qualifier-2026-boys`: Sheet ranks equal totals sequentially (11 三枝 慎太朗 / 12 小泉 星空斗, 163); kept as published (countback/playoff)
 - `aomori-ga-womens-amateur-2025-girls`: 使用ティー不明: touou-cc 6288y
 - `aomori-ga-womens-amateur-2025-girls`: field_size_total counted from the final-round sheet rows (finishers + 棄権); no 参加者数 printed
 - `aomori-ga-womens-amateur-2025-girls`: Sheet ranks equal totals sequentially (4 島川 桃子 / 5 今 淑江, 160); kept as published (countback/playoff)
-- `aomori-ga-womens-amateur-2026-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-ga-womens-amateur-2026-girls`: field_size_total counted from the final-round sheet rows (finishers + 棄権); no 参加者数 printed
-- `aomori-hsgf-shinjin-2023-boys`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-hsgf-shinjin-2023-boys`: Listed on the TGA Aomori topics page together with 第23回県秋季ジュニア; the HS section of the PDF is titled 青森県高等学校新人ゴルフ選手権大会
 - `aomori-hsgf-shinjin-2023-boys`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-shinjin-2023-boys`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-hsgf-shinjin-2023-boys`: Sheet header 参加者数 19 but lists 16 finishers + 1 棄権; field_size_total = 17 listed
-- `aomori-hsgf-shinjin-2023-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-hsgf-shinjin-2023-girls`: Listed on the TGA Aomori topics page together with 第23回県秋季ジュニア; the HS section of the PDF is titled 青森県高等学校新人ゴルフ選手権大会
 - `aomori-hsgf-shinjin-2023-girls`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-shinjin-2023-girls`: to_par computed assuming par 72 (par not printed on sheet)
-- `aomori-hsgf-shinjin-2024-boys`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-hsgf-shinjin-2024-boys`: Listed on the TGA Aomori topics page as 秋季ジュニア大会 成績表; the HS section of the PDF is titled 青森県高等学校新人ゴルフ選手権大会
 - `aomori-hsgf-shinjin-2024-boys`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-shinjin-2024-boys`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-hsgf-shinjin-2024-boys`: Sheet header 参加者数 12 but lists 11 players (the 12th is the 3rd-year 小山内 祐太, shown in the 秋季ジュニア section of the same sheet, not stored)
-- `aomori-hsgf-shinjin-2024-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-hsgf-shinjin-2024-girls`: Listed on the TGA Aomori topics page as 秋季ジュニア大会 成績表; the HS section of the PDF is titled 青森県高等学校新人ゴルフ選手権大会
 - `aomori-hsgf-shinjin-2024-girls`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-shinjin-2024-girls`: to_par computed assuming par 72 (par not printed on sheet)
@@ -655,575 +1032,505 @@
 - `aomori-hsgf-shinjin-2025-girls`: Listed on the TGA Aomori topics page as 秋季ジュニア大会成績; the PDF title is 青森県高等学校新人ゴルフ選手権大会
 - `aomori-hsgf-shinjin-2025-girls`: Sheet header says 参加者数 7 but lists 6 players
 - `aomori-hsgf-shinjin-2025-girls`: Sheet ranks equal totals sequentially (4 守山 真央 / 5 小山 萌々香, 83); kept as published (countback/playoff)
-- `aomori-hsgf-shinjin-2026-boys`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-hsgf-shinjin-2026-boys`: Listed on the TGA Aomori topics page as 秋季ジュニア大会成績; the PDF title is 青森県高等学校新人ゴルフ選手権大会
-- `aomori-hsgf-shinjin-2026-girls`: コース情報未登録: 青森カントリー倶楽部
 - `aomori-hsgf-shinjin-2026-girls`: Listed on the TGA Aomori topics page as 秋季ジュニア大会成績; the PDF title is 青森県高等学校新人ゴルフ選手権大会
-- `aomori-hsgf-spring-2023-boys`: コース情報未登録: 十和田国際カントリークラブ
 - `aomori-hsgf-spring-2023-boys`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-spring-2023-boys`: Only the final (2nd round) sheet is posted (topics_detail.php?q=372, labelled 春季ジュニア2日目成績表); it carries both rounds
 - `aomori-hsgf-spring-2023-boys`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-hsgf-spring-2023-boys`: start date 2023-04-27 taken from the pairing-sheet notice (topics_detail.php?q=367: 組表27日（中学・高校）)
-- `aomori-hsgf-spring-2023-girls`: コース情報未登録: 十和田国際カントリークラブ
+- `aomori-hsgf-spring-2023-girls`: 使用ティー不明: towada-kokusai-cc 5830y
 - `aomori-hsgf-spring-2023-girls`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-spring-2023-girls`: Only the final (2nd round) sheet is posted (topics_detail.php?q=372, labelled 春季ジュニア2日目成績表); it carries both rounds
 - `aomori-hsgf-spring-2023-girls`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-hsgf-spring-2023-girls`: start date 2023-04-27 taken from the pairing-sheet notice (topics_detail.php?q=367)
-- `aomori-hsgf-spring-2024-boys`: コース情報未登録: みちのく国際ゴルフ倶楽部
+- `aomori-hsgf-spring-2024-boys`: 使用ティー不明: michinoku-kokusai-gc 6871y
 - `aomori-hsgf-spring-2024-boys`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-spring-2024-boys`: Sheet header 参加者数 23 = 22 finishers + 1 欠場 (from R1 sheet)
 - `aomori-hsgf-spring-2024-boys`: to_par computed assuming par 72 (par not printed on sheet)
 - `aomori-hsgf-spring-2024-boys`: Team (団体の部) column on the sheet not stored
-- `aomori-hsgf-spring-2024-girls`: コース情報未登録: みちのく国際ゴルフ倶楽部
 - `aomori-hsgf-spring-2024-girls`: Ranks are published without ties (countback), kept as published
 - `aomori-hsgf-spring-2024-girls`: Sheet header 参加者数 8 = 7 finishers + 1 欠場 (from R1 sheet)
 - `aomori-hsgf-spring-2024-girls`: to_par computed assuming par 72 (par not printed on sheet)
-- `aomori-hsgf-spring-2025-boys`: コース情報未登録: 夏泊ゴルフリンクス
 - `aomori-hsgf-spring-2025-boys`: Final sheet is a scanned image; transcribed manually. The R1 sheet link on the topics page returns 404, so R1 values could not be cross-checked
 - `aomori-hsgf-spring-2025-boys`: Header says 参加者数 11 but only 10 players are listed (no 欠場/棄権 row shown)
 - `aomori-hsgf-spring-2025-boys`: Sheet ranks equal totals sequentially (3/4 at 166, 8/9 at 245); kept as published (countback)
 - `aomori-hsgf-spring-2025-boys`: School printed as 光星学院高 / 八戸ウルスラ学院高 / 鰺ヶ沢高 (scan); kept as printed. Some kanji in names (桜庭 禄碩, 兎沢 日向) are hard to read in the scan
-- `aomori-hsgf-spring-2025-girls`: コース情報未登録: 夏泊ゴルフリンクス
+- `aomori-hsgf-spring-2025-girls`: 使用ティー不明: natsudomari-golf-links 6386y
 - `aomori-hsgf-spring-2025-girls`: Final sheet is a scanned image; transcribed manually. The R1 sheet link on the topics page returns 404, so R1 values could not be cross-checked
 - `aomori-hsgf-spring-2025-girls`: Sheet ranks equal totals sequentially (4/5 at 170); kept as published (countback)
-- `aomori-hsgf-spring-2026-boys`: コース情報未登録: 津軽カントリークラブ 百沢コース
 - `aomori-hsgf-spring-2026-boys`: Final-round sheet is a scanned image; values transcribed manually from the image (round 1 cross-checked against the R1 text sheet where available)
-- `aomori-hsgf-spring-2026-girls`: コース情報未登録: 津軽カントリークラブ 百沢コース
+- `aomori-hsgf-spring-2026-girls`: 使用ティー不明: tsugaru-cc-hyakuzawa 5806y
 - `aomori-hsgf-spring-2026-girls`: Final-round sheet is a scanned image; values transcribed manually from the image (round 1 cross-checked against the R1 text sheet where available)
 - `aomori-hsgf-spring-2026-girls`: Sheet ranks equal totals sequentially (2 島川 桃子 / 3 茂木 美桜, 158); kept as published (countback)
-- `fukui-ga-junior-2025-boys`: コース情報未登録: 芦原ゴルフクラブ 湖コース
+- `fukui-ga-junior-2025-boys`: 使用ティー不明: awara-gc-ko Noney
 - `fukui-ga-junior-2025-boys`: Published ranks are sequential (優勝/準優勝/3..), ties broken by playoff/countback with no T marks; kept as published.
 - `fukui-ga-junior-2025-boys`: Affiliation column (会社名) prints '福井高校' for every HS player (and '福井中学校' for most JH players); may be a generic placeholder or 福井工大附属福井高; kept as published. No grades shown.
-- `fukui-ga-junior-2025-girls`: コース情報未登録: 芦原ゴルフクラブ 湖コース
+- `fukui-ga-junior-2025-girls`: 使用ティー不明: awara-gc-ko Noney
 - `fukui-ga-junior-2025-girls`: Published ranks are sequential (優勝/準優勝/3..), ties broken by playoff/countback with no T marks; kept as published.
 - `fukui-ga-junior-2025-girls`: Affiliation column (会社名) prints '福井高校' for every HS player (and '福井中学校' for most JH players); may be a generic placeholder or 福井工大附属福井高; kept as published. No grades shown.
-- `gifu-ga-amateur-2026-boys`: コース情報未登録: スプリングフィールドゴルフクラブ
 - `gifu-ga-amateur-2026-boys`: Only players whose 所属 is a high school are included; juniors entered under a club affiliation (e.g. 岐阜国際) cannot be identified. No grades shown.
-- `gifu-ga-junior-2025-boys`: コース情報未登録: 麗澤瑞浪ゴルフ倶楽部 屏風山コース
 - `gifu-ga-junior-2025-boys`: Ties shown as blank rank in the PDF were converted to T<rank>; leading positions were decided by playoff/countback and are kept as published.
-- `gifu-ga-junior-2025-girls`: コース情報未登録: 麗澤瑞浪ゴルフ倶楽部 屏風山コース
 - `gifu-ga-junior-2025-girls`: Ties shown as blank rank in the PDF were converted to T<rank>; leading positions were decided by playoff/countback and are kept as published.
-- `gifu-ga-junior-2026-boys`: コース情報未登録: 麗澤瑞浪ゴルフ倶楽部 屏風山コース
 - `gifu-ga-junior-2026-boys`: Ties shown as blank rank in the PDF were converted to T<rank>; leading positions were decided by playoff/countback and are kept as published.
-- `gifu-ga-junior-2026-girls`: コース情報未登録: 麗澤瑞浪ゴルフ倶楽部 屏風山コース
 - `gifu-ga-junior-2026-girls`: Ties shown as blank rank in the PDF were converted to T<rank>; leading positions were decided by playoff/countback and are kept as published.
-- `gifu-ga-ladies-2025-girls`: コース情報未登録: レイクグリーンゴルフ倶楽部 レイクコース
 - `gifu-ga-ladies-2025-girls`: Only players whose 所属 is a high school are included; juniors entered under a club affiliation (e.g. 岐阜国際) cannot be identified. No grades shown.
-- `gifu-ga-ladies-2026-girls`: コース情報未登録: ベルフラワーカントリー倶楽部
+- `gifu-ga-ladies-2026-girls`: 使用ティー不明: bellflower-cc 6320y
 - `gifu-ga-ladies-2026-girls`: Only players whose 所属 is a high school are included; juniors entered under a club affiliation (e.g. 岐阜国際) cannot be identified. No grades shown.
-- `gifu-hsgf-shinjinsen-2025-boys`: コース情報未登録: 岐阜セントフィールドカントリー倶楽部
 - `gifu-hsgf-shinjinsen-2025-boys`: Combined event: 岐阜県学生ゴルフ選手権 (university) and 岐阜県高等学校ゴルフ選手権 新人戦 (also 中学生 entrants) in one field; rank is the position in the whole field. Co-organized by 岐阜県学生ゴルフ連盟 / 岐阜県高等学校ゴルフ連盟, results posted on gag-golf.jp.
 - `gifu-hsgf-shinjinsen-2025-boys`: Winner decided by playoff (※優勝者はプレーオフにて決定).
 - `gifu-hsgf-shinjinsen-2025-boys`: Ties shown as blank rank in the PDF were converted to T<rank>; leading positions were decided by playoff/countback and are kept as published.
-- `gifu-hsgf-shinjinsen-2025-girls`: コース情報未登録: 岐阜セントフィールドカントリー倶楽部
 - `gifu-hsgf-shinjinsen-2025-girls`: Combined event: 岐阜県学生ゴルフ選手権 (university) and 岐阜県高等学校ゴルフ選手権 新人戦 (also 中学生 entrants) in one field; rank is the position in the whole field. Co-organized by 岐阜県学生ゴルフ連盟 / 岐阜県高等学校ゴルフ連盟, results posted on gag-golf.jp.
 - `gifu-hsgf-shinjinsen-2025-girls`: Ties shown as blank rank in the PDF were converted to T<rank>; leading positions were decided by playoff/countback and are kept as published.
-- `gunma-ga-junior-2025-boys`: コース情報未登録: 白水ゴルフ倶楽部
+- `gunma-ga-junior-2025-boys`: 使用ティー不明: hakusui-gc 6865y
 - `gunma-ga-junior-2025-boys`: Result PDF is a scanned image; values transcribed manually
 - `gunma-ga-junior-2025-boys`: Sheet: エントリー 14名 / 出場 14名
 - `gunma-ga-junior-2025-boys`: Published ranks are irregular (the 予選通過 line row carries "5"; 内田 空汰 81 is rank 4 while two other 81s are rank 6; 島田/赤尾 both 72 ranked 2/3 by countback; no ranks 9 or 13). Kept as printed; blank rank = tie with row above -> T<rank>
 - `gunma-ga-junior-2025-boys`: 山口 吉盛: affiliation printed ぐんま国際A高 (ぐんま国際アカデミー高等部); kept as printed
-- `gunma-ga-junior-2025-girls`: コース情報未登録: 白水ゴルフ倶楽部
 - `gunma-ga-junior-2025-girls`: Result PDF is a scanned image; values transcribed manually
 - `gunma-ga-junior-2025-girls`: Sheet: エントリー 10名 / 出場 9名
-- `gunma-ga-junior-2026-boys`: コース情報未登録: 初穂カントリークラブ
+- `gunma-ga-junior-2026-boys`: 使用ティー不明: hatsuho-cc 6880y
 - `gunma-ga-junior-2026-boys`: Result PDF is a scanned image; values transcribed manually
 - `gunma-ga-junior-2026-boys`: Sheet: エントリー 11名 / 出場 9名
 - `gunma-ga-junior-2026-boys`: Published ranks are irregular: no rank 4; rank 6 printed for both 櫻澤 潤 (82) and 加藤 延 (85). Kept exactly as printed (not converted to ties)
 - `gunma-ga-junior-2026-boys`: 松本 宗司郎 is marked 欠場 yet has a printed score of 100; 出場 9 suggests he did play. Rank kept as DNS per sheet
 - `gunma-ga-junior-2026-boys`: 卒業年度が一致しない: 櫻澤 潤 (太田東高) 2028 vs 2027
 - `gunma-ga-junior-2026-boys`: 卒業年度が一致しない: 高木 優斗 (伊勢崎工業高) 2028 vs 2027
-- `gunma-ga-junior-2026-girls`: コース情報未登録: 初穂カントリークラブ
+- `gunma-ga-junior-2026-girls`: 使用ティー不明: hatsuho-cc 6310y
 - `gunma-ga-junior-2026-girls`: Result PDF is a scanned image; values transcribed manually
 - `gunma-ga-junior-2026-girls`: Sheet: エントリー 10名 / 出場 8名
 - `gunma-ga-junior-2026-girls`: Blank rank = tied with the row above; converted to T<rank>
-- `ishikawa-ga-junior-2025-boys`: コース情報未登録: 片山津ゴルフ倶楽部 WEST あすなろコース
-- `ishikawa-ga-junior-2025-girls`: コース情報未登録: 片山津ゴルフ倶楽部 WEST あすなろコース
-- `ishikawa-ga-junior-2026-boys`: コース情報未登録: 片山津ゴルフ倶楽部 WEST あすなろコース
+- `ishikawa-ga-junior-2026-boys`: 使用ティー不明: katayamazu-west-asunaro Noney
 - `ishikawa-ga-junior-2026-boys`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `ishikawa-ga-junior-2026-boys`: Tee: あすなろ / 青. Par 72 per the 2025 distance table for the same course (2026 distance table not checked).
 - `ishikawa-ga-junior-2026-boys`: Ranks 2 and 3 both scored 98; published ranks are sequential (countback), kept as published.
-- `ishikawa-ga-junior-2026-girls`: コース情報未登録: 片山津ゴルフ倶楽部 WEST あすなろコース
+- `ishikawa-ga-junior-2026-girls`: 使用ティー不明: katayamazu-west-asunaro Noney
 - `ishikawa-ga-junior-2026-girls`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `ishikawa-ga-junior-2026-girls`: Tee: あすなろ / ゴールド. Par 72 per the 2025 distance table for the same course (2026 distance table not checked).
-- `miyagi-ga-amateur-2025-boys`: コース情報未登録: 利府ゴルフ倶楽部
-- `miyagi-ga-junior-2023-boys`: コース情報未登録: 泉国際ゴルフ倶楽部
+- `miyagi-ga-junior-2023-boys`: 使用ティー不明: izumi-kokusai-gc 6642y
 - `miyagi-ga-junior-2023-boys`: Printed equal ranks converted to T-prefix
 - `miyagi-ga-junior-2023-boys`: Posted as a topics_detail attachment (topics_detail.php?q=376)
-- `miyagi-ga-junior-2023-girls`: コース情報未登録: 泉国際ゴルフ倶楽部
+- `miyagi-ga-junior-2023-girls`: 使用ティー不明: izumi-kokusai-gc 6094y
 - `miyagi-ga-junior-2023-girls`: Printed equal ranks converted to T-prefix
 - `miyagi-ga-junior-2023-girls`: Posted as a topics_detail attachment (topics_detail.php?q=376)
-- `miyagi-ga-junior-2025-boys`: コース情報未登録: 仙台カントリー倶楽部
 - `miyagi-ga-junior-2025-boys`: Sheet ranks equal totals sequentially (1 譚 傑升 / 2 黒田 倫太郎, 75); kept as published (countback/playoff)
-- `miyagi-ga-junior-2025-girls`: コース情報未登録: 仙台カントリー倶楽部
-- `miyagi-ga-junior-2026-boys`: コース情報未登録: 東蔵王ゴルフ倶楽部
 - `miyagi-ga-junior-2026-boys`: 卒業年度が一致しない: 野村 勇留 (東北高) 2028 vs 2029
-- `miyagi-ga-junior-2026-girls`: コース情報未登録: 東蔵王ゴルフ倶楽部
+- `miyagi-ga-junior-2026-girls`: 使用ティー不明: higashi-zao-gc 6116y
 - `miyagi-ga-junior-2026-girls`: キム ジミン: affiliation '東北ｲﾝﾀｰﾅｼｮﾅﾙ' is not named 高校; included because the division is 15-17 / 高校
-- `miyagi-ga-kokusupo-selection-2025-boys`: コース情報未登録: 杜の都ゴルフ倶楽部
 - `miyagi-ga-kokusupo-selection-2025-boys`: Sheet ranks equal totals sequentially (6 辻 一奏 / 7 石田 彦一朗, 173); kept as published (countback/playoff)
-- `miyagi-ga-kokusupo-selection-2025-girls`: コース情報未登録: 杜の都ゴルフ倶楽部
-- `miyagi-ga-kokusupo-selection-2026-boys`: コース情報未登録: 泉国際ゴルフ倶楽部
-- `miyagi-ga-kokusupo-selection-2026-girls`: コース情報未登録: 泉国際ゴルフ倶楽部
-- `miyagi-ga-womens-amateur-2025-girls`: コース情報未登録: 利府ゴルフ倶楽部
+- `miyagi-ga-kokusupo-selection-2026-boys`: 使用ティー不明: izumi-kokusai-gc 6693y
+- `miyagi-ga-kokusupo-selection-2026-girls`: 使用ティー不明: izumi-kokusai-gc 6424y
 - `miyagi-ga-womens-amateur-2025-girls`: 参加者数 20 on R1 sheet (19 on R2 sheet; 1 withdrew after R1)
-- `nagano-ga-hokushinetsu-kokusupo-qualifier-2025-boys`: コース情報未登録: 松本カントリークラブ
+- `nagano-ga-hokushinetsu-kokusupo-qualifier-2025-boys`: 使用ティー不明: matsumoto-cc Noney
 - `nagano-ga-hokushinetsu-kokusupo-qualifier-2025-boys`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `nagano-ga-hokushinetsu-kokusupo-qualifier-2025-boys`: Ranking is by total points (順位決定方法: 合計ポイント: daily placing points + JGA points), not strokes; rank kept as published.
 - `nagano-ga-hokushinetsu-kokusupo-qualifier-2025-boys`: Header says 参加人数 12 but only the top 8 are listed; 中学生 entrants (諏訪清陵中, 長野・東部中, 豊科北中) excluded.
-- `nagano-ga-hokushinetsu-kokusupo-qualifier-2026-boys`: コース情報未登録: 松本カントリークラブ
+- `nagano-ga-hokushinetsu-kokusupo-qualifier-2026-boys`: 使用ティー不明: matsumoto-cc Noney
 - `nagano-ga-hokushinetsu-kokusupo-qualifier-2026-boys`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `nagano-ga-hokushinetsu-kokusupo-qualifier-2026-boys`: 参加人数 8 (all listed); 中学生 entrants (臼田中, 明善中, 丸子北中) excluded from results. Ranked by total gross (トータルグロス).
-- `nagano-ga-junior-2025-boys`: コース情報未登録: 信州伊那国際ゴルフクラブ
+- `nagano-ga-junior-2025-boys`: 使用ティー不明: shinshu-ina-kokusai-gc 6950y
 - `nagano-ga-junior-2025-boys`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `nagano-ga-junior-2025-boys`: No grades shown.
 - `nagano-ga-junior-2025-boys`: Entry 5, started 4 (野村 太一 欠場).
-- `nagano-ga-junior-2025-girls`: コース情報未登録: 信州伊那国際ゴルフクラブ
 - `nagano-ga-junior-2025-girls`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `nagano-ga-junior-2025-girls`: No grades shown.
 - `nagano-ga-junior-2025-girls`: Ranks 2 and 3 both 79; published ranks sequential (rank 3 hand-written on the sheet), kept as published.
-- `niigata-ga-junior-2025-boys`: コース情報未登録: グリーンヒル長岡ゴルフ俱楽部
 - `niigata-ga-junior-2025-boys`: Result sheet shows school without grade.
 - `niigata-ga-junior-2025-boys`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
 - `niigata-ga-junior-2025-boys`: Header says 出場 8 but only 7 players are listed; missing players (likely non-finishers) not recoverable.
-- `niigata-ga-junior-2025-girls`: コース情報未登録: グリーンヒル長岡ゴルフ俱楽部
+- `niigata-ga-junior-2025-girls`: 使用ティー不明: greenhill-nagaoka-gc 6327y
 - `niigata-ga-junior-2025-girls`: Result sheet shows school without grade.
 - `niigata-ga-junior-2025-girls`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
 - `niigata-ga-junior-2025-girls`: Header says 出場 10 but only 7 players are listed; missing players (likely non-finishers) not recoverable.
-- `niigata-ga-junior-2026-boys`: コース情報未登録: ヨネックスカントリークラブ
+- `niigata-ga-junior-2026-boys`: 使用ティー不明: yonex-cc 6855y
 - `niigata-ga-junior-2026-boys`: Result sheet shows school without grade.
 - `niigata-ga-junior-2026-boys`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
-- `niigata-ga-junior-2026-girls`: コース情報未登録: ヨネックスカントリークラブ
+- `niigata-ga-junior-2026-girls`: 使用ティー不明: yonex-cc 6319y
 - `niigata-ga-junior-2026-girls`: Result sheet shows school without grade.
 - `niigata-ga-junior-2026-girls`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
-- `niigata-ga-junior-senbatsu-2025-boys`: コース情報未登録: ヨネックスカントリークラブ
+- `niigata-ga-junior-senbatsu-2025-boys`: 使用ティー不明: yonex-cc 6815y
 - `niigata-ga-junior-senbatsu-2025-boys`: Selection event (中3〜高3 boys; doubles as 北信越国スポ少年男子 selection); 中学生 entrants excluded from results but counted in field_size_total.
 - `niigata-ga-junior-senbatsu-2025-boys`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
 - `niigata-ga-junior-senbatsu-2025-boys`: Same round also served as the Kanto Junior Niigata block qualifier (boys HS division); that sheet duplicates these scores and is not stored separately: https://www.n-golfrenmei.com/compe/?search_year=2025
-- `niigata-ga-junior-senbatsu-2026-boys`: コース情報未登録: ヨネックスカントリークラブ
+- `niigata-ga-junior-senbatsu-2026-boys`: 使用ティー不明: yonex-cc 6775y
 - `niigata-ga-junior-senbatsu-2026-boys`: Selection event (中3〜高3 boys; doubles as 北信越国スポ少年男子 selection); 中学生 entrants excluded from results but counted in field_size_total.
 - `niigata-ga-junior-senbatsu-2026-boys`: Ties printed as blank rank converted to T<rank>; top positions decided by matching scorecard (no T) kept as published.
 - `niigata-ga-junior-senbatsu-2026-boys`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
 - `niigata-ga-junior-senbatsu-2026-boys`: Same round also served as the Kanto Junior Niigata block qualifier (boys HS division); that sheet duplicates these scores and is not stored separately: https://www.n-golfrenmei.com/compe/?search_year=2026
-- `niigata-ga-kanto-junior-qualifier-2025-girls`: コース情報未登録: ヨネックスカントリークラブ
 - `niigata-ga-kanto-junior-qualifier-2025-girls`: 関東ジュニアゴルフ選手権 (関東ゴルフ連盟) 新潟ブロック予選, run by 新潟県ゴルフ連盟.
 - `niigata-ga-kanto-junior-qualifier-2025-girls`: Ties printed as blank rank converted to T<rank>; top positions decided by matching scorecard (no T) kept as published.
 - `niigata-ga-kanto-junior-qualifier-2025-girls`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
-- `niigata-ga-kanto-junior-qualifier-2026-girls`: コース情報未登録: ヨネックスカントリークラブ
 - `niigata-ga-kanto-junior-qualifier-2026-girls`: 関東ジュニアゴルフ選手権 (関東ゴルフ連盟) 新潟ブロック予選, run by 新潟県ゴルフ連盟.
 - `niigata-ga-kanto-junior-qualifier-2026-girls`: Result sheet shows school without grade.
 - `niigata-ga-kanto-junior-qualifier-2026-girls`: Schools printed without 高 suffix (e.g. 開志国際); 高 appended for HS division players.
-- `shizuoka-ga-junior-hsa-2026-boys`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
 - `shizuoka-ga-junior-hsa-2026-boys`: Published ranks are sequential with ties broken by countback (no T marks); rank kept as published.
-- `shizuoka-ga-junior-hsa-2026-girls`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
 - `shizuoka-ga-junior-hsa-2026-girls`: Rank order anomaly: 佐野 二葉 rank 9 total 85 lower than player ranked above (88); kept as published
-- `shizuoka-ga-junior-hsb-2026-boys`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
 - `shizuoka-ga-junior-hsb-2026-boys`: Published ranks are sequential with ties broken by countback (no T marks); rank kept as published.
-- `shizuoka-ga-junior-hsb-2026-girls`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
-- `tochigi-ga-junior-2026-boys`: コース情報未登録: 杉ノ郷カントリークラブ
+- `shizuoka-ga-junior-hsb-2026-girls`: 使用ティー不明: katsuragi-gc-ukari 5476y
 - `tochigi-ga-junior-2026-boys`: Result PDF is a scanned image; values transcribed manually
 - `tochigi-ga-junior-2026-boys`: Ranks published sequentially for equal totals (countback); kept as published
 - `tochigi-ga-junior-2026-boys`: Names printed without a surname/given-name space on this sheet; space inserted following the same players on the 2026 Kanto junior Tochigi qualifier sheet where available
 - `tochigi-ga-junior-2026-boys`: field_size_total = players listed (no 欠場 rows shown)
-- `tochigi-ga-junior-2026-girls`: コース情報未登録: 杉ノ郷カントリークラブ
 - `tochigi-ga-junior-2026-girls`: Result PDF is a scanned image; values transcribed manually
 - `tochigi-ga-junior-2026-girls`: Ranks published sequentially for equal totals (countback); kept as published
 - `tochigi-ga-junior-2026-girls`: Names printed without a surname/given-name space on this sheet; space inserted following the same players on the 2026 Kanto junior Tochigi qualifier sheet where available
 - `tochigi-ga-junior-2026-girls`: 大金 夏美: affiliation printed truncated as "宇都宮文星女" (宇都宮文星女子高; grade cut off); included because the division is 高校女子の部
 - `tochigi-ga-junior-2026-girls`: field_size_total = players listed (no 欠場 rows shown)
-- `tochigi-ga-kanto-junior-qualifier-2025-boys`: コース情報未登録: 芳賀カントリークラブ
+- `tochigi-ga-kanto-junior-qualifier-2025-boys`: 使用ティー不明: haga-cc 6998y
 - `tochigi-ga-kanto-junior-qualifier-2025-boys`: Result PDF is a scanned image; values transcribed manually
 - `tochigi-ga-kanto-junior-qualifier-2025-boys`: Blank rank on the sheet = tied with the row above; converted to T<rank>. Players below the 予選通過 line with the same score keep the tied rank
 - `tochigi-ga-kanto-junior-qualifier-2025-boys`: Sheet: エントリー 25名 / 出場 25名
 - `tochigi-ga-kanto-junior-qualifier-2025-boys`: School names printed in full (e.g. 佐野日本大学高等学校); shortened to 佐野日大高 / 作新学院高 / ルネサンス高 for consistency
-- `tochigi-ga-kanto-junior-qualifier-2025-girls`: コース情報未登録: 芳賀カントリークラブ
+- `tochigi-ga-kanto-junior-qualifier-2025-girls`: 使用ティー不明: haga-cc 6316y
 - `tochigi-ga-kanto-junior-qualifier-2025-girls`: Result PDF is a scanned image; values transcribed manually
 - `tochigi-ga-kanto-junior-qualifier-2025-girls`: Blank rank on the sheet = tied with the row above; converted to T<rank>. Players below the 予選通過 line with the same score keep the tied rank
 - `tochigi-ga-kanto-junior-qualifier-2025-girls`: Sheet: エントリー 9名 / 出場 7名
 - `tochigi-ga-kanto-junior-qualifier-2025-girls`: 松枝 未倖: school read as 宇都宮文星女子高等学校 from a low-quality scan (one character unclear)
-- `tochigi-ga-kanto-junior-qualifier-2026-boys`: コース情報未登録: 杉ノ郷カントリークラブ
 - `tochigi-ga-kanto-junior-qualifier-2026-boys`: Result PDF is a scanned image; values transcribed manually
 - `tochigi-ga-kanto-junior-qualifier-2026-boys`: Blank rank on the sheet = tied with the row above; converted to T<rank>. Players below the 予選通過 line with the same score keep the tied rank
 - `tochigi-ga-kanto-junior-qualifier-2026-boys`: Sheet: エントリー 26名 / 出場 24名
-- `tochigi-ga-kanto-junior-qualifier-2026-girls`: コース情報未登録: 杉ノ郷カントリークラブ
 - `tochigi-ga-kanto-junior-qualifier-2026-girls`: Result PDF is a scanned image; values transcribed manually
 - `tochigi-ga-kanto-junior-qualifier-2026-girls`: Sheet: エントリー 13名 / 出場 11名
-- `ehime-ga-hs-championship-2019-boys`: コース情報未登録: 新居浜カントリー倶楽部
+- `ehime-ga-hs-championship-2019-boys`: 使用ティー不明: niihama-cc Noney
 - `ehime-ga-hs-championship-2019-boys`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2019-boys`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2019-boys`: 欠場 rows recorded as DNS (sheet prints placeholder 500 in OUT/IN)
 - `ehime-ga-hs-championship-2019-boys`: Middle-school division omitted
-- `ehime-ga-hs-championship-2019-girls`: コース情報未登録: 新居浜カントリー倶楽部
+- `ehime-ga-hs-championship-2019-girls`: 使用ティー不明: niihama-cc Noney
 - `ehime-ga-hs-championship-2019-girls`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2019-girls`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2019-girls`: 欠場 rows recorded as DNS (sheet prints placeholder 500 in OUT/IN)
 - `ehime-ga-hs-championship-2019-girls`: Middle-school division omitted
-- `ehime-ga-hs-championship-2022-boys`: コース情報未登録: サンセットヒルズカントリークラブ
 - `ehime-ga-hs-championship-2022-boys`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2022-boys`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2022-boys`: Held with the 国体少年男子 selection (same round); middle-school division omitted
 - `ehime-ga-hs-championship-2022-boys`: Girls yardage printed as "61260yard" (typo); yardage left null for girls
-- `ehime-ga-hs-championship-2022-girls`: コース情報未登録: サンセットヒルズカントリークラブ
+- `ehime-ga-hs-championship-2022-girls`: 使用ティー不明: sunset-hills-cc Noney
 - `ehime-ga-hs-championship-2022-girls`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2022-girls`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2022-girls`: Held with the 国体少年男子 selection (same round); middle-school division omitted
 - `ehime-ga-hs-championship-2022-girls`: Girls yardage printed as "61260yard" (typo); yardage left null for girls
-- `ehime-ga-hs-championship-2023-boys`: コース情報未登録: 滝の宮カントリークラブ
 - `ehime-ga-hs-championship-2023-boys`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2023-boys`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2023-boys`: Middle-school division omitted
-- `ehime-ga-hs-championship-2023-girls`: コース情報未登録: 滝の宮カントリークラブ
 - `ehime-ga-hs-championship-2023-girls`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2023-girls`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2023-girls`: Middle-school division omitted
-- `ehime-ga-hs-championship-2024-boys`: コース情報未登録: 新居浜カントリー倶楽部
+- `ehime-ga-hs-championship-2024-boys`: 使用ティー不明: niihama-cc Noney
 - `ehime-ga-hs-championship-2024-boys`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2024-boys`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2024-boys`: School names as printed (e.g. 松山聖陵高等高校 typo kept as published)
 - `ehime-ga-hs-championship-2024-boys`: 優勝 shown as rank 1
-- `ehime-ga-hs-championship-2024-girls`: コース情報未登録: 新居浜カントリー倶楽部
+- `ehime-ga-hs-championship-2024-girls`: 使用ティー不明: niihama-cc Noney
 - `ehime-ga-hs-championship-2024-girls`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2024-girls`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2024-girls`: School names as printed (e.g. 松山聖陵高等高校 typo kept as published)
 - `ehime-ga-hs-championship-2024-girls`: 優勝 shown as rank 1
-- `ehime-ga-hs-championship-2025-boys`: コース情報未登録: 松山ゴルフ倶楽部
+- `ehime-ga-hs-championship-2025-boys`: 使用ティー不明: matsuyama-gc-kawauchi Noney
 - `ehime-ga-hs-championship-2025-boys`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2025-boys`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2025-boys`: School names as printed (e.g. 松山聖陵高等高校 typo kept as published)
 - `ehime-ga-hs-championship-2025-boys`: 優勝 shown as rank 1
-- `ehime-ga-hs-championship-2025-girls`: コース情報未登録: 松山ゴルフ倶楽部
+- `ehime-ga-hs-championship-2025-girls`: 使用ティー不明: matsuyama-gc-kawauchi Noney
 - `ehime-ga-hs-championship-2025-girls`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2025-girls`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2025-girls`: School names as printed (e.g. 松山聖陵高等高校 typo kept as published)
 - `ehime-ga-hs-championship-2025-girls`: 優勝 shown as rank 1
-- `ehime-ga-hs-championship-2026-boys`: コース情報未登録: 滝の宮カントリークラブ
+- `ehime-ga-hs-championship-2026-boys`: 使用ティー不明: takinomiya-cc Noney
 - `ehime-ga-hs-championship-2026-boys`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2026-boys`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2026-boys`: School names as printed (e.g. 松山聖陵高等高校 typo kept as published)
 - `ehime-ga-hs-championship-2026-boys`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2026-boys`: Same round doubled as 国スポ少年男子選考 第1ラウンド (boys); that separate listing not transcribed
-- `ehime-ga-hs-championship-2026-girls`: コース情報未登録: 滝の宮カントリークラブ
+- `ehime-ga-hs-championship-2026-girls`: 使用ティー不明: takinomiya-cc Noney
 - `ehime-ga-hs-championship-2026-girls`: Result PDF is a scanned image (no text layer); transcribed manually from the rendered page - spot-check names
 - `ehime-ga-hs-championship-2026-girls`: Par 72 derived from the published +/- column
 - `ehime-ga-hs-championship-2026-girls`: School names as printed (e.g. 松山聖陵高等高校 typo kept as published)
 - `ehime-ga-hs-championship-2026-girls`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2026-girls`: Same round doubled as 国スポ少年男子選考 第1ラウンド (boys); that separate listing not transcribed
-- `hiroshima-kougoren-championship-2016-boys`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2016-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-championship-2016-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-championship-2016-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-championship-2016-girls`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2016-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-championship-2016-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-championship-2016-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-championship-2017-boys`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2017-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-championship-2017-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-championship-2017-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-championship-2017-girls`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2017-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-championship-2017-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-championship-2017-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-championship-2023-boys`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2023-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-championship-2023-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-championship-2023-boys`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-championship-2023-boys`: Result sheet shows a single 18-hole round (１R) although the event was scheduled over 6/1-6/3 (incl. practice day); recorded as 1 round
-- `hiroshima-kougoren-championship-2023-girls`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2023-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-championship-2023-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-championship-2023-girls`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-championship-2023-girls`: Result sheet shows a single 18-hole round (１R) although the event was scheduled over 6/1-6/3 (incl. practice day); recorded as 1 round
-- `hiroshima-kougoren-championship-2024-boys`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2024-boys`: 森笠来唯: published 欠場 after round 1 ([87]); recorded as WD
 - `hiroshima-kougoren-championship-2024-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-championship-2024-boys`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-championship-2024-boys`: Rounds 6/7-6/8 per result PDF header (event listed 6/6-6/8)
 - `hiroshima-kougoren-championship-2024-boys`: 卒業年度が一致しない: 阿波村修仁 (瀬戸内) 2025 vs 2026
 - `hiroshima-kougoren-championship-2024-boys`: 卒業年度が一致しない: 髙久幸穏 (瀬戸内) 2025 vs 2026
-- `hiroshima-kougoren-championship-2024-girls`: コース情報未登録: 広島カンツリー倶楽部 西条コース
+- `hiroshima-kougoren-championship-2024-girls`: 使用ティー不明: hiroshima-cc-saijo 5879y
 - `hiroshima-kougoren-championship-2024-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-championship-2024-girls`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-championship-2024-girls`: Rounds 6/7-6/8 per result PDF header (event listed 6/6-6/8)
-- `hiroshima-kougoren-championship-2025-boys`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2025-boys`: 佐藤翔太: published 欠場 after round 1 ([88]); recorded as WD
 - `hiroshima-kougoren-championship-2025-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-championship-2025-boys`: Names published with/without family-given spacing inconsistently; spaces removed
-- `hiroshima-kougoren-championship-2025-girls`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2025-girls`: 坂本遥: published 欠場 after round 1 ([78]); recorded as WD
 - `hiroshima-kougoren-championship-2025-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-championship-2025-girls`: Names published with/without family-given spacing inconsistently; spaces removed
-- `hiroshima-kougoren-championship-2026-boys`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2026-boys`: 小早川統慈: published 欠場 after round 1 ([126]); recorded as WD
 - `hiroshima-kougoren-championship-2026-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-championship-2026-boys`: Names published with/without family-given spacing inconsistently; spaces removed
-- `hiroshima-kougoren-championship-2026-girls`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `hiroshima-kougoren-championship-2026-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-championship-2026-girls`: Names published with/without family-given spacing inconsistently; spaces removed
-- `hiroshima-kougoren-shinjin-2016-boys`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2016-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2016-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2016-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2016-girls`: コース情報未登録: 郷原カントリークラブ
+- `hiroshima-kougoren-shinjin-2016-girls`: 使用ティー不明: gobara-cc 5728y
 - `hiroshima-kougoren-shinjin-2016-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2016-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2016-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2017-boys`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2017-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2017-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2017-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2017-girls`: コース情報未登録: 郷原カントリークラブ
+- `hiroshima-kougoren-shinjin-2017-girls`: 使用ティー不明: gobara-cc 5728y
 - `hiroshima-kougoren-shinjin-2017-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2017-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2017-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2020-boys`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2020-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2020-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2020-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2020-girls`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2020-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2020-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2020-girls`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-shinjin-2020-girls`: 卒業年度が一致しない: 栗原幸 (瀬戸内) 2023 vs 2022
-- `hiroshima-kougoren-shinjin-2021-boys`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2021-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2021-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2021-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2021-girls`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2021-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2021-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2021-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2023-boys`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2023-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2023-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2023-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2023-girls`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2023-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-shinjin-2023-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-shinjin-2023-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-shinjin-2025-boys`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2025-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-shinjin-2025-boys`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-shinjin-2025-boys`: Single 18-hole round on 2025-12-24 (12/23 practice); 1st/2nd-year players only (新人戦)
-- `hiroshima-kougoren-shinjin-2025-girls`: コース情報未登録: 郷原カントリークラブ
 - `hiroshima-kougoren-shinjin-2025-girls`: header says 12 participants, 13 rows listed
 - `hiroshima-kougoren-shinjin-2025-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-shinjin-2025-girls`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-shinjin-2025-girls`: Single 18-hole round on 2025-12-24 (12/23 practice); 1st/2nd-year players only (新人戦)
-- `hiroshima-kougoren-summer-2016-boys`: コース情報未登録: 広島東映カントリークラブ
 - `hiroshima-kougoren-summer-2016-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2016-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2016-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-summer-2016-girls`: コース情報未登録: 広島東映カントリークラブ
+- `hiroshima-kougoren-summer-2016-girls`: 使用ティー不明: hiroshima-toei-cc 5811y
 - `hiroshima-kougoren-summer-2016-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2016-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2016-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-summer-2017-boys`: コース情報未登録: 広島東映カントリークラブ
 - `hiroshima-kougoren-summer-2017-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2017-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2017-boys`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-summer-2017-girls`: コース情報未登録: 広島東映カントリークラブ
+- `hiroshima-kougoren-summer-2017-girls`: 使用ティー不明: hiroshima-toei-cc 5879y
 - `hiroshima-kougoren-summer-2017-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2017-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2017-girls`: Hole-by-hole scores printed but not transcribed
-- `hiroshima-kougoren-summer-2020-boys`: コース情報未登録: 広島東映カントリークラブ
 - `hiroshima-kougoren-summer-2020-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2020-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2020-boys`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2020-boys`: Final-day PDF (最終成績) used; it carries both round scores
 - `hiroshima-kougoren-summer-2020-boys`: 卒業年度が一致しない: 松島拓海 (国際学院) 2023 vs 2022
-- `hiroshima-kougoren-summer-2020-girls`: コース情報未登録: 広島東映カントリークラブ
+- `hiroshima-kougoren-summer-2020-girls`: 使用ティー不明: hiroshima-toei-cc 5879y
 - `hiroshima-kougoren-summer-2020-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2020-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2020-girls`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2020-girls`: Final-day PDF (最終成績) used; it carries both round scores
 - `hiroshima-kougoren-summer-2020-girls`: 卒業年度が一致しない: 栗原幸 (瀬戸内) 2023 vs 2022
-- `hiroshima-kougoren-summer-2021-boys`: コース情報未登録: 広島東映カントリークラブ
 - `hiroshima-kougoren-summer-2021-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2021-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2021-boys`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2021-boys`: Final-day PDF (最終成績) used; it carries both round scores
-- `hiroshima-kougoren-summer-2021-girls`: コース情報未登録: 広島東映カントリークラブ
+- `hiroshima-kougoren-summer-2021-girls`: 使用ティー不明: hiroshima-toei-cc 5879y
 - `hiroshima-kougoren-summer-2021-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2021-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2021-girls`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2021-girls`: Final-day PDF (最終成績) used; it carries both round scores
 - `hiroshima-kougoren-summer-2021-girls`: 卒業年度が一致しない: 栗原幸 (瀬戸内) 2023 vs 2022
-- `hiroshima-kougoren-summer-2022-boys`: コース情報未登録: 広島東映カントリークラブ
 - `hiroshima-kougoren-summer-2022-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2022-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2022-boys`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2022-boys`: Final-day PDF (最終成績) used; it carries both round scores
-- `hiroshima-kougoren-summer-2022-girls`: コース情報未登録: 広島東映カントリークラブ
+- `hiroshima-kougoren-summer-2022-girls`: 使用ティー不明: hiroshima-toei-cc 5811y
 - `hiroshima-kougoren-summer-2022-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2022-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2022-girls`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2022-girls`: Final-day PDF (最終成績) used; it carries both round scores
-- `hiroshima-kougoren-summer-2023-boys`: コース情報未登録: 広島東映カントリークラブ
 - `hiroshima-kougoren-summer-2023-boys`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2023-boys`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2023-boys`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2023-boys`: Final-day PDF (最終成績) used; it carries both round scores
 - `hiroshima-kougoren-summer-2023-boys`: 卒業年度が一致しない: 堀江悠太 (広陵) 2024 vs 2026
-- `hiroshima-kougoren-summer-2023-girls`: コース情報未登録: 広島東映カントリークラブ
+- `hiroshima-kougoren-summer-2023-girls`: 使用ティー不明: hiroshima-toei-cc 5879y
 - `hiroshima-kougoren-summer-2023-girls`: Names printed with family/given spacing; spaces removed (as in existing hiroshima files)
 - `hiroshima-kougoren-summer-2023-girls`: School names printed letter-spaced; joined
 - `hiroshima-kougoren-summer-2023-girls`: Hole-by-hole scores printed but not transcribed
 - `hiroshima-kougoren-summer-2023-girls`: Final-day PDF (最終成績) used; it carries both round scores
-- `hiroshima-kougoren-summer-2025-boys`: コース情報未登録: 広島みずほカントリークラブ
+- `hiroshima-kougoren-summer-2025-boys`: 使用ティー不明: hiroshima-mizuho-cc 6643y
 - `hiroshima-kougoren-summer-2025-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-summer-2025-boys`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-summer-2025-boys`: Rounds dated 8/5-8/6 from result-PDF posting dates (event listed 8/4-8/6, 8/4 practice)
-- `hiroshima-kougoren-summer-2025-girls`: コース情報未登録: 広島みずほカントリークラブ
+- `hiroshima-kougoren-summer-2025-girls`: 使用ティー不明: hiroshima-mizuho-cc 5879y
 - `hiroshima-kougoren-summer-2025-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-summer-2025-girls`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-summer-2025-girls`: Rounds dated 8/5-8/6 from result-PDF posting dates (event listed 8/4-8/6, 8/4 practice)
-- `hiroshima-kougoren-summer-2026-boys`: コース情報未登録: 久井カントリークラブ
 - `hiroshima-kougoren-summer-2026-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-summer-2026-boys`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-summer-2026-boys`: Rounds dated 8/4-8/5 from result-PDF posting dates (event listed 8/3-8/5, 8/3 practice)
-- `hiroshima-kougoren-summer-2026-girls`: コース情報未登録: 久井カントリークラブ
+- `hiroshima-kougoren-summer-2026-girls`: 使用ティー不明: hisai-cc 5879y
 - `hiroshima-kougoren-summer-2026-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `hiroshima-kougoren-summer-2026-girls`: Names published with/without family-given spacing inconsistently; spaces removed
 - `hiroshima-kougoren-summer-2026-girls`: Rounds dated 8/4-8/5 from result-PDF posting dates (event listed 8/3-8/5, 8/3 practice)
-- `kagawa-kougoren-kokusupo-boys-selection-2025-boys`: コース情報未登録: 坂出カントリークラブ
+- `kagawa-kougoren-kokusupo-boys-selection-2025-boys`: 使用ティー不明: sakaide-cc Noney
 - `kagawa-kougoren-kokusupo-boys-selection-2025-boys`: Par for 坂出CC not on the sheet; to_par null
 - `kagawa-kougoren-kokusupo-boys-selection-2025-boys`: Field: players advancing from the 1次選考会 (all high-school students)
 - `kagawa-kougoren-kokusupo-boys-selection-2025-boys`: Names: whitespace removed
-- `kagawa-kougoren-kokusupo-boys-selection-2026-boys`: コース情報未登録: 坂出カントリークラブ
+- `kagawa-kougoren-kokusupo-boys-selection-2026-boys`: 使用ティー不明: sakaide-cc Noney
 - `kagawa-kougoren-kokusupo-boys-selection-2026-boys`: Par for 坂出CC not on the sheet; to_par null
 - `kagawa-kougoren-kokusupo-boys-selection-2026-boys`: Field: players advancing from the 1次選考会 (all high-school students)
 - `kagawa-kougoren-kokusupo-boys-selection-2026-boys`: Names: whitespace removed
-- `kagawa-kougoren-sotai-2019-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2019-boys`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2019-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2019-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2019-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2019-boys`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2019-boys`: 欠席 rows recorded as DNS
-- `kagawa-kougoren-sotai-2019-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2019-girls`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2019-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2019-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2019-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2019-girls`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2019-girls`: 欠席 rows recorded as DNS
-- `kagawa-kougoren-sotai-2020-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2020-boys`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2020-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2020-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2020-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2020-boys`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2020-boys`: 欠席 rows recorded as DNS
 - `kagawa-kougoren-sotai-2020-boys`: 2020: 県総体 cancelled; 香川県高等学校ゴルフ大会 (県総体代替大会) held instead; team division not held
-- `kagawa-kougoren-sotai-2020-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2020-girls`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2020-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2020-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2020-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2020-girls`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2020-girls`: 欠席 rows recorded as DNS
 - `kagawa-kougoren-sotai-2020-girls`: 2020: 県総体 cancelled; 香川県高等学校ゴルフ大会 (県総体代替大会) held instead; team division not held
-- `kagawa-kougoren-sotai-2021-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2021-boys`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2021-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2021-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2021-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2021-boys`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2021-boys`: 欠席 rows recorded as DNS
-- `kagawa-kougoren-sotai-2021-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2021-girls`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2021-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2021-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2021-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2021-girls`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2021-girls`: 欠席 rows recorded as DNS
-- `kagawa-kougoren-sotai-2022-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2022-boys`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2022-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2022-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2022-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2022-boys`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2022-boys`: 欠席 rows recorded as DNS
-- `kagawa-kougoren-sotai-2022-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2022-girls`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2022-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2022-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2022-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2022-girls`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2022-girls`: 欠席 rows recorded as DNS
 - `kagawa-kougoren-sotai-2022-girls`: 卒業年度が一致しない: 香川倫穂 (四学香川西) 2024 vs 2023
-- `kagawa-kougoren-sotai-2023-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2023-boys`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2023-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2023-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2023-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2023-boys`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2023-boys`: 欠席 rows recorded as DNS
 - `kagawa-kougoren-sotai-2023-boys`: 卒業年度が一致しない: 口中凌也 (英明) 2025 vs 2026
-- `kagawa-kougoren-sotai-2023-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2023-girls`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2023-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2023-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高 etc.)
 - `kagawa-kougoren-sotai-2023-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2023-girls`: Par 72 assumed for 満濃ヒルズCC as in later yardage sheets (not printed on this sheet)
 - `kagawa-kougoren-sotai-2023-girls`: 欠席 rows recorded as DNS
-- `kagawa-kougoren-sotai-2024-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2024-boys`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2024-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2024-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高, 高松中央 = 高松中央高)
 - `kagawa-kougoren-sotai-2024-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2024-boys`: Par 72 from the event yardage sheet (満濃ヒルズCC)
-- `kagawa-kougoren-sotai-2024-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
+- `kagawa-kougoren-sotai-2024-girls`: 使用ティー不明: manno-hills-cc Noney
 - `kagawa-kougoren-sotai-2024-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2024-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高, 高松中央 = 高松中央高)
 - `kagawa-kougoren-sotai-2024-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2024-girls`: Par 72 from the event yardage sheet (満濃ヒルズCC)
-- `kagawa-kougoren-sotai-2025-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
 - `kagawa-kougoren-sotai-2025-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2025-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高, 高松中央 = 高松中央高)
 - `kagawa-kougoren-sotai-2025-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2025-boys`: Par 72 from the event yardage sheet (満濃ヒルズCC)
-- `kagawa-kougoren-sotai-2025-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
 - `kagawa-kougoren-sotai-2025-girls`: published equal rank T4 for different scores (安藤微 88 / 秦瑠美奈 89); kept as published
 - `kagawa-kougoren-sotai-2025-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2025-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高, 高松中央 = 高松中央高)
 - `kagawa-kougoren-sotai-2025-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2025-girls`: Par 72 from the event yardage sheet (満濃ヒルズCC)
-- `kagawa-kougoren-sotai-2026-boys`: コース情報未登録: 満濃ヒルズカントリークラブ
 - `kagawa-kougoren-sotai-2026-boys`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2026-boys`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高, 高松中央 = 高松中央高)
 - `kagawa-kougoren-sotai-2026-boys`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2026-boys`: Par 72 from the event yardage sheet (満濃ヒルズCC)
-- `kagawa-kougoren-sotai-2026-girls`: コース情報未登録: 満濃ヒルズカントリークラブ
 - `kagawa-kougoren-sotai-2026-girls`: Equal printed ranks marked T; 優勝 = 1
 - `kagawa-kougoren-sotai-2026-girls`: School names abbreviated as printed (四学香川西 = 四国学院大学香川西高, 高松中央 = 高松中央高)
 - `kagawa-kougoren-sotai-2026-girls`: Names: whitespace removed
 - `kagawa-kougoren-sotai-2026-girls`: Par 72 from the event yardage sheet (満濃ヒルズCC)
-- `kumamoto-ga-kumanichi-junior-2024-boys`: コース情報未登録: 阿蘇リゾートグランヴィリオホテルゴルフ場
+- `kumamoto-ga-kumanichi-junior-2024-boys`: 使用ティー不明: aso-grandvrio-gc Noney
 - `kumamoto-ga-kumanichi-junior-2024-boys`: 1 player(s) with a 第一戦 score are absent from the 決勝 sheet (HS ones recorded as WD): 外木塲留偉
 - `kumamoto-ga-kumanichi-junior-2024-boys`: Two rounds: 第一戦 and 決勝 (separate days/venue dates); rank is cumulative 2-round rank from the 決勝 sheet
 - `kumamoto-ga-kumanichi-junior-2024-boys`: Ties within top 10 decided by matching scorecard (published sequential); other equal ranks marked T
 - `kumamoto-ga-kumanichi-junior-2024-boys`: Mixed field of middle-school and high-school juniors; only rows whose school is a 高校 are included. Grade not published
 - `kumamoto-ga-kumanichi-junior-2024-boys`: Par not published on the sheet; to_par left null
 - `kumamoto-ga-kumanichi-junior-2024-boys`: Names: whitespace removed (sheet spacing inconsistent)
-- `kumamoto-ga-kumanichi-junior-2024-girls`: コース情報未登録: 阿蘇リゾートグランヴィリオホテルゴルフ場
+- `kumamoto-ga-kumanichi-junior-2024-girls`: 使用ティー不明: aso-grandvrio-gc Noney
 - `kumamoto-ga-kumanichi-junior-2024-girls`: 2 player(s) with a 第一戦 score are absent from the 決勝 sheet (HS ones recorded as WD): 上霞希歩, 藤木桜
 - `kumamoto-ga-kumanichi-junior-2024-girls`: Two rounds: 第一戦 and 決勝 (separate days/venue dates); rank is cumulative 2-round rank from the 決勝 sheet
 - `kumamoto-ga-kumanichi-junior-2024-girls`: Ties within top 10 decided by matching scorecard (published sequential); other equal ranks marked T
 - `kumamoto-ga-kumanichi-junior-2024-girls`: Mixed field of middle-school and high-school juniors; only rows whose school is a 高校 are included. Grade not published
 - `kumamoto-ga-kumanichi-junior-2024-girls`: Par not published on the sheet; to_par left null
 - `kumamoto-ga-kumanichi-junior-2024-girls`: Names: whitespace removed (sheet spacing inconsistent)
-- `kumamoto-ga-kumanichi-junior-2025-boys`: コース情報未登録: 阿蘇リゾートグランヴィリオホテルゴルフ場
+- `kumamoto-ga-kumanichi-junior-2025-boys`: 使用ティー不明: aso-grandvrio-gc Noney
 - `kumamoto-ga-kumanichi-junior-2025-boys`: Two rounds: 第一戦 and 決勝 (separate days/venue dates); rank is cumulative 2-round rank from the 決勝 sheet
 - `kumamoto-ga-kumanichi-junior-2025-boys`: Ties within top 10 decided by matching scorecard (published sequential); other equal ranks marked T
 - `kumamoto-ga-kumanichi-junior-2025-boys`: Mixed field of middle-school and high-school juniors; only rows whose school is a 高校 are included. Grade not published
 - `kumamoto-ga-kumanichi-junior-2025-boys`: Par not published on the sheet; to_par left null
 - `kumamoto-ga-kumanichi-junior-2025-boys`: Names: whitespace removed (sheet spacing inconsistent)
-- `kumamoto-ga-kumanichi-junior-2025-girls`: コース情報未登録: 阿蘇リゾートグランヴィリオホテルゴルフ場
+- `kumamoto-ga-kumanichi-junior-2025-girls`: 使用ティー不明: aso-grandvrio-gc Noney
 - `kumamoto-ga-kumanichi-junior-2025-girls`: 2 player(s) with a 第一戦 score are absent from the 決勝 sheet (HS ones recorded as WD): 松下可育, 松岡姫乃
 - `kumamoto-ga-kumanichi-junior-2025-girls`: Two rounds: 第一戦 and 決勝 (separate days/venue dates); rank is cumulative 2-round rank from the 決勝 sheet
 - `kumamoto-ga-kumanichi-junior-2025-girls`: Ties within top 10 decided by matching scorecard (published sequential); other equal ranks marked T
 - `kumamoto-ga-kumanichi-junior-2025-girls`: Mixed field of middle-school and high-school juniors; only rows whose school is a 高校 are included. Grade not published
 - `kumamoto-ga-kumanichi-junior-2025-girls`: Par not published on the sheet; to_par left null
 - `kumamoto-ga-kumanichi-junior-2025-girls`: Names: whitespace removed (sheet spacing inconsistent)
-- `kumamoto-ga-kumanichi-junior-2026-boys`: コース情報未登録: 阿蘇リゾートグランヴィリオホテルゴルフ場
+- `kumamoto-ga-kumanichi-junior-2026-boys`: 使用ティー不明: aso-grandvrio-gc Noney
 - `kumamoto-ga-kumanichi-junior-2026-boys`: 1 player(s) with a 第一戦 score are absent from the 決勝 sheet (HS ones recorded as WD): 松熊美也琵
 - `kumamoto-ga-kumanichi-junior-2026-boys`: Two rounds: 第一戦 and 決勝 (separate days/venue dates); rank is cumulative 2-round rank from the 決勝 sheet
 - `kumamoto-ga-kumanichi-junior-2026-boys`: Ties within top 10 decided by matching scorecard (published sequential); other equal ranks marked T
 - `kumamoto-ga-kumanichi-junior-2026-boys`: Mixed field of middle-school and high-school juniors; only rows whose school is a 高校 are included. Grade not published
 - `kumamoto-ga-kumanichi-junior-2026-boys`: Par not published on the sheet; to_par left null
 - `kumamoto-ga-kumanichi-junior-2026-boys`: Names: whitespace removed (sheet spacing inconsistent)
-- `kumamoto-ga-kumanichi-junior-2026-girls`: コース情報未登録: 阿蘇リゾートグランヴィリオホテルゴルフ場
+- `kumamoto-ga-kumanichi-junior-2026-girls`: 使用ティー不明: aso-grandvrio-gc Noney
 - `kumamoto-ga-kumanichi-junior-2026-girls`: 1 player(s) with a 第一戦 score are absent from the 決勝 sheet (HS ones recorded as WD): 杉本楓夏
 - `kumamoto-ga-kumanichi-junior-2026-girls`: Two rounds: 第一戦 and 決勝 (separate days/venue dates); rank is cumulative 2-round rank from the 決勝 sheet
 - `kumamoto-ga-kumanichi-junior-2026-girls`: Ties within top 10 decided by matching scorecard (published sequential); other equal ranks marked T
@@ -1270,135 +1577,126 @@
 - `kumamoto-ga-supokyo-junior-2026-girls`: Par not published on the sheet; to_par left null
 - `kumamoto-ga-supokyo-junior-2026-girls`: Names: whitespace removed (sheet spacing inconsistent)
 - `kumamoto-ga-supokyo-junior-2026-girls`: Grade not published in 2026 sheet
-- `kyoto-kougoren-autumn-2024-boys`: コース情報未登録: 瑞穂ゴルフ倶楽部
+- `kyoto-kougoren-autumn-2024-boys`: 使用ティー不明: mizuho-gc 6697y
 - `kyoto-kougoren-autumn-2024-boys`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-autumn-2024-boys`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-autumn-2024-boys`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-autumn-2024-boys`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-autumn-2024-girls`: コース情報未登録: 瑞穂ゴルフ倶楽部
+- `kyoto-kougoren-autumn-2024-girls`: 使用ティー不明: mizuho-gc 5868y
 - `kyoto-kougoren-autumn-2024-girls`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-autumn-2024-girls`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-autumn-2024-girls`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-autumn-2024-girls`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-autumn-2025-boys`: コース情報未登録: 瑞穂ゴルフ倶楽部
+- `kyoto-kougoren-autumn-2025-boys`: 使用ティー不明: mizuho-gc 6693y
 - `kyoto-kougoren-autumn-2025-boys`: Result PDF is a scanned image; transcribed manually from the rendered page - spot-check names
 - `kyoto-kougoren-autumn-2025-boys`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-autumn-2025-boys`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-autumn-2025-boys`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-autumn-2025-boys`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-autumn-2025-girls`: コース情報未登録: 瑞穂ゴルフ倶楽部
+- `kyoto-kougoren-autumn-2025-girls`: 使用ティー不明: mizuho-gc 5860y
 - `kyoto-kougoren-autumn-2025-girls`: Result PDF is a scanned image; transcribed manually from the rendered page - spot-check names
 - `kyoto-kougoren-autumn-2025-girls`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-autumn-2025-girls`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-autumn-2025-girls`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-autumn-2025-girls`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-spring-2024-boys`: コース情報未登録: 城陽カントリー倶楽部 西コース
+- `kyoto-kougoren-spring-2024-boys`: 使用ティー不明: joyo-cc-west 6144y
 - `kyoto-kougoren-spring-2024-boys`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-spring-2024-boys`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-spring-2024-boys`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-spring-2024-boys`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-spring-2024-girls`: コース情報未登録: 城陽カントリー倶楽部 西コース
 - `kyoto-kougoren-spring-2024-girls`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-spring-2024-girls`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-spring-2024-girls`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-spring-2024-girls`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-spring-2025-boys`: コース情報未登録: 城陽カントリー倶楽部 西コース
+- `kyoto-kougoren-spring-2025-boys`: 使用ティー不明: joyo-cc-west 6144y
 - `kyoto-kougoren-spring-2025-boys`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-spring-2025-boys`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-spring-2025-boys`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-spring-2025-boys`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-spring-2025-girls`: コース情報未登録: 城陽カントリー倶楽部 西コース
 - `kyoto-kougoren-spring-2025-girls`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-spring-2025-girls`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-spring-2025-girls`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-spring-2025-girls`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-spring-2026-boys`: コース情報未登録: 城陽カントリー倶楽部 西コース
+- `kyoto-kougoren-spring-2026-boys`: 使用ティー不明: joyo-cc-west 6144y
 - `kyoto-kougoren-spring-2026-boys`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-spring-2026-boys`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-spring-2026-boys`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-spring-2026-boys`: school_prefecture=京都 assumed (prefectural federation event)
-- `kyoto-kougoren-spring-2026-girls`: コース情報未登録: 城陽カントリー倶楽部 西コース
 - `kyoto-kougoren-spring-2026-girls`: Published ranks sequential; ties decided by matching scorecard or playoff as noted on the sheet, kept as published
 - `kyoto-kougoren-spring-2026-girls`: Par not printed on the result sheet; to_par null
 - `kyoto-kougoren-spring-2026-girls`: (※) 高校総体資格 markers removed from names; school names as printed (abbreviated)
 - `kyoto-kougoren-spring-2026-girls`: school_prefecture=京都 assumed (prefectural federation event)
-- `mie-ga-junior-2024-boys`: コース情報未登録: 名張カントリークラブ
+- `mie-ga-junior-2024-boys`: 使用ティー不明: nabari-cc Noney
 - `mie-ga-junior-2024-boys`: Division 中学3年生～高校3年生 (mixed with 中3); only rows whose 所属 is a 高校 included; ranks are whole-division ranks (sequential, countback; 優勝 = 1)
 - `mie-ga-junior-2024-boys`: Grade not published
 - `mie-ga-junior-2024-boys`: Names: spaced characters joined
-- `mie-ga-junior-2024-girls`: コース情報未登録: 名張カントリークラブ
+- `mie-ga-junior-2024-girls`: 使用ティー不明: nabari-cc Noney
 - `mie-ga-junior-2024-girls`: Division 中学3年生～高校3年生 (mixed with 中3); only rows whose 所属 is a 高校 included; ranks are whole-division ranks (sequential, countback; 優勝 = 1)
 - `mie-ga-junior-2024-girls`: Grade not published
 - `mie-ga-junior-2024-girls`: Names: spaced characters joined
-- `mie-ga-junior-2025-boys`: コース情報未登録: 中日カントリークラブ
+- `mie-ga-junior-2025-boys`: 使用ティー不明: chunichi-cc Noney
 - `mie-ga-junior-2025-boys`: Division 中学3年生～高校3年生 (mixed with 中3); only rows whose 所属 is a 高校 included; ranks are whole-division ranks (sequential, countback; 優勝 = 1)
 - `mie-ga-junior-2025-boys`: Grade not published
 - `mie-ga-junior-2025-boys`: Names: spaced characters joined
-- `mie-ga-junior-2025-girls`: コース情報未登録: 中日カントリークラブ
+- `mie-ga-junior-2025-girls`: 使用ティー不明: chunichi-cc Noney
 - `mie-ga-junior-2025-girls`: Division 中学3年生～高校3年生 (mixed with 中3); only rows whose 所属 is a 高校 included; ranks are whole-division ranks (sequential, countback; 優勝 = 1)
 - `mie-ga-junior-2025-girls`: Grade not published
 - `mie-ga-junior-2025-girls`: Names: spaced characters joined
-- `mie-ga-junior-2026-boys`: コース情報未登録: 中日カントリークラブ
+- `mie-ga-junior-2026-boys`: 使用ティー不明: chunichi-cc Noney
 - `mie-ga-junior-2026-boys`: Division 中学3年生～高校3年生 (mixed with 中3); only rows whose 所属 is a 高校 included; ranks are whole-division ranks (sequential, countback; 優勝 = 1)
 - `mie-ga-junior-2026-boys`: Grade not published
 - `mie-ga-junior-2026-boys`: Names: spaced characters joined
-- `mie-ga-junior-2026-girls`: コース情報未登録: 中日カントリークラブ
+- `mie-ga-junior-2026-girls`: 使用ティー不明: chunichi-cc Noney
 - `mie-ga-junior-2026-girls`: Division 中学3年生～高校3年生 (mixed with 中3); only rows whose 所属 is a 高校 included; ranks are whole-division ranks (sequential, countback; 優勝 = 1)
 - `mie-ga-junior-2026-girls`: Grade not published
 - `mie-ga-junior-2026-girls`: Names: spaced characters joined
-- `oita-ga-hs-sotai-2026-boys`: コース情報未登録: 城島高原ゴルフクラブ
+- `oita-ga-hs-sotai-2026-boys`: 使用ティー不明: kijima-kogen-gc Noney
 - `oita-ga-hs-sotai-2026-boys`: Result PDF is a scanned image (no text layer); transcribed manually from rendered pages - spot-check names
 - `oita-ga-hs-sotai-2026-boys`: Individual sheet prints no school; schools taken from the team (団体) sheet of the same PDF, null for players not on a team
 - `oita-ga-hs-sotai-2026-boys`: Grade not published
 - `oita-ga-hs-sotai-2026-boys`: Par not published (to_par null)
 - `oita-ga-hs-sotai-2026-boys`: Ties at equal gross ranked by published countback order; 優勝/準優 shown as 1/2
-- `oita-ga-hs-sotai-2026-girls`: コース情報未登録: 城島高原ゴルフクラブ
+- `oita-ga-hs-sotai-2026-girls`: 使用ティー不明: kijima-kogen-gc Noney
 - `oita-ga-hs-sotai-2026-girls`: Result PDF is a scanned image (no text layer); transcribed manually from rendered pages - spot-check names
 - `oita-ga-hs-sotai-2026-girls`: Individual sheet prints no school; schools taken from the team (団体) sheet of the same PDF, null for players not on a team
 - `oita-ga-hs-sotai-2026-girls`: Grade not published
 - `oita-ga-hs-sotai-2026-girls`: Par not published (to_par null)
 - `oita-ga-hs-sotai-2026-girls`: Ties at equal gross ranked by published countback order; 優勝/準優 shown as 1/2
-- `okayama-kougoren-autumn-2019-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-autumn-2019-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-autumn-2019-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2019-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2019-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-autumn-2019-boys`: Sheet prints furigana above names; kanji names used
-- `okayama-kougoren-autumn-2019-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-autumn-2019-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2019-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2019-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-autumn-2019-girls`: Sheet prints furigana above names; kanji names used
-- `okayama-kougoren-autumn-2020-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-autumn-2020-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-autumn-2020-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2020-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2020-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-autumn-2020-boys`: Sheet prints furigana above names; kanji names used
-- `okayama-kougoren-autumn-2020-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-autumn-2020-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2020-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2020-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-autumn-2020-girls`: Sheet prints furigana above names; kanji names used
-- `okayama-kougoren-autumn-2021-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-autumn-2021-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-autumn-2021-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2021-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2021-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-autumn-2021-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-autumn-2021-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2021-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2021-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-autumn-2022-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-autumn-2022-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-autumn-2022-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2022-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2022-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-autumn-2022-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-autumn-2022-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-autumn-2022-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-autumn-2022-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-shinjin-2019-boys`: コース情報未登録: 後楽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2019-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2019-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2019-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-shinjin-2019-girls`: コース情報未登録: 後楽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2019-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2019-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2019-girls`: Tied players share the printed rank (T-prefixed)
@@ -1420,36 +1718,29 @@
 - `okayama-kougoren-shinjin-2021-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2021-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-shinjin-2021-girls`: Venue not printed on the sheet (yardage 6386)
-- `okayama-kougoren-shinjin-2022-boys`: コース情報未登録: 後楽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2022-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2022-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2022-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-shinjin-2022-girls`: コース情報未登録: 後楽ゴルフ倶楽部
+- `okayama-kougoren-shinjin-2022-girls`: 使用ティー不明: koraku-gc 6386y
 - `okayama-kougoren-shinjin-2022-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2022-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2022-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-shinjin-2023-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2023-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2023-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2023-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-shinjin-2023-boys`: Sheet title reads 第11回 新人戦; the federation index lists it as 第24回 新人戦 (2023-09-09)
-- `okayama-kougoren-shinjin-2023-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2023-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2023-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2023-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-shinjin-2023-girls`: Sheet title reads 第11回 新人戦; the federation index lists it as 第24回 新人戦 (2023-09-09)
-- `okayama-kougoren-shinjin-2024-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2024-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2024-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2024-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-shinjin-2024-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2024-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-shinjin-2024-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-shinjin-2024-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-shinjin-2025-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2025-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-shinjin-2025-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
-- `okayama-kougoren-shinjin-2025-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2025-girls`: published +/- 15 != computed 17 for 光浪くるみ
 - `okayama-kougoren-shinjin-2025-girls`: published +/- 17 != computed 18 for 小林萌花
 - `okayama-kougoren-shinjin-2025-girls`: published +/- 18 != computed 19 for 原口友莉亜
@@ -1458,151 +1749,126 @@
 - `okayama-kougoren-shinjin-2025-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-shinjin-2025-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
 - `okayama-kougoren-shinjin-2025-girls`: GROSS agrees with OUT+IN and the hole-by-hole scores; the printed +/- column disagrees for the rows listed, so to_par is computed from GROSS-par
-- `okayama-kougoren-shinjin-2026-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2026-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-shinjin-2026-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
-- `okayama-kougoren-shinjin-2026-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-shinjin-2026-girls`: published +/- 27 != computed 35 for 澤田千宝
 - `okayama-kougoren-shinjin-2026-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-shinjin-2026-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
 - `okayama-kougoren-shinjin-2026-girls`: GROSS agrees with OUT+IN and the hole-by-hole scores; the printed +/- column disagrees for the rows listed, so to_par is computed from GROSS-par
-- `okayama-kougoren-sotai-2019-boys`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2019-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2019-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2019-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-sotai-2019-boys`: Sheet prints furigana above names; kanji names used
-- `okayama-kougoren-sotai-2019-girls`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2019-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2019-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2019-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-sotai-2019-girls`: Sheet prints furigana above names; kanji names used
-- `okayama-kougoren-sotai-2020-boys`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2020-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2020-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2020-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-sotai-2020-boys`: Sheet prints furigana above names; kanji names used
 - `okayama-kougoren-sotai-2020-boys`: 2020 県総体 replaced by 代替大会 (substitute event)
-- `okayama-kougoren-sotai-2020-girls`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2020-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2020-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2020-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-sotai-2020-girls`: Sheet prints furigana above names; kanji names used
 - `okayama-kougoren-sotai-2020-girls`: 2020 県総体 replaced by 代替大会 (substitute event)
-- `okayama-kougoren-sotai-2021-boys`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2021-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2021-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2021-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2021-girls`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2021-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2021-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2021-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2022-boys`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2022-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2022-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2022-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2022-girls`: コース情報未登録: 岡山カントリークラブ
 - `okayama-kougoren-sotai-2022-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2022-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2022-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2023-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-sotai-2023-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-sotai-2023-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2023-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2023-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2023-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-sotai-2023-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2023-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2023-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2024-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-sotai-2024-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-sotai-2024-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2024-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2024-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2024-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-sotai-2024-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2024-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2024-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2025-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-sotai-2025-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-sotai-2025-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2025-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2025-boys`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2025-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-sotai-2025-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-sotai-2025-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-sotai-2025-girls`: Tied players share the printed rank (T-prefixed)
-- `okayama-kougoren-sotai-2026-boys`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `okayama-kougoren-sotai-2026-boys`: 使用ティー不明: kinojo-gc 6649y
 - `okayama-kougoren-sotai-2026-boys`: header says 13 participants, 15 rows parsed
 - `okayama-kougoren-sotai-2026-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-sotai-2026-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
-- `okayama-kougoren-sotai-2026-girls`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `okayama-kougoren-sotai-2026-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-sotai-2026-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
-- `okayama-kougoren-spring-2019-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2019-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2019-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2019-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2019-boys`: Sheet prints furigana above names; kanji names used
 - `okayama-kougoren-spring-2019-boys`: 春季大会 held 2020-02-10; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2019-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2019-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2019-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2019-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2019-girls`: Sheet prints furigana above names; kanji names used
 - `okayama-kougoren-spring-2019-girls`: 春季大会 held 2020-02-10; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2020-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2020-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2020-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2020-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2020-boys`: Sheet prints furigana above names; kanji names used
 - `okayama-kougoren-spring-2020-boys`: 春季大会 held 2021-03-12; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2020-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2020-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2020-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2020-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2020-girls`: Sheet prints furigana above names; kanji names used
 - `okayama-kougoren-spring-2020-girls`: 春季大会 held 2021-03-12; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2021-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2021-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2021-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2021-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2021-boys`: 春季大会 held 2022-03-14; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2021-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2021-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2021-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2021-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2021-girls`: 春季大会 held 2022-03-14; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2022-boys`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2022-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2022-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2022-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2022-boys`: 春季大会 held 2023-03-09; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2022-girls`: コース情報未登録: 山陽ゴルフ倶楽部
 - `okayama-kougoren-spring-2022-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2022-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2022-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2022-girls`: 春季大会 held 2023-03-09; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2023-boys`: コース情報未登録: 後楽ゴルフ倶楽部
 - `okayama-kougoren-spring-2023-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2023-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2023-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2023-boys`: 春季大会 held 2023-12-23; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2023-girls`: コース情報未登録: 後楽ゴルフ倶楽部
+- `okayama-kougoren-spring-2023-girls`: 使用ティー不明: koraku-gc 6262y
 - `okayama-kougoren-spring-2023-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2023-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2023-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2023-girls`: 春季大会 held 2023-12-23; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2024-boys`: コース情報未登録: 後楽ゴルフ倶楽部
 - `okayama-kougoren-spring-2024-boys`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2024-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2024-boys`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2024-boys`: 春季大会 held 2024-12-21; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2024-girls`: コース情報未登録: 後楽ゴルフ倶楽部
+- `okayama-kougoren-spring-2024-girls`: 使用ティー不明: koraku-gc 6262y
 - `okayama-kougoren-spring-2024-girls`: Single 18-hole round; hole-by-hole scores printed (not transcribed), OUT/IN kept in note
 - `okayama-kougoren-spring-2024-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed; school_prefecture left null
 - `okayama-kougoren-spring-2024-girls`: Tied players share the printed rank (T-prefixed)
 - `okayama-kougoren-spring-2024-girls`: 春季大会 held 2024-12-21; season_year = school year in the sheet title
-- `okayama-kougoren-spring-2025-boys`: コース情報未登録: 後楽ゴルフ倶楽部
 - `okayama-kougoren-spring-2025-boys`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-spring-2025-boys`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
-- `okayama-kougoren-spring-2025-girls`: コース情報未登録: 後楽ゴルフ倶楽部
+- `okayama-kougoren-spring-2025-girls`: 使用ティー不明: koraku-gc 6262y
 - `okayama-kougoren-spring-2025-girls`: header says 10 participants, 9 rows parsed
 - `okayama-kougoren-spring-2025-girls`: Published ranks are sequential (ties broken by countback), kept as published
 - `okayama-kougoren-spring-2025-girls`: Names: whitespace removed (spacing inconsistent on sheet); school names abbreviated as printed (関西=関西高, 作陽学園, 岡山県美作, 岡山理大附 etc.); school_prefecture left null (one entry 萩明倫館 looks like a Yamaguchi school)
@@ -1624,43 +1890,42 @@
 - `osaka-kogoren-autumn-2020-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-autumn-2020-girls`: Date and venue not printed on the result PDF; result posted on the federation news page on 2020-10-26
 - `osaka-kogoren-autumn-2020-girls`: start_date not published; set to the date the result was posted on https://www.osaka-kogoren.com/news/193 (2020-10-26), so the event itself was on or a few days before it
-- `osaka-kogoren-autumn-2021-girls`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2021-girls`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2021-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2021-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-autumn-2021-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-autumn-2021-girls`: par 71 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-autumn-2022-boys`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2022-boys`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2022-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2022-boys`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-autumn-2022-boys`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-autumn-2022-boys`: par 71 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-autumn-2022-girls`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2022-girls`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2022-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2022-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-autumn-2022-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-autumn-2022-girls`: par 71 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-autumn-2023-boys`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2023-boys`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2023-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2023-boys`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-autumn-2023-boys`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-autumn-2023-boys`: par 71 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-autumn-2023-girls`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2023-girls`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2023-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2023-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-autumn-2023-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-autumn-2023-girls`: par 71 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-autumn-2024-boys`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2024-boys`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2024-boys`: par 71 from 2025 yardage sheet (same course)
 - `osaka-kogoren-autumn-2024-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2024-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-autumn-2024-girls`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2024-girls`: 使用ティー不明: taishi-cc Noney
 - `osaka-kogoren-autumn-2024-girls`: par 71 from 2025 yardage sheet (same course)
 - `osaka-kogoren-autumn-2024-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2024-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-autumn-2025-boys`: コース情報未登録: 太子カントリー倶楽部
 - `osaka-kogoren-autumn-2025-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2025-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-autumn-2025-girls`: コース情報未登録: 太子カントリー倶楽部
+- `osaka-kogoren-autumn-2025-girls`: 使用ティー不明: taishi-cc 6015y
 - `osaka-kogoren-autumn-2025-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-autumn-2025-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
 - `osaka-kogoren-championship-2018-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
@@ -1692,476 +1957,444 @@
 - `osaka-kogoren-championship-2021-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-championship-2021-girls`: Date and venue not printed on the result PDF; result posted on the federation news page on 2021-05-17
 - `osaka-kogoren-championship-2021-girls`: start_date not published; set to the date the result was posted on https://www.osaka-kogoren.com/news/227 (2021-05-17), so the event itself was on or a few days before it
-- `osaka-kogoren-championship-2022-boys`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2022-boys`: 使用ティー不明: artlake-gc Noney
 - `osaka-kogoren-championship-2022-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2022-boys`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-championship-2022-boys`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-championship-2022-boys`: par 72 from later yardage sheets / existing files for the same course
 - `osaka-kogoren-championship-2022-boys`: 卒業年度が一致しない: 島津 竜士 (ルネサンス大阪) 2025 vs 2024
-- `osaka-kogoren-championship-2022-girls`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2022-girls`: 使用ティー不明: artlake-gc Noney
 - `osaka-kogoren-championship-2022-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2022-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-championship-2022-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-championship-2022-girls`: par 72 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-championship-2023-boys`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2023-boys`: 使用ティー不明: artlake-gc Noney
 - `osaka-kogoren-championship-2023-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2023-boys`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-championship-2023-boys`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-championship-2023-boys`: par 72 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-championship-2023-girls`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2023-girls`: 使用ティー不明: artlake-gc Noney
 - `osaka-kogoren-championship-2023-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2023-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-championship-2023-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-championship-2023-girls`: par 72 from later yardage sheets / existing files for the same course
-- `osaka-kogoren-championship-2024-boys`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2024-boys`: 使用ティー不明: artlake-gc Noney
 - `osaka-kogoren-championship-2024-boys`: par 72 from 2025/2026 yardage sheets (same course)
 - `osaka-kogoren-championship-2024-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2024-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-championship-2024-girls`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2024-girls`: 使用ティー不明: artlake-gc Noney
 - `osaka-kogoren-championship-2024-girls`: par 72 from 2025/2026 yardage sheets (same course)
 - `osaka-kogoren-championship-2024-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2024-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-championship-2025-boys`: コース情報未登録: アートレイクゴルフ倶楽部
 - `osaka-kogoren-championship-2025-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2025-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-championship-2025-girls`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2025-girls`: 使用ティー不明: artlake-gc 6182y
 - `osaka-kogoren-championship-2025-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2025-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-championship-2026-boys`: コース情報未登録: アートレイクゴルフ倶楽部
 - `osaka-kogoren-championship-2026-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2026-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
 - `osaka-kogoren-championship-2026-boys`: 卒業年度が一致しない: 五十嵐 楓太 (近大附属) 2027 vs 2028
-- `osaka-kogoren-championship-2026-girls`: コース情報未登録: アートレイクゴルフ倶楽部
+- `osaka-kogoren-championship-2026-girls`: 使用ティー不明: artlake-gc 6182y
 - `osaka-kogoren-championship-2026-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-championship-2026-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-shigaku-sotai-2022-boys`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2022-boys`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2022-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2022-boys`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-shigaku-sotai-2022-boys`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-shigaku-sotai-2022-boys`: par 72 from later yardage sheets / existing files for the same course
 - `osaka-kogoren-shigaku-sotai-2022-boys`: Private-school sports festival; individual division only (team results not transcribed)
-- `osaka-kogoren-shigaku-sotai-2022-girls`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2022-girls`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2022-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2022-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-shigaku-sotai-2022-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-shigaku-sotai-2022-girls`: par 72 from later yardage sheets / existing files for the same course
 - `osaka-kogoren-shigaku-sotai-2022-girls`: Private-school sports festival; individual division only (team results not transcribed)
-- `osaka-kogoren-shigaku-sotai-2023-boys`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2023-boys`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2023-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2023-boys`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-shigaku-sotai-2023-boys`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-shigaku-sotai-2023-boys`: par 72 from later yardage sheets / existing files for the same course
 - `osaka-kogoren-shigaku-sotai-2023-boys`: Private-school sports festival; individual division only (team results not transcribed)
-- `osaka-kogoren-shigaku-sotai-2023-girls`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2023-girls`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2023-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2023-girls`: School names are the abbreviated forms printed in the PDF; school_prefecture left null (Osaka schools plus a few out-of-prefecture entrants, e.g. 立命館守山, 智辯奈良)
 - `osaka-kogoren-shigaku-sotai-2023-girls`: Name/school boundary recovered by matching known school names at the end of the printed cell; family/given space inferred from character gaps where clear
 - `osaka-kogoren-shigaku-sotai-2023-girls`: par 72 from later yardage sheets / existing files for the same course
 - `osaka-kogoren-shigaku-sotai-2023-girls`: Private-school sports festival; individual division only (team results not transcribed)
-- `osaka-kogoren-shigaku-sotai-2024-boys`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2024-boys`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2024-boys`: par 72 from 2025 yardage sheet (same course)
 - `osaka-kogoren-shigaku-sotai-2024-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2024-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-shigaku-sotai-2024-girls`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2024-girls`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2024-girls`: par 72 from 2025 yardage sheet (same course)
 - `osaka-kogoren-shigaku-sotai-2024-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2024-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-shigaku-sotai-2025-boys`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2025-boys`: 使用ティー不明: osaka-gc 6143y
 - `osaka-kogoren-shigaku-sotai-2025-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2025-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-shigaku-sotai-2025-girls`: コース情報未登録: 大阪ゴルフクラブ
 - `osaka-kogoren-shigaku-sotai-2025-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2025-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-shigaku-sotai-2026-boys`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2026-boys`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2026-boys`: par 72 taken from the 2025 edition yardage sheet (same course); 2026 yardage not checked
 - `osaka-kogoren-shigaku-sotai-2026-boys`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2026-boys`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `osaka-kogoren-shigaku-sotai-2026-girls`: コース情報未登録: 大阪ゴルフクラブ
+- `osaka-kogoren-shigaku-sotai-2026-girls`: 使用ティー不明: osaka-gc Noney
 - `osaka-kogoren-shigaku-sotai-2026-girls`: par 72 taken from the 2025 edition yardage sheet (same course); 2026 yardage not checked
 - `osaka-kogoren-shigaku-sotai-2026-girls`: Single 18-hole round. Blank rank cells in the PDF read as ties with the row above (marked T); where the PDF printed distinct ranks for equal scores (countback/playoff) they are kept as published
 - `osaka-kogoren-shigaku-sotai-2026-girls`: School names are the abbreviated forms printed in the PDF (e.g. 近大附属, 大産大, 関大一); all Osaka (or Wakayama for the autumn event) schools assumed, school_prefecture left null
-- `yamaguchi-ga-hs-championship-2016-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2016-boys`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2016-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2016-boys`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2016-boys`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2016-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2016-girls`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2016-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2016-girls`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2016-girls`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2017-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2017-boys`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2017-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2017-boys`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2017-boys`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2017-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2017-girls`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2017-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2017-girls`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2017-girls`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2018-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2018-boys`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2018-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2018-boys`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2018-boys`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2018-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
+- `yamaguchi-ga-hs-championship-2018-girls`: 使用ティー不明: ube72-mannenike-east 5737y
 - `yamaguchi-ga-hs-championship-2018-girls`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2018-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2018-girls`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2018-girls`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2019-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2019-boys`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2019-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2019-boys`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2019-boys`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2019-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
+- `yamaguchi-ga-hs-championship-2019-girls`: 使用ティー不明: ube72-mannenike-east 5936y
 - `yamaguchi-ga-hs-championship-2019-girls`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2019-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2019-girls`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2019-girls`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2023-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2023-boys`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2023-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2023-boys`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2023-boys`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2023-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2023-girls`: Published ranks kept as printed
 - `yamaguchi-ga-hs-championship-2023-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-hs-championship-2023-girls`: School names as printed (grade digit appended on the sheet split off)
 - `yamaguchi-ga-hs-championship-2023-girls`: Hole-by-hole scores printed but not transcribed
-- `yamaguchi-ga-hs-championship-2024-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2024-boys`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-hs-championship-2024-boys`: Names: whitespace removed (spaced irregularly on sheet)
-- `yamaguchi-ga-hs-championship-2024-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2024-girls`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-hs-championship-2024-girls`: Names: whitespace removed (spaced irregularly on sheet)
-- `yamaguchi-ga-hs-championship-2025-boys`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2025-boys`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-hs-championship-2025-boys`: Names: whitespace removed (spaced irregularly on sheet)
-- `yamaguchi-ga-hs-championship-2025-girls`: コース情報未登録: 宇部72カントリークラブ 万年池東コース
 - `yamaguchi-ga-hs-championship-2025-girls`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-hs-championship-2025-girls`: Names: whitespace removed (spaced irregularly on sheet)
-- `yamaguchi-ga-junior-spring-2016-boys`: コース情報未登録: 朝陽カントリークラブ
 - `yamaguchi-ga-junior-spring-2016-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2016-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2016-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2016-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2016-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2016-girls`: コース情報未登録: 朝陽カントリークラブ
 - `yamaguchi-ga-junior-spring-2016-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2016-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2016-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2016-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2016-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2017-boys`: コース情報未登録: 周防カントリークラブ
+- `yamaguchi-ga-junior-spring-2017-boys`: 使用ティー不明: suo-cc 6630y
 - `yamaguchi-ga-junior-spring-2017-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2017-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2017-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2017-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2017-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2017-girls`: コース情報未登録: 周防カントリークラブ
+- `yamaguchi-ga-junior-spring-2017-girls`: 使用ティー不明: suo-cc 5993y
 - `yamaguchi-ga-junior-spring-2017-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2017-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2017-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2017-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2017-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2018-boys`: コース情報未登録: 厚狭ゴルフ倶楽部
+- `yamaguchi-ga-junior-spring-2018-boys`: 使用ティー不明: asa-gc 6688y
 - `yamaguchi-ga-junior-spring-2018-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2018-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2018-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2018-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2018-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2018-girls`: コース情報未登録: 厚狭ゴルフ倶楽部
+- `yamaguchi-ga-junior-spring-2018-girls`: 使用ティー不明: asa-gc 5802y
 - `yamaguchi-ga-junior-spring-2018-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2018-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2018-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2018-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2018-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2019-boys`: コース情報未登録: 柳井カントリー倶楽部(イン・中)
+- `yamaguchi-ga-junior-spring-2019-boys`: 使用ティー不明: yanai-cc 6685y
 - `yamaguchi-ga-junior-spring-2019-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2019-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2019-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2019-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2019-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2019-girls`: コース情報未登録: 柳井カントリー倶楽部(イン・中)
+- `yamaguchi-ga-junior-spring-2019-girls`: 使用ティー不明: yanai-cc 5881y
 - `yamaguchi-ga-junior-spring-2019-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2019-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2019-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2019-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2019-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2021-boys`: コース情報未登録: 下関ゴールデンゴルフクラブ
 - `yamaguchi-ga-junior-spring-2021-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2021-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2021-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2021-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2021-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2021-girls`: コース情報未登録: 下関ゴールデンゴルフクラブ
 - `yamaguchi-ga-junior-spring-2021-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2021-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2021-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2021-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2021-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2022-boys`: コース情報未登録: 和木ゴルフ倶楽部
+- `yamaguchi-ga-junior-spring-2022-boys`: 使用ティー不明: waki-gc 6738y
 - `yamaguchi-ga-junior-spring-2022-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2022-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2022-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2022-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2022-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2022-girls`: コース情報未登録: 和木ゴルフ倶楽部
 - `yamaguchi-ga-junior-spring-2022-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2022-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2022-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2022-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2022-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2023-boys`: コース情報未登録: 宇部72カントリークラブ（万年池西）
 - `yamaguchi-ga-junior-spring-2023-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2023-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2023-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2023-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2023-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2023-girls`: コース情報未登録: 宇部72カントリークラブ（万年池西）
+- `yamaguchi-ga-junior-spring-2023-girls`: 使用ティー不明: ube72-mannenike-west 5621y
 - `yamaguchi-ga-junior-spring-2023-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-spring-2023-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2023-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-spring-2023-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2023-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-spring-2025-boys`: コース情報未登録: 宇部72カントリークラブ 万年池西/東
 - `yamaguchi-ga-junior-spring-2025-boys`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-junior-spring-2025-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2025-boys`: Age division 15-17 (男子/女子満15歳～17歳の部); every row lists a 高校 affiliation
 - `yamaguchi-ga-junior-spring-2025-boys`: 2-round event; values from the day-2 sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2025-boys`: Event held 2025-04-02/03 at the school-year boundary: printed grades look inconsistent for some players vs later 2025 events (e.g. 中村桜萌 N高1 here, N高2 in Aug 2025), so grades may refer to the previous school year
-- `yamaguchi-ga-junior-spring-2025-girls`: コース情報未登録: 宇部72カントリークラブ 万年池西/東
+- `yamaguchi-ga-junior-spring-2025-girls`: 使用ティー不明: ube72-mannenike-west 5621y
 - `yamaguchi-ga-junior-spring-2025-girls`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-junior-spring-2025-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-spring-2025-girls`: Age division 15-17 (男子/女子満15歳～17歳の部); every row lists a 高校 affiliation
 - `yamaguchi-ga-junior-spring-2025-girls`: 2-round event; values from the day-2 sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-spring-2025-girls`: Event held 2025-04-02/03 at the school-year boundary: printed grades look inconsistent for some players vs later 2025 events (e.g. 中村桜萌 N高1 here, N高2 in Aug 2025), so grades may refer to the previous school year
 - `yamaguchi-ga-junior-spring-2025-girls`: 卒業年度が一致しない: 中村桜萌 (N高) 2027 vs 2028
-- `yamaguchi-ga-junior-summer-2016-boys`: コース情報未登録: アイランドゴルフガーデン美和
+- `yamaguchi-ga-junior-summer-2016-boys`: 使用ティー不明: island-golf-garden-miwa 6823y
 - `yamaguchi-ga-junior-summer-2016-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2016-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2016-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2016-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2016-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2016-girls`: コース情報未登録: アイランドゴルフガーデン美和
+- `yamaguchi-ga-junior-summer-2016-girls`: 使用ティー不明: island-golf-garden-miwa 5869y
 - `yamaguchi-ga-junior-summer-2016-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2016-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2016-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2016-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2016-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2017-boys`: コース情報未登録: 下関ゴールデンゴルフクラブ
 - `yamaguchi-ga-junior-summer-2017-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2017-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2017-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2017-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2017-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2017-girls`: コース情報未登録: 下関ゴールデンゴルフクラブ
+- `yamaguchi-ga-junior-summer-2017-girls`: 使用ティー不明: shimonoseki-golden-gc 5964y
 - `yamaguchi-ga-junior-summer-2017-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2017-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2017-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2017-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2017-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2018-boys`: コース情報未登録: 徳山カントリークラブ（OUT・IN）
+- `yamaguchi-ga-junior-summer-2018-boys`: 使用ティー不明: tokuyama-cc 6449y
 - `yamaguchi-ga-junior-summer-2018-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2018-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2018-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2018-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2018-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2018-girls`: コース情報未登録: 徳山カントリークラブ（OUT・IN）
+- `yamaguchi-ga-junior-summer-2018-girls`: 使用ティー不明: tokuyama-cc 5898y
 - `yamaguchi-ga-junior-summer-2018-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2018-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2018-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2018-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2018-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2019-boys`: コース情報未登録: 宇部72カントリークラブ（阿知須）
+- `yamaguchi-ga-junior-summer-2019-boys`: 使用ティー不明: ube72-ajisu 7010y
 - `yamaguchi-ga-junior-summer-2019-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2019-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2019-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2019-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2019-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2019-girls`: コース情報未登録: 宇部72カントリークラブ（阿知須）
 - `yamaguchi-ga-junior-summer-2019-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2019-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2019-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2019-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2019-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2021-boys`: コース情報未登録: 周南カントリー倶楽部
+- `yamaguchi-ga-junior-summer-2021-boys`: 使用ティー不明: shunan-cc 6900y
 - `yamaguchi-ga-junior-summer-2021-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2021-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2021-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2021-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2021-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2021-girls`: コース情報未登録: 周南カントリー倶楽部
+- `yamaguchi-ga-junior-summer-2021-girls`: 使用ティー不明: shunan-cc 5835y
 - `yamaguchi-ga-junior-summer-2021-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2021-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2021-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2021-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2021-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2022-boys`: コース情報未登録: 宇部72カントリークラブ（阿知須）
 - `yamaguchi-ga-junior-summer-2022-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2022-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2022-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2022-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2022-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2022-girls`: コース情報未登録: 宇部72カントリークラブ（阿知須）
 - `yamaguchi-ga-junior-summer-2022-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2022-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2022-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2022-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2022-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2023-boys`: コース情報未登録: 岩国センチュリーゴルフクラブ
+- `yamaguchi-ga-junior-summer-2023-boys`: 使用ティー不明: iwakuni-century-gc 6540y
 - `yamaguchi-ga-junior-summer-2023-boys`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2023-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2023-boys`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2023-boys`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2023-boys`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2023-girls`: コース情報未登録: 岩国センチュリーゴルフクラブ
 - `yamaguchi-ga-junior-summer-2023-girls`: Published ranks kept as printed
 - `yamaguchi-ga-junior-summer-2023-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2023-girls`: Age division 15-17 (満15歳～17歳の部); affiliations as printed (all high schools)
 - `yamaguchi-ga-junior-summer-2023-girls`: 2-round event; values from the final-day sheet (Gross = round 2, 1st = round 1, TOTAL)
 - `yamaguchi-ga-junior-summer-2023-girls`: Start date from the federation results page; end date from the sheet
-- `yamaguchi-ga-junior-summer-2024-boys`: コース情報未登録: 宇部72カントリークラブ 阿知須
 - `yamaguchi-ga-junior-summer-2024-boys`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-junior-summer-2024-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2024-boys`: Age division 15-17 (男子/女子満15歳～17歳の部); every row lists a 高校 affiliation
 - `yamaguchi-ga-junior-summer-2024-boys`: 2-round event; values from the day-2 sheet (Gross = round 2, 1st = round 1, TOTAL)
-- `yamaguchi-ga-junior-summer-2024-girls`: コース情報未登録: 宇部72カントリークラブ 阿知須
 - `yamaguchi-ga-junior-summer-2024-girls`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-junior-summer-2024-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2024-girls`: Age division 15-17 (男子/女子満15歳～17歳の部); every row lists a 高校 affiliation
 - `yamaguchi-ga-junior-summer-2024-girls`: 2-round event; values from the day-2 sheet (Gross = round 2, 1st = round 1, TOTAL)
-- `yamaguchi-ga-junior-summer-2025-boys`: コース情報未登録: 周南カントリー倶楽部
+- `yamaguchi-ga-junior-summer-2025-boys`: 使用ティー不明: shunan-cc 6902y
 - `yamaguchi-ga-junior-summer-2025-boys`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-junior-summer-2025-boys`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2025-boys`: Age division 15-17 (男子/女子満15歳～17歳の部); every row lists a 高校 affiliation
-- `yamaguchi-ga-junior-summer-2025-girls`: コース情報未登録: 周南カントリー倶楽部
+- `yamaguchi-ga-junior-summer-2025-girls`: 使用ティー不明: shunan-cc 5835y
 - `yamaguchi-ga-junior-summer-2025-girls`: Published ranks kept as printed (sequential; countback)
 - `yamaguchi-ga-junior-summer-2025-girls`: Names: whitespace removed (spaced irregularly on sheet)
 - `yamaguchi-ga-junior-summer-2025-girls`: Age division 15-17 (男子/女子満15歳～17歳の部); every row lists a 高校 affiliation
-- `cga-chubu-open-2024-mixed`: コース情報未登録: 緑ヶ丘カンツリークラブ
+- `cga-chubu-open-2024-mixed`: 使用ティー不明: midorigaoka-cc 6772y
 - `cga-chubu-open-2024-mixed`: field_size_total=117 from the R2 results PDF (参加人数 117名); the CGA report says 120 entrants with 2 withdrawals before start; 80 made the cut (145)
 - `cga-chubu-open-2024-mixed`: PDF prints tied positions without T; T prefix added
 - `cga-chubu-open-2024-mixed`: venue prefecture not stated on the page; left null
 - `cga-chubu-open-2024-mixed`: other amateurs: 湯原 光 (university), 岩井 悠真 (university), 加藤 金次郎 (junior high), 椎名 将大 (not stated); amateurs who missed the cut have no school shown
-- `cga-chubu-open-2025-mixed`: コース情報未登録: 岐阜関カントリー倶楽部 東コース
+- `cga-chubu-open-2025-mixed`: 使用ティー不明: gifu-seki-cc-east 7257y
 - `cga-chubu-open-2025-mixed`: PDF prints rank only as number for ties; T prefix added where several players share the position
 - `cga-chubu-open-2025-mixed`: amateur 松山 茉生 (WD in R3, 68-76) described as a 16-year-old HS student in press but the CGA page does not state his school for 2025; not included
 - `cga-chubu-open-2025-mixed`: amateur 加藤 金次郎 is a junior-high student (中学3年) per the report; excluded
 - `cga-chubu-open-2025-mixed`: field_size_total=134 from the R2 results PDF (参加人数 134名); the CGA report says 136 entrants (16 amateurs, 120 pros); 88 made the 36-hole cut. Amateurs who missed the cut (松岡 龍希, 松井 諒哉, 申 東宙, 源野 智紀, 井村 栄斗, 松岡 太陽, 安井 大賀, 渡辺 匠, 近藤 港; WD 奥村 礼惟, 松山 怜生) have no school shown and are not included
-- `cga-chubu-open-2026-mixed`: コース情報未登録: 芦原ゴルフクラブ 海コース
+- `cga-chubu-open-2026-mixed`: 使用ティー不明: awara-gc-umi Noney
 - `cga-chubu-open-2026-mixed`: 12 amateurs played; the CGA report names school only for the top 5 amateurs (1 HS: 松山; others university/junior-high). Remaining amateurs (松岡 龍希, 上田 涼真, 岡田 健太郎, 大塚 悠生, 松山 怜生, 江崎 晃輔) have no school shown and may include HS students
 - `cga-chubu-open-2026-mixed`: field_size_total = 86 finishers + 47 CUT + 3 WD on the Golf Genius leaderboard
-- `guk-kyushu-open-2024-mixed`: コース情報未登録: 大分カントリークラブ 月形コース
+- `guk-kyushu-open-2024-mixed`: 使用ティー不明: oita-cc-tsukigata 7214y
 - `guk-kyushu-open-2024-mixed`: results PDF says 参加者数 132名; GUK report says 132 entered with 2 欠場 -> 130 started
 - `guk-kyushu-open-2024-mixed`: PDF prints rank only on first row of a tie; T prefix added
 - `guk-kyushu-open-2024-mixed`: 27 amateurs started (13 made the cut); only those whose school is named in the GUK report are included (others: university/junior-high or not stated)
-- `guk-kyushu-open-2025-mixed`: コース情報未登録: 玄海ゴルフクラブ
+- `guk-kyushu-open-2025-mixed`: 使用ティー不明: genkai-gc 7023y
 - `guk-kyushu-open-2025-mixed`: results PDF header says 参加者数 132名; GUK report says 130 players (38 amateurs) started R1 - used 130
 - `guk-kyushu-open-2025-mixed`: PDF prints rank only on first row of a tie; T prefix added
 - `guk-kyushu-open-2025-mixed`: cut-line results (R2) PDF link on the day-2 report returned HTML, not a PDF; amateurs who missed the cut (26) not checked - their schools are not shown anyway
 - `guk-kyushu-open-2025-mixed`: only amateurs whose school is named in GUK reports are included; other amateurs (e.g. 宮城 ジョセフ, 小窪 都斗, 吉田 京介, 森 陽向, 池田 勝汰 who made the cut) have only club affiliation shown
-- `guk-kyushu-open-2026-mixed`: コース情報未登録: 福岡カンツリー倶楽部
+- `guk-kyushu-open-2026-mixed`: 使用ティー不明: fukuoka-cc-wajiro 6599y
 - `guk-kyushu-open-2026-mixed`: final-results PDF says 54ホール (event shortened to 3 rounds); the R2 PDF header still says 72ホール
 - `guk-kyushu-open-2026-mixed`: PDF prints rank only on first row of a tie; T prefix added
 - `guk-kyushu-open-2026-mixed`: 27 amateurs started; only those whose school is named in GUK reports are included
-- `okinawaopen-okinawa-open-2025-mixed`: コース情報未登録: かねひで喜瀬カントリークラブ
+- `okinawaopen-okinawa-open-2025-mixed`: 使用ティー不明: kanehide-kise-cc Noney
 - `okinawaopen-okinawa-open-2025-mixed`: single-round (18 holes) final with a combined men/women, pro/amateur field of 120 (60 pros, 60 amateurs); separate pro/amateur division PDFs also exist
 - `okinawaopen-okinawa-open-2025-mixed`: PDF text layout splits rank/name/affiliation across lines; ranks read manually from the layout
 - `okinawaopen-okinawa-open-2025-mixed`: several amateurs have no affiliation printed (e.g. 東恩納 昊貴, 新垣 信莉, 金城 悠) - not included even if known HS students; 島尻 一慧 is a junior-high student (excluded)
 - `okinawaopen-okinawa-open-2025-mixed`: grade not published
 - `okinawaopen-okinawa-open-2025-mixed`: organizer taken from the current site footer (主催 THE OKINAWA OPEN 実行委員会); 2025 PDF does not print the organizer
 - `okinawaopen-okinawa-open-2025-mixed`: 2026 edition results PDFs (March 2026) print no affiliation, so no 2026 file
-- `chubu-kougoren-spring-qualifier-2016-boys`: コース情報未登録: 富士カントリー可児クラブ 可児ゴルフ場 織部コース
+- `chubu-kougoren-spring-qualifier-2016-boys`: 使用ティー不明: fuji-kani-kani-oribe 6884y
 - `chubu-kougoren-spring-qualifier-2016-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2016-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2016-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2016-boys`: Two-column sheet without prefecture; name/school split by token heuristics (name = first token if 4+ chars, else first two tokens); school_prefecture null
 - `chubu-kougoren-spring-qualifier-2016-boys`: Header: 参加者 83名（欠場1名）; 83 starters + 1 欠場 row
 - `chubu-kougoren-spring-qualifier-2016-boys`: 84 participants per sheet header; 84 rows collected
-- `chubu-kougoren-spring-qualifier-2016-girls`: コース情報未登録: 富士カントリー可児クラブ 可児ゴルフ場 織部コース
+- `chubu-kougoren-spring-qualifier-2016-girls`: 使用ティー不明: fuji-kani-kani-oribe 6177y
 - `chubu-kougoren-spring-qualifier-2016-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2016-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2016-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2016-girls`: Two-column sheet without prefecture; name/school split by token heuristics (name = first token if 4+ chars, else first two tokens); school_prefecture null
 - `chubu-kougoren-spring-qualifier-2016-girls`: No participant count printed; 41 rows collected
-- `chubu-kougoren-spring-qualifier-2017-boys`: コース情報未登録: 春日井カントリークラブ 西コース
 - `chubu-kougoren-spring-qualifier-2017-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2017-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2017-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2017-boys`: Two-column sheet without prefecture; name/school split by token heuristics (name = first token if 4+ chars, else first two tokens); school_prefecture null
 - `chubu-kougoren-spring-qualifier-2017-boys`: 74 participants per sheet header; 74 rows collected
-- `chubu-kougoren-spring-qualifier-2017-girls`: コース情報未登録: 春日井カントリークラブ 西コース
+- `chubu-kougoren-spring-qualifier-2017-girls`: 使用ティー不明: kasugai-cc-west 6289y
 - `chubu-kougoren-spring-qualifier-2017-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2017-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2017-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2017-girls`: Two-column sheet without prefecture; name/school split by token heuristics (name = first token if 4+ chars, else first two tokens); school_prefecture null
 - `chubu-kougoren-spring-qualifier-2017-girls`: 39 participants per sheet header; 39 rows collected
-- `chubu-kougoren-spring-qualifier-2018-boys`: コース情報未登録: 春日井カントリークラブ 西コース
+- `chubu-kougoren-spring-qualifier-2018-boys`: 使用ティー不明: kasugai-cc-west 6863y
 - `chubu-kougoren-spring-qualifier-2018-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2018-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2018-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2018-boys`: Two-column sheet without prefecture; name/school split by token heuristics (name = first token if 4+ chars, else first two tokens); school_prefecture null
 - `chubu-kougoren-spring-qualifier-2018-boys`: 78 participants per sheet header; 78 rows collected
-- `chubu-kougoren-spring-qualifier-2018-girls`: コース情報未登録: 春日井カントリークラブ 西コース
+- `chubu-kougoren-spring-qualifier-2018-girls`: 使用ティー不明: kasugai-cc-west 6259y
 - `chubu-kougoren-spring-qualifier-2018-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2018-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2018-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2018-girls`: Two-column sheet without prefecture; name/school split by token heuristics (name = first token if 4+ chars, else first two tokens); school_prefecture null
 - `chubu-kougoren-spring-qualifier-2018-girls`: 37 participants per sheet header; 37 rows collected
-- `chubu-kougoren-spring-qualifier-2020-boys`: コース情報未登録: CRC三重フェニックスGC
+- `chubu-kougoren-spring-qualifier-2020-boys`: 使用ティー不明: mie-phoenix-gc 6739y
 - `chubu-kougoren-spring-qualifier-2020-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2020-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2020-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2020-boys`: No participant count printed; 68 rows collected
-- `chubu-kougoren-spring-qualifier-2020-girls`: コース情報未登録: CRC三重フェニックスGC
+- `chubu-kougoren-spring-qualifier-2020-girls`: 使用ティー不明: mie-phoenix-gc 6262y
 - `chubu-kougoren-spring-qualifier-2020-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2020-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2020-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2020-girls`: No participant count printed; 37 rows collected
-- `chubu-kougoren-spring-qualifier-2021-boys`: コース情報未登録: 白山ヴィレッジゴルフコース KINGコース
+- `chubu-kougoren-spring-qualifier-2021-boys`: 使用ティー不明: hakusan-village-king 6794y
 - `chubu-kougoren-spring-qualifier-2021-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2021-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2021-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2021-boys`: No participant count printed; 61 rows collected
-- `chubu-kougoren-spring-qualifier-2021-girls`: コース情報未登録: 白山ヴィレッジゴルフコース KINGコース
 - `chubu-kougoren-spring-qualifier-2021-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2021-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2021-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2021-girls`: No participant count printed; 43 rows collected
 - `chubu-kougoren-spring-qualifier-2021-girls`: 卒業年度が一致しない: 筑紫 美琶 (福井工大福井) 2024 vs 2023
-- `chubu-kougoren-spring-qualifier-2022-boys`: コース情報未登録: CRC白山ヴィレッジGC KINGコース
+- `chubu-kougoren-spring-qualifier-2022-boys`: 使用ティー不明: hakusan-village-king 6846y
 - `chubu-kougoren-spring-qualifier-2022-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2022-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2022-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2022-boys`: No participant count printed; 66 rows collected
 - `chubu-kougoren-spring-qualifier-2022-boys`: 卒業年度が一致しない: 千葉 空 (福井工大福井) 2023 vs 2024
-- `chubu-kougoren-spring-qualifier-2022-girls`: コース情報未登録: CRC白山ヴィレッジGC KINGコース
+- `chubu-kougoren-spring-qualifier-2022-girls`: 使用ティー不明: hakusan-village-king 6247y
 - `chubu-kougoren-spring-qualifier-2022-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2022-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2022-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2022-girls`: No participant count printed; 44 rows collected
-- `chubu-kougoren-spring-qualifier-2023-boys`: コース情報未登録: 貞宝カントリークラブ
+- `chubu-kougoren-spring-qualifier-2023-boys`: 使用ティー不明: teiho-cc 6883y
 - `chubu-kougoren-spring-qualifier-2023-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2023-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2023-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2023-boys`: No participant count printed; 70 rows collected
 - `chubu-kougoren-spring-qualifier-2023-boys`: 卒業年度が一致しない: 長屋 琉斗 (岐阜城北) 2025 vs 2026
-- `chubu-kougoren-spring-qualifier-2023-girls`: コース情報未登録: 貞宝カントリークラブ
+- `chubu-kougoren-spring-qualifier-2023-girls`: 使用ティー不明: teiho-cc 6195y
 - `chubu-kougoren-spring-qualifier-2023-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2023-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2023-girls`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2023-girls`: No participant count printed; 37 rows collected
 - `chubu-kougoren-spring-qualifier-2023-girls`: 卒業年度が一致しない: 山中麻由奈 (金沢学院大附) 2026 vs 2025
-- `chubu-kougoren-spring-qualifier-2024-boys`: コース情報未登録: ウッドフレンズ森林公園ゴルフ場 西コース
+- `chubu-kougoren-spring-qualifier-2024-boys`: 使用ティー不明: woodfriends-shinrin-koen-west 6912y
 - `chubu-kougoren-spring-qualifier-2024-boys`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2024-boys`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2024-boys`: School names as printed (short forms)
 - `chubu-kougoren-spring-qualifier-2024-boys`: Scheduled 2025-02-06 to 02-08 over 36 holes; reduced to one 18-hole round because of snow (降雪のため1日競技); the date of the round is not printed
 - `chubu-kougoren-spring-qualifier-2024-boys`: 60 participants per sheet header; 60 rows collected
-- `chubu-kougoren-spring-qualifier-2024-girls`: コース情報未登録: ウッドフレンズ森林公園ゴルフ場 西コース
 - `chubu-kougoren-spring-qualifier-2024-girls`: Spring national-championship (全国高等学校ゴルフ選手権春季大会) Chubu qualifier; result sheet from chsga.info
 - `chubu-kougoren-spring-qualifier-2024-girls`: Ranks as printed (countback/playoff decides qualifying places); equal printed ranks T-prefixed
 - `chubu-kougoren-spring-qualifier-2024-girls`: School names as printed (short forms)
@@ -2175,31 +2408,28 @@
 - `chubu-kougoren-spring-qualifier-2024-girls`: 卒業年度が一致しない: 水田 結依 (誉) 2026 vs 2027
 - `chubu-kougoren-spring-qualifier-2024-girls`: 卒業年度が一致しない: 柳谷 ひよ (福井工大福井) 2027 vs 2026
 - `chubu-kougoren-spring-qualifier-2024-girls`: 卒業年度が一致しない: 松浦 由奈 (麗澤瑞浪) 2026 vs 2027
-- `chubu-kougoren-summer-qualifier-2016-boys-individual`: コース情報未登録: CRC 白山ヴィレッジゴルフコース キングコース
+- `chubu-kougoren-summer-qualifier-2016-boys-individual`: 使用ティー不明: hakusan-village-king 6950y
 - `chubu-kougoren-summer-qualifier-2016-boys-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2016-boys-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2016-boys-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2016-boys-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2016-boys-individual`: 59 players per sheet header; 59 rows collected
-- `chubu-kougoren-summer-qualifier-2016-girls-individual`: コース情報未登録: CRC 白山ヴィレッジゴルフコース キングコース
 - `chubu-kougoren-summer-qualifier-2016-girls-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2016-girls-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2016-girls-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2016-girls-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2016-girls-individual`: 38 players per sheet header; 38 rows collected
-- `chubu-kougoren-summer-qualifier-2017-boys-individual`: コース情報未登録: CRC 白山ヴィレッジゴルフコース キングコース
+- `chubu-kougoren-summer-qualifier-2017-boys-individual`: 使用ティー不明: hakusan-village-king 6910y
 - `chubu-kougoren-summer-qualifier-2017-boys-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2017-boys-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2017-boys-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2017-boys-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2017-boys-individual`: 69 players per sheet header; 69 rows collected
-- `chubu-kougoren-summer-qualifier-2017-girls-individual`: コース情報未登録: CRC 白山ヴィレッジゴルフコース キングコース
 - `chubu-kougoren-summer-qualifier-2017-girls-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2017-girls-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2017-girls-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2017-girls-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2017-girls-individual`: 30 players per sheet header; 30 rows collected
-- `chubu-kougoren-summer-qualifier-2022-boys-individual`: コース情報未登録: 飛騨高山カントリークラブ
 - `chubu-kougoren-summer-qualifier-2022-boys-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2022-boys-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2022-boys-individual`: School names as printed (short forms)
@@ -2208,14 +2438,13 @@
 - `chubu-kougoren-summer-qualifier-2022-boys-individual`: Unranked team-event players listed after the ranked field: NR = played one round only (rounds holds that single score, note says which day); DNS = listed with no score
 - `chubu-kougoren-summer-qualifier-2022-boys-individual`: 卒業年度が一致しない: 田中 楓陽 (栄徳) 2024 vs 2025
 - `chubu-kougoren-summer-qualifier-2022-boys-individual`: 卒業年度が一致しない: 金澤 宏高 (桜丘) 2024 vs 2023
-- `chubu-kougoren-summer-qualifier-2022-girls-individual`: コース情報未登録: 飛騨高山カントリークラブ
+- `chubu-kougoren-summer-qualifier-2022-girls-individual`: 使用ティー不明: hida-takayama-cc 6354y
 - `chubu-kougoren-summer-qualifier-2022-girls-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2022-girls-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2022-girls-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2022-girls-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2022-girls-individual`: 40 rows collected
 - `chubu-kougoren-summer-qualifier-2022-girls-individual`: Unranked team-event players listed after the ranked field: NR = played one round only (rounds holds that single score, note says which day); DNS = listed with no score
-- `chubu-kougoren-summer-qualifier-2023-boys-individual`: コース情報未登録: 飛騨高山カントリークラブ
 - `chubu-kougoren-summer-qualifier-2023-boys-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2023-boys-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2023-boys-individual`: School names as printed (short forms)
@@ -2223,21 +2452,20 @@
 - `chubu-kougoren-summer-qualifier-2023-boys-individual`: 64 rows collected
 - `chubu-kougoren-summer-qualifier-2023-boys-individual`: Unranked team-event players listed after the ranked field: NR = played one round only (rounds holds that single score, note says which day); DNS = listed with no score
 - `chubu-kougoren-summer-qualifier-2023-boys-individual`: 卒業年度が一致しない: 山崎 稔 (岡崎城西) 2025 vs 2026
-- `chubu-kougoren-summer-qualifier-2023-girls-individual`: コース情報未登録: 飛騨高山カントリークラブ
+- `chubu-kougoren-summer-qualifier-2023-girls-individual`: 使用ティー不明: hida-takayama-cc 6354y
 - `chubu-kougoren-summer-qualifier-2023-girls-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2023-girls-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2023-girls-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2023-girls-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2023-girls-individual`: 43 rows collected
 - `chubu-kougoren-summer-qualifier-2023-girls-individual`: Unranked team-event players listed after the ranked field: NR = played one round only (rounds holds that single score, note says which day); DNS = listed with no score
-- `chubu-kougoren-summer-qualifier-2024-boys-individual`: コース情報未登録: 飛騨高山カントリークラブ
 - `chubu-kougoren-summer-qualifier-2024-boys-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2024-boys-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2024-boys-individual`: School names as printed (short forms)
 - `chubu-kougoren-summer-qualifier-2024-boys-individual`: to_par computed from par 72
 - `chubu-kougoren-summer-qualifier-2024-boys-individual`: 60 players per sheet header; 60 rows collected
 - `chubu-kougoren-summer-qualifier-2024-boys-individual`: Unranked team-event players listed after the ranked field: NR = played one round only (rounds holds that single score, note says which day); DNS = listed with no score
-- `chubu-kougoren-summer-qualifier-2024-girls-individual`: コース情報未登録: 飛騨高山カントリークラブ
+- `chubu-kougoren-summer-qualifier-2024-girls-individual`: 使用ティー不明: hida-takayama-cc 6354y
 - `chubu-kougoren-summer-qualifier-2024-girls-individual`: Individual results of the 全国高等学校ゴルフ選手権 団体の部 中部地区予選 / 中部高等学校ゴルフ対抗戦 (team-event players ranked individually); sheet from chsga.info
 - `chubu-kougoren-summer-qualifier-2024-girls-individual`: Ranks as printed; rows without a printed rank share the rank above (T-prefixed); メダリスト mapped to 1
 - `chubu-kougoren-summer-qualifier-2024-girls-individual`: School names as printed (short forms)
@@ -2266,78 +2494,65 @@
 - `chubu-kougoren-summer-qualifier-2025-girls-team`: PDF marks some members with ※ (meaning unclear; not used)
 - `chubu-kougoren-summer-qualifier-2025-girls-team`: Teams tied on total (e.g. girls 6th/7th 469) listed with sequential ranks as published
 - `chubu-kougoren-summer-qualifier-2025-girls-team`: Transcribed via WebFetch; yardage boys 6620 / girls 6128
-- `chugoku-kougoren-shinjin-2016-boys-individual`: コース情報未登録: 広島国際ゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2016-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2016-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2016-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2016-girls-individual`: コース情報未登録: 広島国際ゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2016-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2016-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2016-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2017-boys-individual`: コース情報未登録: 広島国際ゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2017-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2017-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2017-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2017-girls-individual`: コース情報未登録: 広島国際ゴルフ倶楽部
+- `chugoku-kougoren-shinjin-2017-girls-individual`: 使用ティー不明: hiroshima-kokusai-gc 6329y
 - `chugoku-kougoren-shinjin-2017-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2017-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2017-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2018-boys-individual`: コース情報未登録: 白竜湖カントリークラブ
 - `chugoku-kougoren-shinjin-2018-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2018-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2018-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2018-girls-individual`: コース情報未登録: 白竜湖カントリークラブ
 - `chugoku-kougoren-shinjin-2018-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2018-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2018-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2019-boys-individual`: コース情報未登録: 後楽ゴルフ倶楽部
+- `chugoku-kougoren-shinjin-2019-boys-individual`: 使用ティー不明: koraku-gc 6830y
 - `chugoku-kougoren-shinjin-2019-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2019-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2019-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2019-girls-individual`: コース情報未登録: 後楽ゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2019-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2019-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2019-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2020-boys-individual`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
+- `chugoku-kougoren-shinjin-2020-boys-individual`: 使用ティー不明: kinojo-gc 6660y
 - `chugoku-kougoren-shinjin-2020-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2020-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2020-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2020-girls-individual`: コース情報未登録: 鬼ノ城ゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2020-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2020-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2020-girls-individual`: school as printed (short form); school_prefecture not printed
 - `chugoku-kougoren-shinjin-2020-girls-individual`: 卒業年度が一致しない: 栗原幸 (広島県瀬戸内) 2023 vs 2022
 - `chugoku-kougoren-shinjin-2020-girls-individual`: 卒業年度が一致しない: 重常花梨 (広島国際学院) 2022 vs 2023
-- `chugoku-kougoren-shinjin-2021-boys-individual`: コース情報未登録: 宇部72カントリークラブ 江畑池コース
 - `chugoku-kougoren-shinjin-2021-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2021-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2021-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2021-girls-individual`: コース情報未登録: 宇部72カントリークラブ 江畑池コース
+- `chugoku-kougoren-shinjin-2021-girls-individual`: 使用ティー不明: ube72-ebataike 6015y
 - `chugoku-kougoren-shinjin-2021-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2021-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2021-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2022-boys-individual`: コース情報未登録: グリーンバーズゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2022-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2022-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2022-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2022-girls-individual`: コース情報未登録: グリーンバーズゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2022-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2022-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2022-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-shinjin-2023-boys-individual`: コース情報未登録: グリーンバーズゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2023-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2023-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2023-boys-individual`: school as printed (short form); school_prefecture not printed
 - `chugoku-kougoren-shinjin-2023-boys-individual`: 卒業年度が一致しない: 堀江悠太 (広陵) 2024 vs 2026
-- `chugoku-kougoren-shinjin-2023-girls-individual`: コース情報未登録: グリーンバーズゴルフ倶楽部
 - `chugoku-kougoren-shinjin-2023-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-shinjin-2023-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-shinjin-2023-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2016-boys-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2016-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2016-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2016-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2016-girls-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
+- `chugoku-kougoren-spring-2016-girls-individual`: 使用ティー不明: hiroshima-cc-saijo 5983y
 - `chugoku-kougoren-spring-2016-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2016-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2016-girls-individual`: school as printed (short form); school_prefecture not printed
@@ -2350,49 +2565,44 @@
 - `chugoku-kougoren-spring-2018-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2018-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2018-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2018-boys-individual`: 卒業年度が一致しない: 小川寿興翔 (高川学園) 2024 vs 2021
-- `chugoku-kougoren-spring-2018-boys-individual`: 卒業年度が一致しない: 茂刈淳晟 (高川学園) 2024 vs 2021
-- `chugoku-kougoren-spring-2018-boys-individual`: 卒業年度が一致しない: 瀬来寛樹 (米子北斗) 2024 vs 2021
-- `chugoku-kougoren-spring-2018-boys-individual`: 卒業年度が一致しない: 縄田翔一 (高川学園) 2024 vs 2021
-- `chugoku-kougoren-spring-2018-boys-individual`: 卒業年度が一致しない: 手塚晴三 (如水館) 2024 vs 2021
+- `chugoku-kougoren-spring-2018-boys-individual`: 2026-12-26: 同じPDFの中学男子の部 (24行) が高校の部に混ざっていたので chugoku-kougoren-spring-2018-boys-jhs.json に分けた。ヤーデージも高校男子の部の値 (7006y) に直した
+- `chugoku-kougoren-spring-2018-boys-jhs`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
+- `chugoku-kougoren-spring-2018-boys-jhs`: Ties printed as equal ranks; T-prefix added
+- `chugoku-kougoren-spring-2018-boys-jhs`: school as printed (short form); school_prefecture not printed
+- `chugoku-kougoren-spring-2018-boys-jhs`: 2026-12-26: 高校の部のファイルから分けた中学生の部。school は中学校名 (略称)、grade は中学の学年。school_level=jhs なので build.py は卒業年度を高校卒業の年で計算し、中学校を高校として登録しない
 - `chugoku-kougoren-spring-2018-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2018-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2018-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2018-girls-individual`: 卒業年度が一致しない: 岡田心愛 (高川学園) 2024 vs 2021
-- `chugoku-kougoren-spring-2018-girls-individual`: 卒業年度が一致しない: 谷本花潤 (広島女学院) 2023 vs 2020
-- `chugoku-kougoren-spring-2020-boys-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
+- `chugoku-kougoren-spring-2018-girls-individual`: 2026-12-26: 同じPDFの中学女子の部 (21行) が高校の部に混ざっていたので chugoku-kougoren-spring-2018-girls-jhs.json に分けた。ヤーデージも高校女子の部の値 (6174y) に直した
+- `chugoku-kougoren-spring-2018-girls-jhs`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
+- `chugoku-kougoren-spring-2018-girls-jhs`: Ties printed as equal ranks; T-prefix added
+- `chugoku-kougoren-spring-2018-girls-jhs`: school as printed (short form); school_prefecture not printed
+- `chugoku-kougoren-spring-2018-girls-jhs`: 2026-12-26: 高校の部のファイルから分けた中学生の部。school は中学校名 (略称)、grade は中学の学年。school_level=jhs なので build.py は卒業年度を高校卒業の年で計算し、中学校を高校として登録しない
 - `chugoku-kougoren-spring-2020-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2020-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2020-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2020-girls-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2020-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2020-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2020-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2021-boys-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2021-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2021-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2021-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2021-girls-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2021-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2021-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2021-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2022-boys-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2022-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2022-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2022-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2022-girls-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2022-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2022-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2022-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2023-boys-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2023-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2023-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2023-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-spring-2023-girls-individual`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `chugoku-kougoren-spring-2023-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-spring-2023-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-spring-2023-girls-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2016-boys-individual`: コース情報未登録: 白竜湖カントリークラブ
+- `chugoku-kougoren-summer-qualifier-2016-boys-individual`: 使用ティー不明: hakuryuko-cc 6798y
 - `chugoku-kougoren-summer-qualifier-2016-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2016-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2016-boys-individual`: school as printed (short form); school_prefecture not printed
@@ -2400,7 +2610,7 @@
 - `chugoku-kougoren-summer-qualifier-2016-boys-team`: Format: 4 players (up to 5 registered), best 3 per day count; counted_rounds from * marks (* = not counted); member-level counted flag null
 - `chugoku-kougoren-summer-qualifier-2016-boys-team`: Team ranks as printed (ties broken by 4-player total per footnote); teams without rank are open entries (rank OP)
 - `chugoku-kougoren-summer-qualifier-2016-boys-team`: school = team name without A/B/C suffix; school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2016-girls-individual`: コース情報未登録: 白竜湖カントリークラブ
+- `chugoku-kougoren-summer-qualifier-2016-girls-individual`: 使用ティー不明: hakuryuko-cc 6114y
 - `chugoku-kougoren-summer-qualifier-2016-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2016-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2016-girls-individual`: school as printed (short form); school_prefecture not printed
@@ -2408,7 +2618,6 @@
 - `chugoku-kougoren-summer-qualifier-2016-girls-team`: Format: 4 players (up to 5 registered), best 3 per day count; counted_rounds from * marks (* = not counted); member-level counted flag null
 - `chugoku-kougoren-summer-qualifier-2016-girls-team`: Team ranks as printed (ties broken by 4-player total per footnote); teams without rank are open entries (rank OP)
 - `chugoku-kougoren-summer-qualifier-2016-girls-team`: school = team name without A/B/C suffix; school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2017-boys-individual`: コース情報未登録: 後楽ゴルフ倶楽部
 - `chugoku-kougoren-summer-qualifier-2017-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2017-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2017-boys-individual`: school as printed (short form); school_prefecture not printed
@@ -2416,7 +2625,6 @@
 - `chugoku-kougoren-summer-qualifier-2017-boys-team`: Format: 4 players (up to 5 registered), best 3 per day count; counted_rounds from * marks (* = not counted); member-level counted flag null
 - `chugoku-kougoren-summer-qualifier-2017-boys-team`: Team ranks as printed (ties broken by 4-player total per footnote); teams without rank are open entries (rank OP)
 - `chugoku-kougoren-summer-qualifier-2017-boys-team`: school = team name without A/B/C suffix; school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2017-girls-individual`: コース情報未登録: 後楽ゴルフ倶楽部
 - `chugoku-kougoren-summer-qualifier-2017-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2017-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2017-girls-individual`: school as printed (short form); school_prefecture not printed
@@ -2424,7 +2632,7 @@
 - `chugoku-kougoren-summer-qualifier-2017-girls-team`: Format: 4 players (up to 5 registered), best 3 per day count; counted_rounds from * marks (* = not counted); member-level counted flag null
 - `chugoku-kougoren-summer-qualifier-2017-girls-team`: Team ranks as printed (ties broken by 4-player total per footnote); teams without rank are open entries (rank OP)
 - `chugoku-kougoren-summer-qualifier-2017-girls-team`: school = team name without A/B/C suffix; school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2018-boys-individual`: コース情報未登録: 和木ゴルフ倶楽部
+- `chugoku-kougoren-summer-qualifier-2018-boys-individual`: 使用ティー不明: waki-gc 6922y
 - `chugoku-kougoren-summer-qualifier-2018-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2018-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2018-boys-individual`: school as printed (short form); school_prefecture not printed
@@ -2432,7 +2640,7 @@
 - `chugoku-kougoren-summer-qualifier-2018-boys-team`: Format: 4 players (up to 5 registered), best 3 per day count; counted_rounds from * marks (* = not counted); member-level counted flag null
 - `chugoku-kougoren-summer-qualifier-2018-boys-team`: Team ranks as printed (ties broken by 4-player total per footnote); teams without rank are open entries (rank OP)
 - `chugoku-kougoren-summer-qualifier-2018-boys-team`: school = team name without A/B/C suffix; school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2018-girls-individual`: コース情報未登録: 和木ゴルフ倶楽部
+- `chugoku-kougoren-summer-qualifier-2018-girls-individual`: 使用ティー不明: waki-gc 6126y
 - `chugoku-kougoren-summer-qualifier-2018-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2018-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2018-girls-individual`: school as printed (short form); school_prefecture not printed
@@ -2440,11 +2648,11 @@
 - `chugoku-kougoren-summer-qualifier-2018-girls-team`: Format: 4 players (up to 5 registered), best 3 per day count; counted_rounds from * marks (* = not counted); member-level counted flag null
 - `chugoku-kougoren-summer-qualifier-2018-girls-team`: Team ranks as printed (ties broken by 4-player total per footnote); teams without rank are open entries (rank OP)
 - `chugoku-kougoren-summer-qualifier-2018-girls-team`: school = team name without A/B/C suffix; school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2019-boys-individual`: コース情報未登録: 白竜湖カントリークラブ
+- `chugoku-kougoren-summer-qualifier-2019-boys-individual`: 使用ティー不明: hakuryuko-cc 6818y
 - `chugoku-kougoren-summer-qualifier-2019-boys-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2019-boys-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2019-boys-individual`: school as printed (short form); school_prefecture not printed
-- `chugoku-kougoren-summer-qualifier-2019-girls-individual`: コース情報未登録: 白竜湖カントリークラブ
+- `chugoku-kougoren-summer-qualifier-2019-girls-individual`: 使用ティー不明: hakuryuko-cc 6190y
 - `chugoku-kougoren-summer-qualifier-2019-girls-individual`: Extracted with pdfplumber (text PDF, character x-positions); names printed with justified spacing, spaces removed
 - `chugoku-kougoren-summer-qualifier-2019-girls-individual`: Ties printed as equal ranks; T-prefix added
 - `chugoku-kougoren-summer-qualifier-2019-girls-individual`: school as printed (short form); school_prefecture not printed
@@ -2540,41 +2748,35 @@
 - `shikoku-kougoren-summer-championship-2025-girls-individual`: Transcribed via WebFetch PDF-to-text; spot-check recommended
 - `shikoku-kougoren-summer-championship-2025-girls-individual`: to_par computed from par 72 x 2
 - `shikoku-kougoren-summer-championship-2025-girls-individual`: 卒業年度が一致しない: 佐藤梨乃 (明徳義塾高) 2027 vs 2026
-- `shikoku-kougoren-summer-qualifier-2016-boys-team`: コース情報未登録: 新居浜カントリー倶楽部
+- `shikoku-kougoren-summer-qualifier-2016-boys-team`: 使用ティー不明: niihama-cc Noney
 - `shikoku-kougoren-summer-qualifier-2016-boys-team`: 高知中央: day2 members not marked ※ sum to [70, 78, 80] != 227 (PDF ※ marks inconsistent with printed day total; best-3 would match)
 - `shikoku-kougoren-summer-qualifier-2016-boys-team`: Final-day sheet (成績表 最終日) parsed from text layer; ※ = round not counted (counted_rounds); best 3 of 4-5 per day
 - `shikoku-kougoren-summer-qualifier-2016-boys-team`: start_date assumed from the separate day-1 sheet (dantai1); end date 2016-05-29 printed
 - `shikoku-kougoren-summer-qualifier-2016-boys-team`: par/yardage not printed on the result sheet
-- `shikoku-kougoren-summer-qualifier-2016-girls-team`: コース情報未登録: 新居浜カントリー倶楽部
+- `shikoku-kougoren-summer-qualifier-2016-girls-team`: 使用ティー不明: niihama-cc Noney
 - `shikoku-kougoren-summer-qualifier-2016-girls-team`: Final-day sheet (成績表 最終日) parsed from text layer; ※ = round not counted (counted_rounds); best 3 of 4-5 per day
 - `shikoku-kougoren-summer-qualifier-2016-girls-team`: start_date assumed from the separate day-1 sheet (dantai1); end date 2016-05-29 printed
 - `shikoku-kougoren-summer-qualifier-2016-girls-team`: par/yardage not printed on the result sheet
-- `shikoku-kougoren-summer-qualifier-2017-boys-team`: コース情報未登録: 屋島カントリークラブ
 - `shikoku-kougoren-summer-qualifier-2017-boys-team`: Parsed from text-layer PDF (pdftotext -layout), boys left column / girls right column
 - `shikoku-kougoren-summer-qualifier-2017-boys-team`: Best 3 of 4 (up to 5 registered) per day count; counted flag null; members without score in a round printed －
 - `shikoku-kougoren-summer-qualifier-2017-boys-team`: Dates: competition days per entry list (practice day excluded) — verify
 - `shikoku-kougoren-summer-qualifier-2017-boys-team`: school_prefecture not printed
-- `shikoku-kougoren-summer-qualifier-2017-girls-team`: コース情報未登録: 屋島カントリークラブ
 - `shikoku-kougoren-summer-qualifier-2017-girls-team`: Parsed from text-layer PDF (pdftotext -layout), boys left column / girls right column
 - `shikoku-kougoren-summer-qualifier-2017-girls-team`: Best 3 of 4 (up to 5 registered) per day count; counted flag null; members without score in a round printed －
 - `shikoku-kougoren-summer-qualifier-2017-girls-team`: Dates: competition days per entry list (practice day excluded) — verify
 - `shikoku-kougoren-summer-qualifier-2017-girls-team`: school_prefecture not printed
-- `shikoku-kougoren-summer-qualifier-2018-boys-team`: コース情報未登録: 讃岐カントリークラブ
 - `shikoku-kougoren-summer-qualifier-2018-boys-team`: Parsed from text-layer PDF (pdftotext -layout), boys left column / girls right column
 - `shikoku-kougoren-summer-qualifier-2018-boys-team`: Best 3 of 4 (up to 5 registered) per day count; counted flag null; members without score in a round printed －
 - `shikoku-kougoren-summer-qualifier-2018-boys-team`: Dates: competition days per entry list (practice day excluded) — verify
 - `shikoku-kougoren-summer-qualifier-2018-boys-team`: school_prefecture not printed
-- `shikoku-kougoren-summer-qualifier-2018-girls-team`: コース情報未登録: 讃岐カントリークラブ
 - `shikoku-kougoren-summer-qualifier-2018-girls-team`: Parsed from text-layer PDF (pdftotext -layout), boys left column / girls right column
 - `shikoku-kougoren-summer-qualifier-2018-girls-team`: Best 3 of 4 (up to 5 registered) per day count; counted flag null; members without score in a round printed －
 - `shikoku-kougoren-summer-qualifier-2018-girls-team`: Dates: competition days per entry list (practice day excluded) — verify
 - `shikoku-kougoren-summer-qualifier-2018-girls-team`: school_prefecture not printed
-- `shikoku-kougoren-summer-qualifier-2019-boys-team`: コース情報未登録: 讃岐カントリークラブ
 - `shikoku-kougoren-summer-qualifier-2019-boys-team`: Parsed from text-layer PDF (pdftotext -layout), boys left column / girls right column
 - `shikoku-kougoren-summer-qualifier-2019-boys-team`: Best 3 of 4 (up to 5 registered) per day count; counted flag null; members without score in a round printed －
 - `shikoku-kougoren-summer-qualifier-2019-boys-team`: Dates: competition days per entry list (practice day excluded) — verify
 - `shikoku-kougoren-summer-qualifier-2019-boys-team`: school_prefecture not printed
-- `shikoku-kougoren-summer-qualifier-2019-girls-team`: コース情報未登録: 讃岐カントリークラブ
 - `shikoku-kougoren-summer-qualifier-2019-girls-team`: Parsed from text-layer PDF (pdftotext -layout), boys left column / girls right column
 - `shikoku-kougoren-summer-qualifier-2019-girls-team`: Best 3 of 4 (up to 5 registered) per day count; counted flag null; members without score in a round printed －
 - `shikoku-kougoren-summer-qualifier-2019-girls-team`: Dates: competition days per entry list (practice day excluded) — verify
@@ -2627,7 +2829,7 @@
 - `shikoku-kougoren-summer-qualifier-2025-girls-team`: Tie-break rules (4-score aggregate) not applied; no ties occurred in computed totals
 - `shikoku-kougoren-summer-qualifier-2025-girls-team`: Top 2 schools per gender qualify for 緑の甲子園 per PDF note
 - `shikoku-kougoren-summer-qualifier-2025-girls-team`: school_prefecture inferred from school identity (not printed)
-- `cga-junior-2016-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（東コース）
+- `cga-junior-2016-boys-15-17`: 使用ティー不明: higashi-nagoya-cc-east 6784y
 - `cga-junior-2016-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2016-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2016-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2635,7 +2837,6 @@
 - `cga-junior-2016-boys-15-17`: to_par computed from par 72
 - `cga-junior-2016-boys-15-17`: Names printed with a space between every character; spaces removed (surname/given split not known)
 - `cga-junior-2016-boys-15-17`: 参加人数 58 printed; 58 rows collected
-- `cga-junior-2016-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（東コース）
 - `cga-junior-2016-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2016-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2016-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2643,7 +2844,6 @@
 - `cga-junior-2016-girls-15-17`: to_par computed from par 72
 - `cga-junior-2016-girls-15-17`: Names printed with a space between every character; spaces removed (surname/given split not known)
 - `cga-junior-2016-girls-15-17`: 参加人数 28 printed; 28 rows collected
-- `cga-junior-2017-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2017-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2017-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2017-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2651,7 +2851,7 @@
 - `cga-junior-2017-boys-15-17`: to_par computed from par 72
 - `cga-junior-2017-boys-15-17`: Names printed with a space between every character; spaces removed (surname/given split not known)
 - `cga-junior-2017-boys-15-17`: 参加人数 59 printed; 59 rows collected
-- `cga-junior-2017-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2017-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6312y
 - `cga-junior-2017-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2017-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2017-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2659,7 +2859,6 @@
 - `cga-junior-2017-girls-15-17`: to_par computed from par 72
 - `cga-junior-2017-girls-15-17`: Names printed with a space between every character; spaces removed (surname/given split not known)
 - `cga-junior-2017-girls-15-17`: 参加人数 28 printed; 28 rows collected
-- `cga-junior-2018-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2018-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2018-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2018-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2668,7 +2867,7 @@
 - `cga-junior-2018-boys-15-17`: Names printed with a space between every character; spaces removed (surname/given split not known)
 - `cga-junior-2018-boys-15-17`: 参加人数 66 printed; 63 rows collected
 - `cga-junior-2018-boys-15-17`: Sheet header 参加人数 66 but the sheet lists 63 ranked players (no 棄権/失格 rows printed)
-- `cga-junior-2018-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2018-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6340y
 - `cga-junior-2018-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2018-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2018-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2676,28 +2875,26 @@
 - `cga-junior-2018-girls-15-17`: to_par computed from par 72
 - `cga-junior-2018-girls-15-17`: Names printed with a space between every character; spaces removed (surname/given split not known)
 - `cga-junior-2018-girls-15-17`: 参加人数 29 printed; 29 rows collected
-- `cga-junior-2019-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2019-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2019-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2019-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2019-boys-15-17`: school_prefecture not printed
 - `cga-junior-2019-boys-15-17`: to_par computed from par 72
 - `cga-junior-2019-boys-15-17`: 参加人数 60 printed; 60 rows collected
-- `cga-junior-2019-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2019-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6340y
 - `cga-junior-2019-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2019-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2019-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2019-girls-15-17`: school_prefecture not printed
 - `cga-junior-2019-girls-15-17`: to_par computed from par 72
 - `cga-junior-2019-girls-15-17`: 参加人数 28 printed; 28 rows collected
-- `cga-junior-2021-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2021-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2021-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2021-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2021-boys-15-17`: school_prefecture not printed
 - `cga-junior-2021-boys-15-17`: to_par computed from par 72
 - `cga-junior-2021-boys-15-17`: 参加人数 41 printed; 41 rows collected
-- `cga-junior-2021-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2021-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6340y
 - `cga-junior-2021-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2021-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2021-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2705,21 +2902,19 @@
 - `cga-junior-2021-girls-15-17`: to_par computed from par 72
 - `cga-junior-2021-girls-15-17`: 参加人数 32 printed; 33 rows collected
 - `cga-junior-2021-girls-15-17`: Printed 参加人数 32 appears to count only the 32 finishers; 1 棄権 row (木村 葉月) is printed separately and included
-- `cga-junior-2022-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2022-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2022-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2022-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2022-boys-15-17`: school_prefecture not printed
 - `cga-junior-2022-boys-15-17`: to_par computed from par 72
 - `cga-junior-2022-boys-15-17`: 参加人数 44 printed; 44 rows collected
-- `cga-junior-2022-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2022-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6340y
 - `cga-junior-2022-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2022-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2022-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2022-girls-15-17`: school_prefecture not printed
 - `cga-junior-2022-girls-15-17`: to_par computed from par 72
 - `cga-junior-2022-girls-15-17`: 参加人数 30 printed; 30 rows collected
-- `cga-junior-2023-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2023-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2023-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2023-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
@@ -2727,406 +2922,380 @@
 - `cga-junior-2023-boys-15-17`: to_par computed from par 72
 - `cga-junior-2023-boys-15-17`: 参加人数 54 printed; 54 rows collected
 - `cga-junior-2023-boys-15-17`: 卒業年度が一致しない: 千葉 空 (福井工大福井高) 2023 vs 2024
-- `cga-junior-2023-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2023-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6340y
 - `cga-junior-2023-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2023-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2023-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2023-girls-15-17`: school_prefecture not printed
 - `cga-junior-2023-girls-15-17`: to_par computed from par 72
 - `cga-junior-2023-girls-15-17`: 参加人数 33 printed; 33 rows collected
-- `cga-junior-2024-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
 - `cga-junior-2024-boys-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2024-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2024-boys-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2024-boys-15-17`: school_prefecture not printed
 - `cga-junior-2024-boys-15-17`: to_par computed from par 72
 - `cga-junior-2024-boys-15-17`: 参加人数 56 printed; 56 rows collected
-- `cga-junior-2024-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西コース）
+- `cga-junior-2024-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6340y
 - `cga-junior-2024-girls-15-17`: Final-day result sheet hosted by the Chubu HS federation (chsga.info); this event is both the 全国高等学校ゴルフ選手権 個人の部 中部地区予選 and the 中部ジュニアゴルフ選手権 本戦 15～17歳の部 (same event as cga-junior-2025/2026)
 - `cga-junior-2024-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed (printed nT or equal ranks; rows without a printed rank share the rank above)
 - `cga-junior-2024-girls-15-17`: Marks (○ 日本ジュニア, △/◎ 全国高校選手権 qualifier, シ/S seed) kept in note
 - `cga-junior-2024-girls-15-17`: school_prefecture not printed
 - `cga-junior-2024-girls-15-17`: to_par computed from par 72
 - `cga-junior-2024-girls-15-17`: 参加人数 34 printed; 34 rows collected
-- `cga-junior-2025-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ(西コース)
 - `cga-junior-2025-boys-15-17`: 優勝 mapped to rank 1; ties T-prefixed
 - `cga-junior-2025-boys-15-17`: ○ (Japan Junior qualifier mark) not stored
 - `cga-junior-2025-boys-15-17`: school_prefecture not printed
 - `cga-junior-2025-boys-15-17`: 参加人数 43 printed; 43 rows collected
-- `cga-junior-2025-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ(西コース)
+- `cga-junior-2025-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west 6320y
 - `cga-junior-2025-girls-15-17`: 優勝 mapped to rank 1; ties T-prefixed
 - `cga-junior-2025-girls-15-17`: ○ (Japan Junior qualifier mark) not stored
 - `cga-junior-2025-girls-15-17`: school_prefecture not printed
 - `cga-junior-2025-girls-15-17`: 参加人数 28 printed; 28 rows collected
-- `cga-junior-2026-boys-15-17`: コース情報未登録: 東名古屋カントリークラブ（西・東コース）
+- `cga-junior-2026-boys-15-17`: 使用ティー不明: higashi-nagoya-cc-west-east Noney
 - `cga-junior-2026-boys-15-17`: Competition changed (CGA notice 2026-06-26): R1 shortened to 9 holes, players within 50 strokes after 9 holes advanced to the 18-hole R2; R1 is a 9-hole score
 - `cga-junior-2026-boys-15-17`: Missed-cut players: Golf Genius shows the 9-hole score in both columns; stored as a single 9-hole round with rank 'cut'
 - `cga-junior-2026-boys-15-17`: Affiliation from Golf Genius ('<school>, <n>年生'); to_par as published (relative to 27-hole par)
 - `cga-junior-2026-boys-15-17`: Top positions with equal totals separated as published (1st by playoff/countback)
-- `cga-junior-2026-girls-15-17`: コース情報未登録: 東名古屋カントリークラブ（西・東コース）
+- `cga-junior-2026-girls-15-17`: 使用ティー不明: higashi-nagoya-cc-west-east Noney
 - `cga-junior-2026-girls-15-17`: Competition changed (CGA notice 2026-06-26): R1 shortened to 9 holes, players within 50 strokes after 9 holes advanced to the 18-hole R2; R1 is a 9-hole score
 - `cga-junior-2026-girls-15-17`: Missed-cut players: Golf Genius shows the 9-hole score in both columns; stored as a single 9-hole round with rank 'cut'
 - `cga-junior-2026-girls-15-17`: Affiliation from Golf Genius ('<school>, <n>年生'); to_par as published (relative to 27-hole par)
 - `cga-junior-2026-girls-15-17`: Top positions with equal totals separated as published (1st by playoff/countback)
-- `cga-junior-qualifier-aichi-2025-boys-15-17`: コース情報未登録: 平尾カントリークラブ(東→西コース)
+- `cga-junior-qualifier-aichi-2025-boys-15-17`: 使用ティー不明: hirao-cc 6826y
 - `cga-junior-qualifier-aichi-2025-boys-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-aichi-2025-boys-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-aichi-2025-boys-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-aichi-2025-boys-15-17`: 参加人数 70 printed; 70 non-DNS rows collected
-- `cga-junior-qualifier-aichi-2025-girls-15-17`: コース情報未登録: 平尾カントリークラブ(北→東コース)
 - `cga-junior-qualifier-aichi-2025-girls-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-aichi-2025-girls-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-aichi-2025-girls-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-aichi-2025-girls-15-17`: 参加人数 33 printed; 33 non-DNS rows collected
-- `cga-junior-qualifier-gifu-2025-boys-15-17`: コース情報未登録: 愛岐カントリークラブ(中・東コース)
+- `cga-junior-qualifier-gifu-2025-boys-15-17`: 使用ティー不明: aigi-cc 6829y
 - `cga-junior-qualifier-gifu-2025-boys-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-gifu-2025-boys-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-gifu-2025-boys-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-gifu-2025-boys-15-17`: 参加人数 9 printed; 9 non-DNS rows collected
-- `cga-junior-qualifier-gifu-2025-girls-15-17`: コース情報未登録: 愛岐カントリークラブ(中・東コース)
+- `cga-junior-qualifier-gifu-2025-girls-15-17`: 使用ティー不明: aigi-cc 6057y
 - `cga-junior-qualifier-gifu-2025-girls-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-gifu-2025-girls-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-gifu-2025-girls-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-gifu-2025-girls-15-17`: 参加人数 12 printed; 12 non-DNS rows collected
-- `cga-junior-qualifier-hokuriku-2025-boys-15-17`: コース情報未登録: 福井国際カントリークラブ(越前岬・九頭竜コース)
 - `cga-junior-qualifier-hokuriku-2025-boys-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-hokuriku-2025-boys-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-hokuriku-2025-boys-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-hokuriku-2025-boys-15-17`: 参加人数 17 printed; 17 non-DNS rows collected
-- `cga-junior-qualifier-hokuriku-2025-girls-15-17`: コース情報未登録: 福井国際カントリークラブ(越前岬・九頭竜コース)
+- `cga-junior-qualifier-hokuriku-2025-girls-15-17`: 使用ティー不明: fukui-kokusai-cc 5786y
 - `cga-junior-qualifier-hokuriku-2025-girls-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-hokuriku-2025-girls-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-hokuriku-2025-girls-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-hokuriku-2025-girls-15-17`: 参加人数 16 printed; 16 non-DNS rows collected
 - `cga-junior-qualifier-hokuriku-2025-girls-15-17`: 卒業年度が一致しない: 髙岸 花織 (福井工大福井高) 2027 vs 2026
-- `cga-junior-qualifier-mie-2025-boys-15-17`: コース情報未登録: 近鉄賢島カンツリークラブ
 - `cga-junior-qualifier-mie-2025-boys-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-mie-2025-boys-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-mie-2025-boys-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-mie-2025-boys-15-17`: 参加人数 9 printed; 9 non-DNS rows collected
-- `cga-junior-qualifier-mie-2025-girls-15-17`: コース情報未登録: 近鉄賢島カンツリークラブ
 - `cga-junior-qualifier-mie-2025-girls-15-17`: Qualifier (地区予選) for the Chubu Junior final; single 18-hole round, ties T-prefixed
 - `cga-junior-qualifier-mie-2025-girls-15-17`: ○ (final qualifier mark) not stored
 - `cga-junior-qualifier-mie-2025-girls-15-17`: school_prefecture not printed
 - `cga-junior-qualifier-mie-2025-girls-15-17`: 参加人数 4 printed; 4 non-DNS rows collected
-- `cgu-junior-2016-boys-15-17`: コース情報未登録: 白竜湖カントリークラブ
+- `cgu-junior-2016-boys-15-17`: 使用ティー不明: hakuryuko-cc 6798y
 - `cgu-junior-2016-boys-15-17`: 2016: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2016-boys-15-17`: Affiliation printed as short school name + circled grade; school_prefecture not printed
 - `cgu-junior-2016-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2016-boys-15-17`: Also served as the 2016 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2016-girls-15-17`: コース情報未登録: 白竜湖カントリークラブ
+- `cgu-junior-2016-girls-15-17`: 使用ティー不明: hakuryuko-cc 6114y
 - `cgu-junior-2016-girls-15-17`: 2016: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2016-girls-15-17`: Affiliation printed as short school name + circled grade; school_prefecture not printed
 - `cgu-junior-2016-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2016-girls-15-17`: Also served as the 2016 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2016-girls-15-17`: ＊ = オープン参加 in the HS championship qualifier (米子北); mark not stored, row kept
-- `cgu-junior-2017-boys-15-17`: コース情報未登録: 後楽ゴルフ倶楽部
 - `cgu-junior-2017-boys-15-17`: 2017: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2017-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2017-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2017-boys-15-17`: Also served as the 2017 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2017-girls-15-17`: コース情報未登録: 後楽ゴルフ倶楽部
 - `cgu-junior-2017-girls-15-17`: 2017: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2017-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2017-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2017-girls-15-17`: Also served as the 2017 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2017-girls-15-17`: ＊ = オープン参加 in the HS championship qualifier (米子北); mark not stored, row kept
-- `cgu-junior-2018-boys-15-17`: コース情報未登録: 和木ゴルフ倶楽部
+- `cgu-junior-2018-boys-15-17`: 使用ティー不明: waki-gc 6922y
 - `cgu-junior-2018-boys-15-17`: 2018: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2018-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2018-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2018-boys-15-17`: Also served as the 2018 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2018-boys-15-17`: One row printed with affiliation JGAジュニア会員 (no school/grade; marked ※) kept as printed in this 15-17 division
-- `cgu-junior-2018-girls-15-17`: コース情報未登録: 和木ゴルフ倶楽部
+- `cgu-junior-2018-girls-15-17`: 使用ティー不明: waki-gc 6126y
 - `cgu-junior-2018-girls-15-17`: 2018: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2018-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2018-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2018-girls-15-17`: Also served as the 2018 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2019-boys-15-17`: コース情報未登録: 白竜湖カントリークラブ
+- `cgu-junior-2019-boys-15-17`: 使用ティー不明: hakuryuko-cc 6818y
 - `cgu-junior-2019-boys-15-17`: 2019: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2019-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2019-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2019-boys-15-17`: Also served as the 2019 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2019-girls-15-17`: コース情報未登録: 白竜湖カントリークラブ
+- `cgu-junior-2019-girls-15-17`: 使用ティー不明: hakuryuko-cc 6190y
 - `cgu-junior-2019-girls-15-17`: 2019: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2019-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2019-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2019-girls-15-17`: Also served as the 2019 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2021-boys-15-17`: コース情報未登録: 後楽ゴルフ倶楽部
 - `cgu-junior-2021-boys-15-17`: 2021: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2021-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2021-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2021-boys-15-17`: Also served as the 2021 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2021-girls-15-17`: コース情報未登録: 後楽ゴルフ倶楽部
 - `cgu-junior-2021-girls-15-17`: 2021: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2021-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2021-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2021-girls-15-17`: Also served as the 2021 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2021-girls-15-17`: 卒業年度が一致しない: 栗原 幸 (瀬戸内) 2023 vs 2022
-- `cgu-junior-2022-boys-15-17`: コース情報未登録: 和木ゴルフ倶楽部
+- `cgu-junior-2022-boys-15-17`: 使用ティー不明: waki-gc 6892y
 - `cgu-junior-2022-boys-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2022-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2022-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2022-boys-15-17`: Also served as the 2022 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2022-boys-15-17`: 2022: boys and girls printed on shared multi-column sheets; split by column
-- `cgu-junior-2022-girls-15-17`: コース情報未登録: 和木ゴルフ倶楽部
+- `cgu-junior-2022-girls-15-17`: 使用ティー不明: waki-gc 6127y
 - `cgu-junior-2022-girls-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2022-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2022-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2022-girls-15-17`: Also served as the 2022 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2022-girls-15-17`: 2022: boys and girls printed on shared multi-column sheets; split by column
-- `cgu-junior-2023-boys-15-17`: コース情報未登録: 東児が丘マリンヒルズゴルフクラブ
 - `cgu-junior-2023-boys-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2023-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2023-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2023-boys-15-17`: Also served as the 2023 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2023-boys-15-17`: 2023: boys and girls printed on shared multi-column sheets; split by column
 - `cgu-junior-2023-boys-15-17`: 卒業年度が一致しない: 堀江 悠太 (広陵) 2024 vs 2026
-- `cgu-junior-2023-girls-15-17`: コース情報未登録: 東児が丘マリンヒルズゴルフクラブ
 - `cgu-junior-2023-girls-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2023-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2023-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2023-girls-15-17`: Also served as the 2023 全国高等学校ゴルフ選手権 個人の部 中国予選
 - `cgu-junior-2023-girls-15-17`: 2023: boys and girls printed on shared multi-column sheets; split by column
-- `cgu-junior-2024-boys-15-17`: コース情報未登録: 中須ゴルフ倶楽部
 - `cgu-junior-2024-boys-15-17`: 2024: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2024-boys-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2024-boys-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2024-boys-15-17`: Also served as the 2024 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2024-girls-15-17`: コース情報未登録: 中須ゴルフ倶楽部
+- `cgu-junior-2024-girls-15-17`: 使用ティー不明: nakasu-gc 6298y
 - `cgu-junior-2024-girls-15-17`: 2024: 36-hole cut after R1 (★ on R1 sheet); players who missed the cut recorded as rank "cut" with R1 score
 - `cgu-junior-2024-girls-15-17`: Affiliation printed as short school name + circled grade; prefecture suffix (e.g. 作陽③岡山) stored as school_prefecture where printed (not printed for every row)
 - `cgu-junior-2024-girls-15-17`: ◎ (Japan Junior qualifier) / ◆ (national HS championship qualifier) / ＠ marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2024-girls-15-17`: Also served as the 2024 全国高等学校ゴルフ選手権 個人の部 中国予選
-- `cgu-junior-2025-boys-15-17`: コース情報未登録: 広島カンツリー倶楽部 西条コース
 - `cgu-junior-2025-boys-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2025-boys-15-17`: Affiliation printed as short school name + circled grade (e.g. 瀬戸内③); school_prefecture not printed
 - `cgu-junior-2025-boys-15-17`: ◎ (Japan Junior qualifier) / ※ (Japan Junior seed) marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2025-boys-15-17`: 2025: boys and girls share one 2-column R2 sheet (left boys, right girls)
-- `cgu-junior-2025-girls-15-17`: コース情報未登録: 広島カンツリー倶楽部 西条コース
+- `cgu-junior-2025-girls-15-17`: 使用ティー不明: hiroshima-cc-saijo 6195y
 - `cgu-junior-2025-girls-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2025-girls-15-17`: Affiliation printed as short school name + circled grade (e.g. 瀬戸内③); school_prefecture not printed
 - `cgu-junior-2025-girls-15-17`: ◎ (Japan Junior qualifier) / ※ (Japan Junior seed) marks not stored; blank ranks = tie with the row above (T-prefixed)
 - `cgu-junior-2025-girls-15-17`: 2025: boys and girls share one 2-column R2 sheet (left boys, right girls)
-- `cgu-junior-2026-boys-15-17`: コース情報未登録: 後楽ゴルフ倶楽部
 - `cgu-junior-2026-boys-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2026-boys-15-17`: Affiliation printed as short school name + circled grade (e.g. 瀬戸内③); school_prefecture not printed
 - `cgu-junior-2026-boys-15-17`: ◎ (Japan Junior qualifier) / ※ (Japan Junior seed) marks not stored; blank ranks = tie with the row above (T-prefixed)
-- `cgu-junior-2026-girls-15-17`: コース情報未登録: 後楽ゴルフ倶楽部
 - `cgu-junior-2026-girls-15-17`: No cut; final (R2) sheet lists all finishers, WD/DNS taken from the R1 sheet
 - `cgu-junior-2026-girls-15-17`: Affiliation printed as short school name + circled grade (e.g. 瀬戸内③); school_prefecture not printed
 - `cgu-junior-2026-girls-15-17`: ◎ (Japan Junior qualifier) / ※ (Japan Junior seed) marks not stored; blank ranks = tie with the row above (T-prefixed)
-- `guk-junior-2016-boys-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
 - `guk-junior-2016-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2016-boys-15-17`: 参加者数 printed: 51; field_size_total = non-DNS rows (49)
 - `guk-junior-2016-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2016-girls-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
+- `guk-junior-2016-girls-15-17`: 使用ティー不明: kuju-kogen-gc 6441y
 - `guk-junior-2016-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2016-girls-15-17`: 参加者数 printed: 40; field_size_total = non-DNS rows (40)
 - `guk-junior-2016-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2017-boys-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
 - `guk-junior-2017-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2017-boys-15-17`: 参加者数 printed: 51; field_size_total = non-DNS rows (51)
 - `guk-junior-2017-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2017-girls-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
+- `guk-junior-2017-girls-15-17`: 使用ティー不明: kuju-kogen-gc 6441y
 - `guk-junior-2017-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2017-girls-15-17`: 参加者数 printed: 41; field_size_total = non-DNS rows (41)
 - `guk-junior-2017-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2018-boys-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
 - `guk-junior-2018-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2018-boys-15-17`: 参加者数 printed: 50; field_size_total = non-DNS rows (50)
 - `guk-junior-2018-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2018-girls-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
+- `guk-junior-2018-girls-15-17`: 使用ティー不明: kuju-kogen-gc 6441y
 - `guk-junior-2018-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2018-girls-15-17`: 参加者数 printed: 42; field_size_total = non-DNS rows (42)
 - `guk-junior-2018-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2019-boys-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
 - `guk-junior-2019-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2019-boys-15-17`: 参加者数 printed: 50; field_size_total = non-DNS rows (50)
 - `guk-junior-2019-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2019-girls-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
+- `guk-junior-2019-girls-15-17`: 使用ティー不明: kuju-kogen-gc 6426y
 - `guk-junior-2019-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2019-girls-15-17`: 参加者数 printed: 41; field_size_total = non-DNS rows (41)
 - `guk-junior-2019-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2021-boys-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
 - `guk-junior-2021-boys-15-17`: No cut: final sheet lists all R1 starters; DNS taken from the R1 sheet
 - `guk-junior-2021-boys-15-17`: 参加者数 printed: 42; field_size_total = non-DNS rows (42)
 - `guk-junior-2021-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2021-girls-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
+- `guk-junior-2021-girls-15-17`: 使用ティー不明: akamizu-golf-resort 6473y
 - `guk-junior-2021-girls-15-17`: No cut: final sheet lists all R1 starters; DNS taken from the R1 sheet
 - `guk-junior-2021-girls-15-17`: 参加者数 printed: 41; field_size_total = non-DNS rows (41)
 - `guk-junior-2021-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2022-boys-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
 - `guk-junior-2022-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2022-boys-15-17`: 参加者数 printed: 41; field_size_total = non-DNS rows (39)
 - `guk-junior-2022-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2022-girls-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
+- `guk-junior-2022-girls-15-17`: 使用ティー不明: akamizu-golf-resort 6493y
 - `guk-junior-2022-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2022-girls-15-17`: 参加者数 printed: 40; field_size_total = non-DNS rows (40)
 - `guk-junior-2022-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2023-boys-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
 - `guk-junior-2023-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2023-boys-15-17`: 参加者数 printed: 44; field_size_total = non-DNS rows (43)
 - `guk-junior-2023-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2023-girls-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
+- `guk-junior-2023-girls-15-17`: 使用ティー不明: akamizu-golf-resort 6493y
 - `guk-junior-2023-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2023-girls-15-17`: 参加者数 printed: 44; field_size_total = non-DNS rows (44)
 - `guk-junior-2023-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2024-boys-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
 - `guk-junior-2024-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2024-boys-15-17`: 参加者数 printed: 40; field_size_total = non-DNS rows (40)
 - `guk-junior-2024-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2024-girls-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
+- `guk-junior-2024-girls-15-17`: 使用ティー不明: akamizu-golf-resort 6506y
 - `guk-junior-2024-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2024-girls-15-17`: 参加者数 printed: 39; field_size_total = non-DNS rows (39)
 - `guk-junior-2024-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2025-boys-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
 - `guk-junior-2025-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2025-boys-15-17`: 参加者数 printed: 49 (likely entrants incl. DNS); field_size_total = non-DNS rows (48)
 - `guk-junior-2025-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2025-girls-15-17`: コース情報未登録: あつまる阿蘇赤水ゴルフ倶楽部
+- `guk-junior-2025-girls-15-17`: 使用ティー不明: akamizu-golf-resort 6506y
 - `guk-junior-2025-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2025-girls-15-17`: 参加者数 printed: 50 (likely entrants incl. DNS); field_size_total = non-DNS rows (50)
 - `guk-junior-2025-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2026-boys-15-17`: コース情報未登録: 久住高原ゴルフ倶楽部
+- `guk-junior-2026-boys-15-17`: 使用ティー不明: kuju-kogen-gc 7073y
 - `guk-junior-2026-boys-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2026-boys-15-17`: 参加者数 printed: 59 (likely entrants incl. DNS); field_size_total = non-DNS rows (58)
 - `guk-junior-2026-boys-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `guk-junior-2026-girls-15-17`: コース情報未登録: 湯布高原ゴルフクラブ
 - `guk-junior-2026-girls-15-17`: Cut after R1: R2 sheet lists finishers; missed-cut players and DNS taken from the R1 sheet
 - `guk-junior-2026-girls-15-17`: 参加者数 printed: 60 (likely entrants incl. DNS); field_size_total = non-DNS rows (60)
 - `guk-junior-2026-girls-15-17`: Affiliation printed as '<school>-<grade>'; school_prefecture not printed; blank ranks = ties (T-prefixed)
-- `kansai-kougoren-3rd-grade-2020-boys`: コース情報未登録: ムロウ36ゴルフクラブ
+- `kansai-kougoren-3rd-grade-2020-boys`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-3rd-grade-2020-boys`: 2020 replacement event for 3rd-year students (national championship cancelled); single 18-hole round; grade not printed (all 3rd year) - grade left null
 - `kansai-kougoren-3rd-grade-2020-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-3rd-grade-2020-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-3rd-grade-2020-boys`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-3rd-grade-2020-girls`: コース情報未登録: ムロウ36ゴルフクラブ
+- `kansai-kougoren-3rd-grade-2020-girls`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-3rd-grade-2020-girls`: 2020 replacement event for 3rd-year students (national championship cancelled); single 18-hole round; grade not printed (all 3rd year) - grade left null
 - `kansai-kougoren-3rd-grade-2020-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-3rd-grade-2020-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-3rd-grade-2020-girls`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2016-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2016-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2016-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2016-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2016-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2016-boys`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2016-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2016-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2016-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2016-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2016-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2016-girls`: Par/yardage not printed on the result sheet; to_par not computed
 - `kansai-kougoren-championship-2016-girls`: 卒業年度が一致しない: 薮田梨花 (大阪桐蔭) 2019 vs 2018
-- `kansai-kougoren-championship-2017-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2017-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2017-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2017-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2017-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2017-boys`: Par/yardage not printed on the result sheet; to_par not computed
 - `kansai-kougoren-championship-2017-boys`: 卒業年度が一致しない: 田中裕真 (大商大) 2019 vs 2018
-- `kansai-kougoren-championship-2017-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2017-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2017-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2017-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2017-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2017-girls`: Par/yardage not printed on the result sheet; to_par not computed
 - `kansai-kougoren-championship-2017-girls`: 卒業年度が一致しない: 薮田梨花 (大阪桐蔭) 2019 vs 2018
-- `kansai-kougoren-championship-2018-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2018-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2018-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2018-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2018-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2018-boys`: Par/yardage not printed on the result sheet; to_par not computed
 - `kansai-kougoren-championship-2018-boys`: 卒業年度が一致しない: 山口聖斗 (大産大附) 2020 vs 2021
-- `kansai-kougoren-championship-2018-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2018-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2018-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2018-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2018-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2018-girls`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2019-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2019-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2019-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2019-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2019-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2019-boys`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2019-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2019-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2019-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2019-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2019-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2019-girls`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2021-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2021-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2021-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2021-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2021-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2021-boys`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2021-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2021-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2021-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2021-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2021-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2021-girls`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2022-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2022-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2022-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2022-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2022-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2022-boys`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2022-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2022-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2022-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2022-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2022-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2022-girls`: Par/yardage not printed on the result sheet; to_par not computed
 - `kansai-kougoren-championship-2022-girls`: 卒業年度が一致しない: 川東優樺 (南陽) 2024 vs 2023
-- `kansai-kougoren-championship-2023-boys`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2023-boys`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2023-boys`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2023-boys`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2023-boys`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2023-boys`: Par/yardage not printed on the result sheet; to_par not computed
-- `kansai-kougoren-championship-2023-girls`: コース情報未登録: グランベール京都ゴルフ倶楽部
+- `kansai-kougoren-championship-2023-girls`: 使用ティー不明: grandvert-kyoto-gc Noney
 - `kansai-kougoren-championship-2023-girls`: 36-hole event (全国高等学校ゴルフ選手権大会 関西予選); final-day result sheet; dates from the federation result page
 - `kansai-kougoren-championship-2023-girls`: Parsed from text-layer PDF (pdftotext -layout, regex on prefecture+school+grade anchor); two-column layout read column by column
 - `kansai-kougoren-championship-2023-girls`: Ranks as printed (blank rank on a tied row filled from the row above); ties T-prefixed; ○/◯ (national qualifier) and ☆ (seed) marks dropped
 - `kansai-kougoren-championship-2023-girls`: Par/yardage not printed on the result sheet; to_par not computed
 - `kansai-kougoren-championship-2023-girls`: 卒業年度が一致しない: 西澤梓 (京産大附属) 2027 vs 2026
-- `kansai-kougoren-championship-2025-boys`: コース情報未登録: 太平洋クラブ宝塚コース
+- `kansai-kougoren-championship-2025-boys`: 使用ティー不明: taiheiyo-takarazuka Noney
 - `kansai-kougoren-championship-2025-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `kansai-kougoren-championship-2025-boys`: Venue par/yardage not printed on the result PDF (yardage sheet separate); to_par not computed
 - `kansai-kougoren-championship-2025-boys`: School names in the federation's short form; prefecture as printed
-- `kansai-kougoren-championship-2025-girls`: コース情報未登録: 太平洋クラブ宝塚コース
+- `kansai-kougoren-championship-2025-girls`: 使用ティー不明: taiheiyo-takarazuka Noney
 - `kansai-kougoren-championship-2025-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `kansai-kougoren-championship-2025-girls`: Venue par/yardage not printed on the result PDF (yardage sheet separate); to_par not computed
 - `kansai-kougoren-championship-2025-girls`: School names in the federation's short form; prefecture as printed
-- `kansai-kougoren-championship-2026-boys`: コース情報未登録: 太平洋クラブ宝塚コース
+- `kansai-kougoren-championship-2026-boys`: 使用ティー不明: taiheiyo-takarazuka Noney
 - `kansai-kougoren-championship-2026-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `kansai-kougoren-championship-2026-boys`: Venue par/yardage not printed on the result PDF (yardage sheet separate); to_par not computed
 - `kansai-kougoren-championship-2026-boys`: School names in the federation's short form; prefecture as printed
-- `kansai-kougoren-championship-2026-girls`: コース情報未登録: 太平洋クラブ宝塚コース
+- `kansai-kougoren-championship-2026-girls`: 使用ティー不明: taiheiyo-takarazuka Noney
 - `kansai-kougoren-championship-2026-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `kansai-kougoren-championship-2026-girls`: Venue par/yardage not printed on the result PDF (yardage sheet separate); to_par not computed
 - `kansai-kougoren-championship-2026-girls`: School names in the federation's short form; prefecture as printed
 - `kansai-kougoren-championship-2026-girls`: 1st/2nd decided by playoff (per PDF note)
-- `kansai-kougoren-fall-final-2021-boys`: コース情報未登録: コマカントリークラブ
+- `kansai-kougoren-fall-final-2021-boys`: 使用ティー不明: koma-cc Noney
 - `kansai-kougoren-fall-final-2021-boys`: Final-day sheet parsed from text layer (regex on prefecture+school+grade); two columns read in order; blank tied ranks filled from row above, T-prefixed
 - `kansai-kougoren-fall-final-2021-boys`: ○ (national qualifier) / ｼｰﾄﾞ marks dropped; ＊ = seeded (noted)
 - `kansai-kougoren-fall-final-2021-boys`: Venue par/yardage not printed; to_par not computed
 - `kansai-kougoren-fall-final-2021-boys`: 欠場 mapped to DNS, 棄権 to WD
-- `kansai-kougoren-fall-final-2021-girls`: コース情報未登録: コマカントリークラブ
+- `kansai-kougoren-fall-final-2021-girls`: 使用ティー不明: koma-cc Noney
 - `kansai-kougoren-fall-final-2021-girls`: Final-day sheet parsed from text layer (regex on prefecture+school+grade); two columns read in order; blank tied ranks filled from row above, T-prefixed
 - `kansai-kougoren-fall-final-2021-girls`: ○ (national qualifier) / ｼｰﾄﾞ marks dropped; ＊ = seeded (noted)
 - `kansai-kougoren-fall-final-2021-girls`: Venue par/yardage not printed; to_par not computed
 - `kansai-kougoren-fall-final-2021-girls`: 欠場 mapped to DNS, 棄権 to WD
 - `kansai-kougoren-fall-final-2021-girls`: 卒業年度が一致しない: 川東優樺 (南陽) 2024 vs 2023
-- `kansai-kougoren-fall-final-2022-boys`: コース情報未登録: コマカントリークラブ
+- `kansai-kougoren-fall-final-2022-boys`: 使用ティー不明: koma-cc Noney
 - `kansai-kougoren-fall-final-2022-boys`: Final-day sheet parsed from text layer (regex on prefecture+school+grade); two columns read in order; blank tied ranks filled from row above, T-prefixed
 - `kansai-kougoren-fall-final-2022-boys`: ○ (national qualifier) / ｼｰﾄﾞ marks dropped; ＊ = seeded (noted)
 - `kansai-kougoren-fall-final-2022-boys`: Venue par/yardage not printed; to_par not computed
 - `kansai-kougoren-fall-final-2022-boys`: 欠場 mapped to DNS, 棄権 to WD
 - `kansai-kougoren-fall-final-2022-boys`: 卒業年度が一致しない: 小杉飛翔 (滝川第二) 2025 vs 2024
-- `kansai-kougoren-fall-final-2022-girls`: コース情報未登録: コマカントリークラブ
+- `kansai-kougoren-fall-final-2022-girls`: 使用ティー不明: koma-cc Noney
 - `kansai-kougoren-fall-final-2022-girls`: Final-day sheet parsed from text layer (regex on prefecture+school+grade); two columns read in order; blank tied ranks filled from row above, T-prefixed
 - `kansai-kougoren-fall-final-2022-girls`: ○ (national qualifier) / ｼｰﾄﾞ marks dropped; ＊ = seeded (noted)
 - `kansai-kougoren-fall-final-2022-girls`: Venue par/yardage not printed; to_par not computed
 - `kansai-kougoren-fall-final-2022-girls`: 欠場 mapped to DNS, 棄権 to WD
-- `kansai-kougoren-fall-final-2023-boys`: コース情報未登録: コマカントリークラブ
+- `kansai-kougoren-fall-final-2023-boys`: 使用ティー不明: koma-cc Noney
 - `kansai-kougoren-fall-final-2023-boys`: Final-day sheet parsed from text layer (regex on prefecture+school+grade); two columns read in order; blank tied ranks filled from row above, T-prefixed
 - `kansai-kougoren-fall-final-2023-boys`: ○ (national qualifier) / ｼｰﾄﾞ marks dropped; ＊ = seeded (noted)
 - `kansai-kougoren-fall-final-2023-boys`: Venue par/yardage not printed; to_par not computed
 - `kansai-kougoren-fall-final-2023-boys`: 欠場 mapped to DNS, 棄権 to WD
-- `kansai-kougoren-fall-final-2023-girls`: コース情報未登録: コマカントリークラブ
+- `kansai-kougoren-fall-final-2023-girls`: 使用ティー不明: koma-cc Noney
 - `kansai-kougoren-fall-final-2023-girls`: Final-day sheet parsed from text layer (regex on prefecture+school+grade); two columns read in order; blank tied ranks filled from row above, T-prefixed
 - `kansai-kougoren-fall-final-2023-girls`: ○ (national qualifier) / ｼｰﾄﾞ marks dropped; ＊ = seeded (noted)
 - `kansai-kougoren-fall-final-2023-girls`: Venue par/yardage not printed; to_par not computed
@@ -3140,266 +3309,241 @@
 - `kansai-kougoren-fall-final-2025-girls`: ○ = qualified for national (全国大会) — not stored; ＊ = seeded player (noted)
 - `kansai-kougoren-fall-final-2025-girls`: Venue par/yardage not printed on the result PDF; to_par not computed
 - `kansai-kougoren-fall-final-2025-girls`: 欠場 mapped to DNS, 棄権 to WD
-- `kansai-kougoren-team-2016-boys-team`: コース情報未登録: 北六甲カントリー倶楽部 東コース
+- `kansai-kougoren-team-2016-boys-team`: 使用ティー不明: kita-rokko-cc-east Noney
 - `kansai-kougoren-team-2016-boys-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2016-boys-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2016-boys-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2016-girls-team`: コース情報未登録: 北六甲カントリー倶楽部 東コース
+- `kansai-kougoren-team-2016-girls-team`: 使用ティー不明: kita-rokko-cc-east Noney
 - `kansai-kougoren-team-2016-girls-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2016-girls-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2016-girls-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2017-boys-team`: コース情報未登録: 北六甲カントリー倶楽部 東コース
+- `kansai-kougoren-team-2017-boys-team`: 使用ティー不明: kita-rokko-cc-east Noney
 - `kansai-kougoren-team-2017-boys-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2017-boys-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2017-boys-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2017-girls-team`: コース情報未登録: 北六甲カントリー倶楽部 東コース
+- `kansai-kougoren-team-2017-girls-team`: 使用ティー不明: kita-rokko-cc-east Noney
 - `kansai-kougoren-team-2017-girls-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2017-girls-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2017-girls-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2018-boys-team`: コース情報未登録: ムロウ36ゴルフクラブ 室生コース
+- `kansai-kougoren-team-2018-boys-team`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-team-2018-boys-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2018-boys-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2018-boys-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2018-girls-team`: コース情報未登録: ムロウ36ゴルフクラブ 室生コース
+- `kansai-kougoren-team-2018-girls-team`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-team-2018-girls-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2018-girls-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2018-girls-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2019-boys-team`: コース情報未登録: ムロウ36ゴルフクラブ 室生コース
+- `kansai-kougoren-team-2019-boys-team`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-team-2019-boys-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2019-boys-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2019-boys-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2019-girls-team`: コース情報未登録: ムロウ36ゴルフクラブ 室生コース
+- `kansai-kougoren-team-2019-girls-team`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-team-2019-girls-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2019-girls-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2019-girls-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2020-boys-team`: コース情報未登録: ムロウ36ゴルフクラブ 室生コース
+- `kansai-kougoren-team-2020-boys-team`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-team-2020-boys-team`: Single-day team event (best 3 of 4 count); parsed from text layer; * = score not counted (member counted flag set accordingly)
 - `kansai-kougoren-team-2020-boys-team`: Grade not printed; par/yardage not printed
-- `kansai-kougoren-team-2020-girls-team`: コース情報未登録: ムロウ36ゴルフクラブ 室生コース
+- `kansai-kougoren-team-2020-girls-team`: 使用ティー不明: murou-36-gc-murou Noney
 - `kansai-kougoren-team-2020-girls-team`: Single-day team event (best 3 of 4 count); parsed from text layer; * = score not counted (member counted flag set accordingly)
 - `kansai-kougoren-team-2020-girls-team`: Grade not printed; par/yardage not printed
-- `kansai-kougoren-team-2021-boys-team`: コース情報未登録: 吉川インターゴルフ倶楽部
+- `kansai-kougoren-team-2021-boys-team`: 使用ティー不明: yokawa-inter-gc Noney
 - `kansai-kougoren-team-2021-boys-team`: Single-day team event (best 3 of 4 count); parsed from text layer; * = score not counted (member counted flag set accordingly)
 - `kansai-kougoren-team-2021-boys-team`: Grade not printed; par/yardage not printed
-- `kansai-kougoren-team-2021-girls-team`: コース情報未登録: 吉川インターゴルフ倶楽部
+- `kansai-kougoren-team-2021-girls-team`: 使用ティー不明: yokawa-inter-gc Noney
 - `kansai-kougoren-team-2021-girls-team`: Single-day team event (best 3 of 4 count); parsed from text layer; * = score not counted (member counted flag set accordingly)
 - `kansai-kougoren-team-2021-girls-team`: Grade not printed; par/yardage not printed
-- `kansai-kougoren-team-2022-boys-team`: コース情報未登録: 吉川インターゴルフ倶楽部
+- `kansai-kougoren-team-2022-boys-team`: 使用ティー不明: yokawa-inter-gc Noney
 - `kansai-kougoren-team-2022-boys-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2022-boys-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2022-boys-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2022-girls-team`: コース情報未登録: 吉川インターゴルフ倶楽部
+- `kansai-kougoren-team-2022-girls-team`: 使用ティー不明: yokawa-inter-gc Noney
 - `kansai-kougoren-team-2022-girls-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2022-girls-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2022-girls-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2023-boys-team`: コース情報未登録: 吉川インターゴルフ倶楽部
+- `kansai-kougoren-team-2023-boys-team`: 使用ティー不明: yokawa-inter-gc Noney
 - `kansai-kougoren-team-2023-boys-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2023-boys-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2023-boys-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kansai-kougoren-team-2023-girls-team`: コース情報未登録: 吉川インターゴルフ倶楽部
+- `kansai-kougoren-team-2023-girls-team`: 使用ティー不明: yokawa-inter-gc Noney
 - `kansai-kougoren-team-2023-girls-team`: 関西高等学校ゴルフ対抗戦 (school team event; best 3 of up to 6 registered per day); final-day sheet parsed from text layer (spreadsheet export with 0/#N/A filler cells)
 - `kansai-kougoren-team-2023-girls-team`: counted_rounds from * marks (* = not counted); team ranks as printed; par/yardage not printed
 - `kansai-kougoren-team-2023-girls-team`: Grade not printed (column shows 0) except where a circled grade follows the name
-- `kga-cup-junior-2025-boys-15-17`: コース情報未登録: カレドニアン・ゴルフクラブ
+- `kga-cup-junior-2025-boys-15-17`: 使用ティー不明: caledonian-gc 6846y
 - `kga-cup-junior-2025-boys-15-17`: Single 18-hole round; ties separated by countback as published (ranks unique, not T-prefixed)
 - `kga-cup-junior-2025-boys-15-17`: Grade appended to school in PDF (e.g. 慶應義塾高3); split into school/grade
 - `kga-cup-junior-2025-boys-15-17`: Header: エントリー 42, 出場 42
-- `kga-cup-junior-2025-girls-15-17`: コース情報未登録: カレドニアン・ゴルフクラブ
 - `kga-cup-junior-2025-girls-15-17`: Single 18-hole round; ties separated by countback as published (ranks unique, not T-prefixed)
 - `kga-cup-junior-2025-girls-15-17`: Grade appended to school in PDF (e.g. 慶應義塾高3); split into school/grade
 - `kga-cup-junior-2025-girls-15-17`: Header: エントリー 43, 出場 42
-- `kga-cup-junior-2026-boys-15-17`: コース情報未登録: カレドニアン・ゴルフクラブ
+- `kga-cup-junior-2026-boys-15-17`: 使用ティー不明: caledonian-gc 6846y
 - `kga-cup-junior-2026-boys-15-17`: Single 18-hole round; ties separated by countback as published (ranks unique, not T-prefixed)
 - `kga-cup-junior-2026-boys-15-17`: Grade appended to school in PDF (e.g. 慶應義塾高3); split into school/grade
 - `kga-cup-junior-2026-boys-15-17`: Header: エントリー 39, 出場 37
-- `kga-cup-junior-2026-girls-15-17`: コース情報未登録: カレドニアン・ゴルフクラブ
 - `kga-cup-junior-2026-girls-15-17`: Single 18-hole round; ties separated by countback as published (ranks unique, not T-prefixed)
 - `kga-cup-junior-2026-girls-15-17`: Grade appended to school in PDF (e.g. 慶應義塾高3); split into school/grade
 - `kga-cup-junior-2026-girls-15-17`: Header: エントリー 41, 出場 38
-- `kga-junior-2025-boys-15-17`: コース情報未登録: 信州伊那国際ゴルフクラブ 白樺コース
 - `kga-junior-2025-boys-15-17`: Rounds 1-2 then cut; final-day PDF lists finishers, missed-cut players taken from the round-2 PDF (rank='cut', R2 position in note)
 - `kga-junior-2025-boys-15-17`: school_prefecture and grade not published
 - `kga-junior-2025-boys-15-17`: Names/schools NFKC-normalized (PDF uses CJK radical code points, e.g. ⾼→高)
 - `kga-junior-2025-boys-15-17`: Header: エントリー 83, 出場 81 (final-day sheet)
-- `kga-junior-2025-girls-15-17`: コース情報未登録: 信州伊那国際ゴルフクラブ 唐松コース
+- `kga-junior-2025-girls-15-17`: 使用ティー不明: shinshu-ina-karamatsu 6449y
 - `kga-junior-2025-girls-15-17`: Rounds 1-2 then cut; final-day PDF lists finishers, missed-cut players taken from the round-2 PDF (rank='cut', R2 position in note)
 - `kga-junior-2025-girls-15-17`: school_prefecture and grade not published
 - `kga-junior-2025-girls-15-17`: Names/schools NFKC-normalized (PDF uses CJK radical code points, e.g. ⾼→高)
 - `kga-junior-2025-girls-15-17`: Header: エントリー 72, 出場 71 (final-day sheet)
-- `kga-junior-2026-boys-15-17`: コース情報未登録: 信州伊那国際ゴルフクラブ 白樺コース
 - `kga-junior-2026-boys-15-17`: Rounds 1-2 then cut; final-day PDF lists finishers, missed-cut players taken from the round-2 PDF (rank='cut', R2 position in note)
 - `kga-junior-2026-boys-15-17`: school_prefecture and grade not published
 - `kga-junior-2026-boys-15-17`: Names/schools NFKC-normalized (PDF uses CJK radical code points, e.g. ⾼→高)
 - `kga-junior-2026-boys-15-17`: Header: エントリー 84, 出場 83 (final-day sheet)
-- `kga-junior-2026-girls-15-17`: コース情報未登録: 信州伊那国際ゴルフクラブ 唐松コース
+- `kga-junior-2026-girls-15-17`: 使用ティー不明: shinshu-ina-karamatsu 6469y
 - `kga-junior-2026-girls-15-17`: Rounds 1-2 then cut; final-day PDF lists finishers, missed-cut players taken from the round-2 PDF (rank='cut', R2 position in note)
 - `kga-junior-2026-girls-15-17`: school_prefecture and grade not published
 - `kga-junior-2026-girls-15-17`: Names/schools NFKC-normalized (PDF uses CJK radical code points, e.g. ⾼→高)
 - `kga-junior-2026-girls-15-17`: Header: エントリー 75, 出場 72 (final-day sheet)
-- `kgu-amateur-2025-boys`: コース情報未登録: 小野ゴルフ倶楽部
 - `kgu-amateur-2025-boys`: Open amateur final (single 18-hole round): only players whose affiliation is shown as a high school (…高校) are included; many juniors are listed under a golf club instead and are therefore NOT included
 - `kgu-amateur-2025-boys`: field_size_total = all players parsed from the 3-column sheet (107); ranks are whole-field positions, ties T-prefixed
 - `kgu-amateur-2025-boys`: grade and school_prefecture not published
-- `kgu-amateur-2026-boys`: コース情報未登録: 奈良国際ゴルフ倶楽部
 - `kgu-amateur-2026-boys`: Open amateur final (single 18-hole round): only players whose affiliation is shown as a high school (…高校) are included; many juniors are listed under a golf club instead and are therefore NOT included
 - `kgu-amateur-2026-boys`: field_size_total = all players parsed from the 3-column sheet (106); ranks are whole-field positions, ties T-prefixed
 - `kgu-amateur-2026-boys`: grade and school_prefecture not published
-- `kgu-womens-amateur-2025-girls`: コース情報未登録: 美奈木ゴルフ俱楽部
 - `kgu-womens-amateur-2025-girls`: Open amateur final (single 18-hole round): only players whose affiliation is shown as a high school (…高校) are included; many juniors are listed under a golf club instead and are therefore NOT included
 - `kgu-womens-amateur-2025-girls`: field_size_total = all players parsed from the 3-column sheet (104); ranks are whole-field positions, ties T-prefixed
 - `kgu-womens-amateur-2025-girls`: grade and school_prefecture not published
 - `kgu-womens-amateur-2025-girls`: Result PDF file name says 第1日 but the schedule lists a single day (5/7); treated as the final result
-- `kgu-womens-amateur-2026-girls`: コース情報未登録: 日清都カントリークラブ
+- `kgu-womens-amateur-2026-girls`: 使用ティー不明: nissin-miyako-cc 6461y
 - `kgu-womens-amateur-2026-girls`: Open amateur final (single 18-hole round): only players whose affiliation is shown as a high school (…高校) are included; many juniors are listed under a golf club instead and are therefore NOT included
 - `kgu-womens-amateur-2026-girls`: field_size_total = all players parsed from the 3-column sheet (107); ranks are whole-field positions, ties T-prefixed
 - `kgu-womens-amateur-2026-girls`: grade and school_prefecture not published
-- `kyushu-kougoren-shinjin-2016-boys`: コース情報未登録: グランドチャンピオンゴルフクラブ
 - `kyushu-kougoren-shinjin-2016-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2016-boys`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2016-boys`: Names: family/given split inferred from spacing where unambiguous
 - `kyushu-kougoren-shinjin-2016-boys`: 卒業年度が一致しない: 髙栁 守吏 (長崎日大) 2019 vs 2018
-- `kyushu-kougoren-shinjin-2016-girls`: コース情報未登録: グランドチャンピオンゴルフクラブ
 - `kyushu-kougoren-shinjin-2016-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2016-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2016-girls`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2017-boys`: コース情報未登録: 肥後サンバレーカントリークラブ
+- `kyushu-kougoren-shinjin-2017-boys`: 使用ティー不明: higo-sun-valley-cc 6845y
 - `kyushu-kougoren-shinjin-2017-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2017-boys`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2017-boys`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2017-girls`: コース情報未登録: 肥後サンバレーカントリークラブ
+- `kyushu-kougoren-shinjin-2017-girls`: 使用ティー不明: higo-sun-valley-cc 6316y
 - `kyushu-kougoren-shinjin-2017-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2017-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2017-girls`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2018-boys`: コース情報未登録: 肥後サンバレーカントリークラブ
 - `kyushu-kougoren-shinjin-2018-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2018-boys`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2018-boys`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2018-girls`: コース情報未登録: 肥後サンバレーカントリークラブ
+- `kyushu-kougoren-shinjin-2018-girls`: 使用ティー不明: higo-sun-valley-cc 6293y
 - `kyushu-kougoren-shinjin-2018-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2018-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2018-girls`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2019-boys`: コース情報未登録: 肥後サンバレーカントリークラブ
+- `kyushu-kougoren-shinjin-2019-boys`: 使用ティー不明: higo-sun-valley-cc 6644y
 - `kyushu-kougoren-shinjin-2019-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2019-boys`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2019-boys`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2019-girls`: コース情報未登録: 肥後サンバレーカントリークラブ
 - `kyushu-kougoren-shinjin-2019-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2019-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2019-girls`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2021-boys`: コース情報未登録: 阿蘇やまなみリゾートホテル＆ゴルフ倶楽部
+- `kyushu-kougoren-shinjin-2021-boys`: 使用ティー不明: aso-yamanami-gc 6647y
 - `kyushu-kougoren-shinjin-2021-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2021-boys`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2021-boys`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2021-girls`: コース情報未登録: 阿蘇やまなみリゾートホテル＆ゴルフ俱楽部
+- `kyushu-kougoren-shinjin-2021-girls`: 使用ティー不明: aso-yamanami-gc 6232y
 - `kyushu-kougoren-shinjin-2021-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2021-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2021-girls`: Names: family/given split inferred from spacing where unambiguous
-- `kyushu-kougoren-shinjin-2022-boys`: コース情報未登録: 熊本クラウンゴルフ倶楽部
 - `kyushu-kougoren-shinjin-2022-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2022-boys`: School names in short form as printed; prefecture not printed
 - `kyushu-kougoren-shinjin-2022-boys`: Names printed with per-character spacing; family/given split kept only where the gap is unambiguous
-- `kyushu-kougoren-shinjin-2022-girls`: コース情報未登録: 熊本クラウンゴルフ倶楽部
 - `kyushu-kougoren-shinjin-2022-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2022-girls`: School names in short form as printed; prefecture not printed
 - `kyushu-kougoren-shinjin-2022-girls`: Names printed with per-character spacing; family/given split kept only where the gap is unambiguous
-- `kyushu-kougoren-shinjin-2023-boys`: コース情報未登録: 熊本クラウンゴルフ倶楽部
 - `kyushu-kougoren-shinjin-2023-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2023-boys`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2023-boys`: Names printed with per-character spacing; family/given split kept only where the gap is unambiguous
-- `kyushu-kougoren-shinjin-2023-girls`: コース情報未登録: 熊本クラウンゴルフ倶楽部
+- `kyushu-kougoren-shinjin-2023-girls`: 使用ティー不明: kumamoto-crown-gc 6013y
 - `kyushu-kougoren-shinjin-2023-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2023-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2023-girls`: Names printed with per-character spacing; family/given split kept only where the gap is unambiguous
-- `kyushu-kougoren-shinjin-2025-boys`: コース情報未登録: 熊本クラウンゴルフ倶楽部
 - `kyushu-kougoren-shinjin-2025-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (e.g. 1st/2nd decided by countback)
 - `kyushu-kougoren-shinjin-2025-boys`: School names in short form (e.g. 大分 = 大分高)
 - `kyushu-kougoren-shinjin-2025-boys`: No WD/DQ rows printed; field_size_total = rows
 - `kyushu-kougoren-shinjin-2025-boys`: Revised result PDF (2025.10.16 改訂版) used for girls (_f_3)
-- `kyushu-kougoren-shinjin-2025-girls`: コース情報未登録: 熊本クラウンゴルフ倶楽部
 - `kyushu-kougoren-shinjin-2025-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (e.g. 1st/2nd decided by countback)
 - `kyushu-kougoren-shinjin-2025-girls`: School names in short form (e.g. 大分 = 大分高)
 - `kyushu-kougoren-shinjin-2025-girls`: Status lines (欠席/失格) on sheet: ◇高校女子の部 (競技者    名・欠席   者名・失格者       名)
 - `kyushu-kougoren-shinjin-2025-girls`: Revised result PDF (2025.10.16 改訂版) used for girls (_f_3)
 - `kyushu-kougoren-shinjin-2025-girls`: 卒業年度が一致しない: 外園 華莉南 (日章学園) 2027 vs 2028
-- `kyushu-kougoren-spring-2016-boys`: コース情報未登録: 臼杵カントリークラブ
 - `kyushu-kougoren-spring-2016-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2017-03)
 - `kyushu-kougoren-spring-2016-boys`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2016-boys`: 卒業年度が一致しない: 小瀬良 竜大 (長崎日大) 2018 vs 2019
 - `kyushu-kougoren-spring-2016-boys`: 卒業年度が一致しない: 佐藤 蓮清 (沖学園) 2018 vs 2019
-- `kyushu-kougoren-spring-2016-girls`: コース情報未登録: 臼杵カントリークラブ
 - `kyushu-kougoren-spring-2016-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2017-03)
 - `kyushu-kougoren-spring-2016-girls`: ☆/※ marks (seeds / national qualifiers) dropped from names
-- `kyushu-kougoren-spring-2017-boys`: コース情報未登録: 臼杵カントリークラブ
 - `kyushu-kougoren-spring-2017-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2018-03)
 - `kyushu-kougoren-spring-2017-boys`: ☆/※ marks (seeds / national qualifiers) dropped from names
-- `kyushu-kougoren-spring-2017-girls`: コース情報未登録: 臼杵カントリークラブ
 - `kyushu-kougoren-spring-2017-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2018-03)
 - `kyushu-kougoren-spring-2017-girls`: ☆/※ marks (seeds / national qualifiers) dropped from names
-- `kyushu-kougoren-spring-2018-boys`: コース情報未登録: 臼杵カントリークラブ
 - `kyushu-kougoren-spring-2018-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2019-03)
 - `kyushu-kougoren-spring-2018-boys`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2018-boys`: Final-day sheet dated 2019-03-13; start date from competition page (3/12-13, listed there under 平成30年3月 by typo)
-- `kyushu-kougoren-spring-2018-girls`: コース情報未登録: 臼杵カントリークラブ
 - `kyushu-kougoren-spring-2018-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2019-03)
 - `kyushu-kougoren-spring-2018-girls`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2018-girls`: Final-day sheet dated 2019-03-13; start date from competition page (3/12-13, listed there under 平成30年3月 by typo)
-- `kyushu-kougoren-spring-2022-girls`: コース情報未登録: 臼杵カントリークラブ
+- `kyushu-kougoren-spring-2022-girls`: 使用ティー不明: usuki-cc 6174y
 - `kyushu-kougoren-spring-2022-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2022-12)
 - `kyushu-kougoren-spring-2022-girls`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2022-girls`: Competition page gives 2022-12-21..22, the final-day sheet is dated 2022-12-23; end_date follows the sheet
-- `kyushu-kougoren-summer-qualifier-2016-boys`: コース情報未登録: 八女上陽ゴルフ倶楽部
+- `kyushu-kougoren-summer-qualifier-2016-boys`: 使用ティー不明: yame-joyo-gc 6895y
 - `kyushu-kougoren-summer-qualifier-2016-boys`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2016-boys`: Names printed with per-character spacing; family/given split inferred from the widest gap where unambiguous, otherwise joined
 - `kyushu-kougoren-summer-qualifier-2016-boys`: Scheduled 2 days, but the final-result sheet (最終日結果) shows the same 18-hole scores as the day-1 sheet (16kyk?k_p.pdf) with tie-broken final ranks, so only one round appears to have counted; recorded as a single round
-- `kyushu-kougoren-summer-qualifier-2016-girls`: コース情報未登録: 八女上陽ゴルフ倶楽部
 - `kyushu-kougoren-summer-qualifier-2016-girls`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2016-girls`: Names printed with per-character spacing; family/given split inferred from the widest gap where unambiguous, otherwise joined
 - `kyushu-kougoren-summer-qualifier-2016-girls`: Scheduled 2 days, but the final-result sheet (最終日結果) shows the same 18-hole scores as the day-1 sheet (16kyk?k_p.pdf) with tie-broken final ranks, so only one round appears to have counted; recorded as a single round
 - `kyushu-kougoren-summer-qualifier-2016-girls`: 卒業年度が一致しない: 坂口 瑞菜子 (柳川) 2018 vs 2017
-- `kyushu-kougoren-summer-qualifier-2017-boys`: コース情報未登録: 佐賀ロイヤルゴルフクラブ
+- `kyushu-kougoren-summer-qualifier-2017-boys`: 使用ティー不明: saga-royal-gc 6870y
 - `kyushu-kougoren-summer-qualifier-2017-boys`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2017-boys`: Names printed with justified per-character spacing; spaces removed (family/given split not recoverable)
-- `kyushu-kougoren-summer-qualifier-2017-girls`: コース情報未登録: 佐賀ロイヤルゴルフクラブ
+- `kyushu-kougoren-summer-qualifier-2017-girls`: 使用ティー不明: saga-royal-gc 6431y
 - `kyushu-kougoren-summer-qualifier-2017-girls`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2017-girls`: Names printed with justified per-character spacing; spaces removed (family/given split not recoverable)
 - `kyushu-kougoren-summer-qualifier-2017-girls`: 卒業年度が一致しない: 杉山桃香 (東海大星翔) 2019 vs 2020
-- `kyushu-kougoren-summer-qualifier-2018-boys`: コース情報未登録: 佐賀ロイヤルゴルフクラブ
+- `kyushu-kougoren-summer-qualifier-2018-boys`: 使用ティー不明: saga-royal-gc 6870y
 - `kyushu-kougoren-summer-qualifier-2018-boys`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2018-boys`: Names printed with per-character spacing; family/given split inferred from the widest gap where unambiguous, otherwise joined
-- `kyushu-kougoren-summer-qualifier-2018-girls`: コース情報未登録: 佐賀ロイヤルゴルフクラブ
+- `kyushu-kougoren-summer-qualifier-2018-girls`: 使用ティー不明: saga-royal-gc 6431y
 - `kyushu-kougoren-summer-qualifier-2018-girls`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2018-girls`: Names printed with per-character spacing; family/given split inferred from the widest gap where unambiguous, otherwise joined
-- `kyushu-kougoren-summer-qualifier-2019-boys`: コース情報未登録: かごしま空港36カントリークラブ
 - `kyushu-kougoren-summer-qualifier-2019-boys`: 第24回九州高等学校ゴルフ選手権大会 doubling as the national championship individual qualifier (=以上がマッチング・スコアカード方式により全国大会へ進出=)
 - `kyushu-kougoren-summer-qualifier-2019-boys`: Dates/venue/yardage from the competition page text; final-day sheet (最終日成績) used
 - `kyushu-kougoren-summer-qualifier-2019-boys`: Sheet footnote reports withdrawals (棄権2人, 欠場2人) that are not listed individually; not included
-- `kyushu-kougoren-summer-qualifier-2019-girls`: コース情報未登録: かごしま空港36カントリークラブ
+- `kyushu-kougoren-summer-qualifier-2019-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6440y
 - `kyushu-kougoren-summer-qualifier-2019-girls`: 第24回九州高等学校ゴルフ選手権大会 doubling as the national championship individual qualifier (=以上がマッチング・スコアカード方式により全国大会へ進出=)
 - `kyushu-kougoren-summer-qualifier-2019-girls`: Dates/venue/yardage from the competition page text; final-day sheet (最終日成績) used
 - `kyushu-kougoren-summer-qualifier-2019-girls`: Sheet footnote reports withdrawals (棄権1人, 欠場1人) that are not listed individually; not included
-- `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: コース情報未登録: 周防灘カントリークラブ
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2016)
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: Single 18-hole round; date/venue from competition page text
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: Absentees (欠席) not included
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: 卒業年度が一致しない: 小瀬良竜大 (長崎日大) 2018 vs 2019
-- `kyushu-kougoren-summer-qualifier-prelim-2016-girls`: コース情報未登録: 周防灘カントリークラブ
+- `kyushu-kougoren-summer-qualifier-prelim-2016-girls`: 使用ティー不明: suonada-cc 6175y
 - `kyushu-kougoren-summer-qualifier-prelim-2016-girls`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2016)
 - `kyushu-kougoren-summer-qualifier-prelim-2016-girls`: Single 18-hole round; date/venue from competition page text
 - `kyushu-kougoren-summer-qualifier-prelim-2016-girls`: Absentees (欠席) not included
-- `kyushu-kougoren-summer-qualifier-prelim-2017-boys`: コース情報未登録: かごしま空港36カントリークラブ
+- `kyushu-kougoren-summer-qualifier-prelim-2017-boys`: 使用ティー不明: kagoshima-kuko-36-cc Noney
 - `kyushu-kougoren-summer-qualifier-prelim-2017-boys`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2017)
 - `kyushu-kougoren-summer-qualifier-prelim-2017-boys`: Single 18-hole round; date/venue from competition page text; par/yardage not published
 - `kyushu-kougoren-summer-qualifier-prelim-2017-boys`: Absentees (欠席) not included
 - `kyushu-kougoren-summer-qualifier-prelim-2017-boys`: 卒業年度が一致しない: 安河内 蓮 (沖学園) 2018 vs 2019
-- `kyushu-kougoren-summer-qualifier-prelim-2017-girls`: コース情報未登録: かごしま空港36カントリークラブ
+- `kyushu-kougoren-summer-qualifier-prelim-2017-girls`: 使用ティー不明: kagoshima-kuko-36-cc Noney
 - `kyushu-kougoren-summer-qualifier-prelim-2017-girls`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2017)
 - `kyushu-kougoren-summer-qualifier-prelim-2017-girls`: Single 18-hole round; date/venue from competition page text; par/yardage not published
 - `kyushu-kougoren-summer-qualifier-prelim-2017-girls`: Absentees (欠席) not included
-- `kyushu-kougoren-summer-qualifier-prelim-2018-boys`: コース情報未登録: かごしま空港36カントリークラブ
+- `kyushu-kougoren-summer-qualifier-prelim-2018-boys`: 使用ティー不明: kagoshima-kuko-36-cc Noney
 - `kyushu-kougoren-summer-qualifier-prelim-2018-boys`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2018)
 - `kyushu-kougoren-summer-qualifier-prelim-2018-boys`: Single 18-hole round; date/venue from competition page text; par/yardage not published
 - `kyushu-kougoren-summer-qualifier-prelim-2018-boys`: Absentees (欠席) not included
-- `kyushu-kougoren-summer-qualifier-prelim-2018-girls`: コース情報未登録: かごしま空港36カントリークラブ
+- `kyushu-kougoren-summer-qualifier-prelim-2018-girls`: 使用ティー不明: kagoshima-kuko-36-cc Noney
 - `kyushu-kougoren-summer-qualifier-prelim-2018-girls`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2018)
 - `kyushu-kougoren-summer-qualifier-prelim-2018-girls`: Single 18-hole round; date/venue from competition page text; par/yardage not published
 - `kyushu-kougoren-summer-qualifier-prelim-2018-girls`: Absentees (欠席) not included
@@ -3439,21 +3583,19 @@
 - `sgu-junior-2026-girls-15-17`: 優 mapped to rank 1; ties T-prefixed
 - `sgu-junior-2026-girls-15-17`: Same event as 四国高等学校・中学校ゴルフ選手権 (individual) co-run with the Shikoku HS federation (2025 edition collected in data/raw/regional as shikoku-kougoren-summer-championship-2025-*)
 - `sgu-junior-2026-girls-15-17`: Some girls' schools printed without 高 suffix (e.g. 高知中央)
-- `tga-amateur-2022-boys`: コース情報未登録: 利府ゴルフ倶楽部
 - `tga-amateur-2022-boys`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-amateur-2022-boys`: field_size_total = players on the R1 page excluding 欠場 (116); rounds available: 4
 - `tga-amateur-2022-boys`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-amateur-2022-boys`: Tied positions T-prefixed using whole-field ties on the final page
 - `tga-amateur-2022-boys`: Cut after R2; missed-cut HS players listed with rank 'cut'
 - `tga-amateur-2022-boys`: Final-page marks kept in note
-- `tga-amateur-2023-boys`: コース情報未登録: グランディ那須白河ゴルフクラブ
 - `tga-amateur-2023-boys`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-amateur-2023-boys`: field_size_total = players on the R1 page excluding 欠場 (112); rounds available: 4
 - `tga-amateur-2023-boys`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-amateur-2023-boys`: Tied positions T-prefixed using whole-field ties on the final page
 - `tga-amateur-2023-boys`: Cut after R2; missed-cut HS players listed with rank 'cut'
 - `tga-amateur-2023-boys`: Final-page marks (◎ = qualifiers/award) kept in note
-- `tga-amateur-2024-boys`: コース情報未登録: 山形ゴルフ倶楽部
+- `tga-amateur-2024-boys`: 使用ティー不明: yamagata-gc 6811y
 - `tga-amateur-2024-boys`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-amateur-2024-boys`: field_size_total = players on the R1 page excluding 欠場 (114); rounds available: 4
 - `tga-amateur-2024-boys`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
@@ -3461,76 +3603,70 @@
 - `tga-amateur-2024-boys`: Cut after R2; missed-cut HS players listed with rank 'cut'
 - `tga-amateur-2024-boys`: R1 suspended for fog (TGA notice topics_detail.php?q=644)
 - `tga-amateur-2024-boys`: Final-page marks (◎ = qualifiers/award) kept in note
-- `tga-amateur-2025-boys`: コース情報未登録: 夏泊ゴルフリンクス
+- `tga-amateur-2025-boys`: 使用ティー不明: natsudomari-golf-links Noney
 - `tga-amateur-2025-boys`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-amateur-2025-boys`: field_size_total = players on the R1 sheet excluding 欠場 (115); rounds available: 4
 - `tga-amateur-2025-boys`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-amateur-2025-boys`: Tied positions T-prefixed using whole-field ties on the final sheet
 - `tga-amateur-2025-boys`: Cut after R2; missed-cut HS players listed with rank 'cut'
-- `tga-amateur-2026-boys`: コース情報未登録: 江刺カントリー倶楽部
+- `tga-amateur-2026-boys`: 使用ティー不明: esashi-cc Noney
 - `tga-amateur-2026-boys`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-amateur-2026-boys`: field_size_total = players on the R1 sheet excluding 欠場 (130); rounds available: 3
 - `tga-amateur-2026-boys`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-amateur-2026-boys`: Tied positions T-prefixed using whole-field ties on the final sheet
 - `tga-amateur-2026-boys`: Cut after R2; missed-cut HS players listed with rank 'cut'
-- `tga-womens-amateur-2022-girls`: コース情報未登録: 仙台カントリー倶楽部
 - `tga-womens-amateur-2022-girls`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-womens-amateur-2022-girls`: field_size_total = players on the R1 page excluding 欠場 (50); rounds available: 3
 - `tga-womens-amateur-2022-girls`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-womens-amateur-2022-girls`: Tied positions T-prefixed using whole-field ties on the final page
 - `tga-womens-amateur-2022-girls`: No cut in 2022 (all finishers on the R3 page)
 - `tga-womens-amateur-2022-girls`: Final-page marks kept in note
-- `tga-womens-amateur-2023-girls`: コース情報未登録: 秋田カントリー倶楽部
 - `tga-womens-amateur-2023-girls`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-womens-amateur-2023-girls`: field_size_total = players on the R1 page excluding 欠場 (57); rounds available: 3
 - `tga-womens-amateur-2023-girls`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-womens-amateur-2023-girls`: Tied positions T-prefixed using whole-field ties on the final page
 - `tga-womens-amateur-2023-girls`: No cut in 2023 (all 57 on the R3 page)
 - `tga-womens-amateur-2023-girls`: Final-page marks kept in note
-- `tga-womens-amateur-2024-girls`: コース情報未登録: グランディ那須白河ゴルフクラブ
+- `tga-womens-amateur-2024-girls`: 使用ティー不明: grandee-nasu-shirakawa-gc 6451y
 - `tga-womens-amateur-2024-girls`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-womens-amateur-2024-girls`: field_size_total = players on the R1 page excluding 欠場 (49); rounds available: 3
 - `tga-womens-amateur-2024-girls`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-womens-amateur-2024-girls`: Tied positions T-prefixed using whole-field ties on the final page
 - `tga-womens-amateur-2024-girls`: Cut after R2; missed-cut HS players listed with rank 'cut'
 - `tga-womens-amateur-2024-girls`: Final-page marks kept in note
-- `tga-womens-amateur-2025-girls`: コース情報未登録: 泉国際ゴルフ倶楽部
+- `tga-womens-amateur-2025-girls`: 使用ティー不明: izumi-kokusai-gc Noney
 - `tga-womens-amateur-2025-girls`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-womens-amateur-2025-girls`: field_size_total = players on the R1 sheet excluding 欠場 (56); rounds available: 3
 - `tga-womens-amateur-2025-girls`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-womens-amateur-2025-girls`: Tied positions T-prefixed using whole-field ties on the final sheet
 - `tga-womens-amateur-2025-girls`: Cut after R2; missed-cut HS players listed with rank 'cut'
-- `tga-womens-amateur-2026-girls`: コース情報未登録: 湯の浜カントリークラブ
+- `tga-womens-amateur-2026-girls`: 使用ティー不明: yunohama-cc Noney
 - `tga-womens-amateur-2026-girls`: Open amateur championship: only players whose affiliation is a high school (高校/高等学校/高等部) are included; ranks are positions in the whole field
 - `tga-womens-amateur-2026-girls`: field_size_total = players on the R1 sheet excluding 欠場 (48); rounds available: 3
 - `tga-womens-amateur-2026-girls`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tga-womens-amateur-2026-girls`: Tied positions T-prefixed using whole-field ties on the final sheet
 - `tga-womens-amateur-2026-girls`: Cut after R2; missed-cut HS players listed with rank 'cut'
-- `tohoku-junior-2022-boys-15-17`: コース情報未登録: 松島チサンカントリークラブ 松島コース
 - `tohoku-junior-2022-boys-15-17`: field_size_total = players on the R1 page excluding 欠場 (35); rounds available: 2
 - `tohoku-junior-2022-boys-15-17`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tohoku-junior-2022-boys-15-17`: Tied positions T-prefixed using whole-field ties on the final page
 - `tohoku-junior-2022-boys-15-17`: Mark ◎ on the result page (qualification for 日本ジュニア per TGA allocation) kept in note
 - `tohoku-junior-2022-boys-15-17`: Run by 東北ゴルフ連盟 (tga.gr.jp); in 2016-2024 this TGA junior was separate from the HS federation June event (see tohoku-kougoren-national-qualifier-*)
-- `tohoku-junior-2022-girls-15-17`: コース情報未登録: 松島チサンカントリークラブ 松島コース
 - `tohoku-junior-2022-girls-15-17`: field_size_total = players on the R1 page excluding 欠場 (21); rounds available: 2
 - `tohoku-junior-2022-girls-15-17`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tohoku-junior-2022-girls-15-17`: Tied positions T-prefixed using whole-field ties on the final page
 - `tohoku-junior-2022-girls-15-17`: Mark ◎ on the result page (qualification for 日本ジュニア per TGA allocation) kept in note
 - `tohoku-junior-2022-girls-15-17`: Run by 東北ゴルフ連盟 (tga.gr.jp); in 2016-2024 this TGA junior was separate from the HS federation June event (see tohoku-kougoren-national-qualifier-*)
-- `tohoku-junior-2023-boys-15-17`: コース情報未登録: 松島チサンカントリークラブ
 - `tohoku-junior-2023-boys-15-17`: field_size_total = players on the R1 page excluding 欠場 (37); rounds available: 2
 - `tohoku-junior-2023-boys-15-17`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tohoku-junior-2023-boys-15-17`: Tied positions T-prefixed using whole-field ties on the final page
 - `tohoku-junior-2023-boys-15-17`: Mark ◎ on the result page (qualification for 日本ジュニア per TGA allocation) kept in note
 - `tohoku-junior-2023-boys-15-17`: Run by 東北ゴルフ連盟 (tga.gr.jp); in 2016-2024 this TGA junior was separate from the HS federation June event (see tohoku-kougoren-national-qualifier-*)
-- `tohoku-junior-2023-girls-15-17`: コース情報未登録: 松島チサンカントリークラブ
+- `tohoku-junior-2023-girls-15-17`: 使用ティー不明: matsushima-chisan-cc 6243y
 - `tohoku-junior-2023-girls-15-17`: field_size_total = players on the R1 page excluding 欠場 (31); rounds available: 2
 - `tohoku-junior-2023-girls-15-17`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tohoku-junior-2023-girls-15-17`: Tied positions T-prefixed using whole-field ties on the final page
 - `tohoku-junior-2023-girls-15-17`: Mark ◎ on the result page (qualification for 日本ジュニア per TGA allocation) kept in note
 - `tohoku-junior-2023-girls-15-17`: Run by 東北ゴルフ連盟 (tga.gr.jp); in 2016-2024 this TGA junior was separate from the HS federation June event (see tohoku-kougoren-national-qualifier-*)
-- `tohoku-junior-2024-boys-15-17`: コース情報未登録: 松島チサンカントリークラブ 仙台コース
 - `tohoku-junior-2024-boys-15-17`: field_size_total = players on the R1 page excluding 欠場 (33); rounds available: 1
 - `tohoku-junior-2024-boys-15-17`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tohoku-junior-2024-boys-15-17`: Tied positions T-prefixed using whole-field ties on the final page
@@ -3538,283 +3674,248 @@
 - `tohoku-junior-2024-boys-15-17`: Mark ◎ on the result page (qualification for 日本ジュニア per TGA allocation) kept in note
 - `tohoku-junior-2024-boys-15-17`: Run by 東北ゴルフ連盟 (tga.gr.jp); in 2016-2024 this TGA junior was separate from the HS federation June event (see tohoku-kougoren-national-qualifier-*)
 - `tohoku-junior-2024-boys-15-17`: 卒業年度が一致しない: 髙田 将 (八戸学院光星高等学校) 2026 vs 2025
-- `tohoku-junior-2024-girls-15-17`: コース情報未登録: 松島チサンカントリークラブ 仙台コース
+- `tohoku-junior-2024-girls-15-17`: 使用ティー不明: matsushima-chisan-sendai 6592y
 - `tohoku-junior-2024-girls-15-17`: field_size_total = players on the R1 page excluding 欠場 (36); rounds available: 1
 - `tohoku-junior-2024-girls-15-17`: Affiliation published as '<school><n>年'; grade parsed from it; school_prefecture not published
 - `tohoku-junior-2024-girls-15-17`: Tied positions T-prefixed using whole-field ties on the final page
 - `tohoku-junior-2024-girls-15-17`: 2024 event: lightning stoppage; the 2nd round was cancelled (TGA notice topics_detail.php?q=704), result is over 18 holes
 - `tohoku-junior-2024-girls-15-17`: Mark ◎ on the result page (qualification for 日本ジュニア per TGA allocation) kept in note
 - `tohoku-junior-2024-girls-15-17`: Run by 東北ゴルフ連盟 (tga.gr.jp); in 2016-2024 this TGA junior was separate from the HS federation June event (see tohoku-kougoren-national-qualifier-*)
-- `tohoku-junior-2025-boys-15-17`: コース情報未登録: みちのく国際ゴルフ倶楽部
+- `tohoku-junior-2025-boys-15-17`: 使用ティー不明: michinoku-kokusai-gc 6871y
 - `tohoku-junior-2025-boys-15-17`: Final-day result PDF of 第30回東北ジュニアゴルフ選手権競技 15～17歳の部 (兼 東北高等学校・中学校ゴルフ選手権 春季大会), hosted on the Tohoku HS federation site; all entrants are high-school students (school shown)
 - `tohoku-junior-2025-boys-15-17`: Ranks as published; ties converted to T-prefix; school_prefecture not printed
 - `tohoku-junior-2025-boys-15-17`: to_par computed from par 72
-- `tohoku-junior-2025-girls-15-17`: コース情報未登録: みちのく国際ゴルフ倶楽部
 - `tohoku-junior-2025-girls-15-17`: Final-day result PDF of 第30回東北ジュニアゴルフ選手権競技 15～17歳の部 (兼 東北高等学校・中学校ゴルフ選手権 春季大会), hosted on the Tohoku HS federation site; all entrants are high-school students (school shown)
 - `tohoku-junior-2025-girls-15-17`: Ranks as published; ties converted to T-prefix; school_prefecture not printed
 - `tohoku-junior-2025-girls-15-17`: to_par computed from par 72
-- `tohoku-junior-2026-boys-15-17`: コース情報未登録: 宮古カントリークラブ
+- `tohoku-junior-2026-boys-15-17`: 使用ティー不明: miyako-cc 6809y
 - `tohoku-junior-2026-boys-15-17`: Final-day result PDF of 第31回東北ジュニアゴルフ選手権競技 15～17歳の部 (兼 東北高等学校・中学校ゴルフ選手権 春季大会), hosted on the Tohoku HS federation site; all entrants are high-school students (school shown)
 - `tohoku-junior-2026-boys-15-17`: Ranks as published; ties converted to T-prefix; school_prefecture not printed
 - `tohoku-junior-2026-boys-15-17`: to_par computed from par 72
 - `tohoku-junior-2026-boys-15-17`: field size not printed; field_size_total = rows parsed
-- `tohoku-junior-2026-girls-15-17`: コース情報未登録: 宮古カントリークラブ
 - `tohoku-junior-2026-girls-15-17`: Final-day result PDF of 第31回東北ジュニアゴルフ選手権競技 15～17歳の部 (兼 東北高等学校・中学校ゴルフ選手権 春季大会), hosted on the Tohoku HS federation site; all entrants are high-school students (school shown)
 - `tohoku-junior-2026-girls-15-17`: Ranks as published; ties converted to T-prefix; school_prefecture not printed
 - `tohoku-junior-2026-girls-15-17`: to_par computed from par 72
 - `tohoku-junior-2026-girls-15-17`: field size not printed; field_size_total = rows parsed
-- `tohoku-kougoren-autumn-2016-boys`: コース情報未登録: 棚倉田舎倶楽部
+- `tohoku-kougoren-autumn-2016-boys`: 使用ティー不明: tanagura-inaka-club 6994y
 - `tohoku-kougoren-autumn-2016-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2016-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2016-boys`: to_par computed from par 71 per round
 - `tohoku-kougoren-autumn-2016-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-autumn-2016-girls`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2016-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2016-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2016-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2016-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-autumn-2017-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2017-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2017-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2017-boys`: to_par computed from par 71 per round
-- `tohoku-kougoren-autumn-2017-girls`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2017-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2017-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2017-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2017-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-autumn-2018-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2018-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2018-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2018-boys`: to_par computed from par 71 per round
-- `tohoku-kougoren-autumn-2018-girls`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2018-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2018-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2018-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-autumn-2019-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2019-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2019-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2019-boys`: to_par computed from par 71 per round
-- `tohoku-kougoren-autumn-2019-girls`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2019-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2019-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2019-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-autumn-2020-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2020-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2020-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2020-boys`: to_par computed from par 71 per round
 - `tohoku-kougoren-autumn-2020-boys`: 2020 autumn held alongside the 全国高校・中学校ゴルフ選手権特別大会 東北予選 (団体戦); ★ marks players who qualified
-- `tohoku-kougoren-autumn-2020-girls`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2020-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2020-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2020-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2020-girls`: 2020 autumn held alongside the 全国高校・中学校ゴルフ選手権特別大会 東北予選 (団体戦); ★ marks players who qualified
-- `tohoku-kougoren-autumn-2021-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2021-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2021-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2021-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2021-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-autumn-2021-girls`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2021-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2021-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2021-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2021-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-autumn-2022-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2022-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2022-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2022-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2022-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-autumn-2022-girls`: コース情報未登録: 棚倉田舎倶楽部
+- `tohoku-kougoren-autumn-2022-girls`: 使用ティー不明: tanagura-inaka-club 6224y
 - `tohoku-kougoren-autumn-2022-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2022-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2022-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-autumn-2023-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2023-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2023-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2023-boys`: to_par computed from par 72 per round
-- `tohoku-kougoren-autumn-2023-girls`: コース情報未登録: 棚倉田舎倶楽部
+- `tohoku-kougoren-autumn-2023-girls`: 使用ティー不明: tanagura-inaka-club 6224y
 - `tohoku-kougoren-autumn-2023-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2023-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2023-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-autumn-2024-boys`: コース情報未登録: 棚倉田舎倶楽部
 - `tohoku-kougoren-autumn-2024-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2024-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2024-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-autumn-2024-boys`: Some name glyphs were unmapped CIDs in the PDF and were filled from later records of the same player (see row notes)
-- `tohoku-kougoren-autumn-2024-girls`: コース情報未登録: 棚倉田舎倶楽部
+- `tohoku-kougoren-autumn-2024-girls`: 使用ティー不明: tanagura-inaka-club 6252y
 - `tohoku-kougoren-autumn-2024-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2024-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2024-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2016-boys`: コース情報未登録: 盛岡ハイランドカントリークラブ
 - `tohoku-kougoren-national-qualifier-2016-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2016-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2016-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2016-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-national-qualifier-2016-girls`: コース情報未登録: 盛岡ハイランドカントリークラブ
 - `tohoku-kougoren-national-qualifier-2016-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2016-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2016-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2016-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-national-qualifier-2017-boys`: コース情報未登録: さくらんぼカントリークラブ
 - `tohoku-kougoren-national-qualifier-2017-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2017-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2017-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2017-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-national-qualifier-2017-girls`: コース情報未登録: さくらんぼカントリークラブ
+- `tohoku-kougoren-national-qualifier-2017-girls`: 使用ティー不明: sakuranbo-cc 6353y
 - `tohoku-kougoren-national-qualifier-2017-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2017-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2017-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2017-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-national-qualifier-2018-boys`: コース情報未登録: 八戸カントリークラブ
+- `tohoku-kougoren-national-qualifier-2018-boys`: 使用ティー不明: hachinohe-cc 6856y
 - `tohoku-kougoren-national-qualifier-2018-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2018-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2018-boys`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2018-girls`: コース情報未登録: 八戸カントリークラブ
 - `tohoku-kougoren-national-qualifier-2018-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2018-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2018-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2019-boys`: コース情報未登録: きたかみカントリークラブ
+- `tohoku-kougoren-national-qualifier-2019-boys`: 使用ティー不明: kitakami-cc 7054y
 - `tohoku-kougoren-national-qualifier-2019-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2019-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2019-boys`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2019-girls`: コース情報未登録: きたかみカントリークラブ
+- `tohoku-kougoren-national-qualifier-2019-girls`: 使用ティー不明: kitakami-cc 6326y
 - `tohoku-kougoren-national-qualifier-2019-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2019-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2019-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2021-boys`: コース情報未登録: さくらんぼカントリークラブ
 - `tohoku-kougoren-national-qualifier-2021-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2021-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2021-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2021-boys`: Held 2021-07-06/07 (later than usual)
-- `tohoku-kougoren-national-qualifier-2021-girls`: コース情報未登録: さくらんぼカントリークラブ
+- `tohoku-kougoren-national-qualifier-2021-girls`: 使用ティー不明: sakuranbo-cc 6353y
 - `tohoku-kougoren-national-qualifier-2021-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2021-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2021-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2021-girls`: Held 2021-07-06/07 (later than usual)
-- `tohoku-kougoren-national-qualifier-2022-boys`: コース情報未登録: みちのく国際ゴルフ倶楽部
+- `tohoku-kougoren-national-qualifier-2022-boys`: 使用ティー不明: michinoku-kokusai-gc 6781y
 - `tohoku-kougoren-national-qualifier-2022-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2022-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2022-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2022-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-national-qualifier-2022-girls`: コース情報未登録: みちのく国際ゴルフ倶楽部
 - `tohoku-kougoren-national-qualifier-2022-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2022-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2022-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2023-boys`: コース情報未登録: 宮古カントリークラブ
+- `tohoku-kougoren-national-qualifier-2023-boys`: 使用ティー不明: miyako-cc 6809y
 - `tohoku-kougoren-national-qualifier-2023-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2023-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2023-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2023-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-national-qualifier-2023-girls`: コース情報未登録: 宮古カントリークラブ
 - `tohoku-kougoren-national-qualifier-2023-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2023-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2023-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-national-qualifier-2024-boys`: コース情報未登録: さくらんぼカントリークラブ
 - `tohoku-kougoren-national-qualifier-2024-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2024-boys`: Last year under this name; from 2025 the June event became 東北ジュニア 15～17歳の部 兼 東北高校春季大会 (see tohoku-junior-2025-*)
 - `tohoku-kougoren-national-qualifier-2024-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2024-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-national-qualifier-2024-boys`: Some name glyphs were unmapped CIDs in the PDF and were filled from later records of the same player (see row notes)
-- `tohoku-kougoren-national-qualifier-2024-girls`: コース情報未登録: さくらんぼカントリークラブ
+- `tohoku-kougoren-national-qualifier-2024-girls`: 使用ティー不明: sakuranbo-cc 6353y
 - `tohoku-kougoren-national-qualifier-2024-girls`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2024-girls`: Last year under this name; from 2025 the June event became 東北ジュニア 15～17歳の部 兼 東北高校春季大会 (see tohoku-junior-2025-*)
 - `tohoku-kougoren-national-qualifier-2024-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2024-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2016-boys`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2016-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2016-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2016-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2016-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-summer-championship-2016-girls`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2016-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2016-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2016-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2016-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-summer-championship-2017-boys`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2017-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2017-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2017-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2017-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-summer-championship-2017-girls`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2017-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2017-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2017-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2017-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-summer-championship-2018-boys`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2018-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2018-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2018-boys`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2018-girls`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2018-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2018-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2018-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2018-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
 - `tohoku-kougoren-summer-championship-2018-girls`: 卒業年度が一致しない: 吉住 百加 (東北) 2020 vs 2021
 - `tohoku-kougoren-summer-championship-2018-girls`: 卒業年度が一致しない: 藤原 芽衣 (東北) 2019 vs 2020
-- `tohoku-kougoren-summer-championship-2019-boys`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2019-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2019-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2019-boys`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2019-girls`: コース情報未登録: 富谷カントリークラブ
 - `tohoku-kougoren-summer-championship-2019-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2019-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2019-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2021-boys`: コース情報未登録: 宮古カントリークラブ
+- `tohoku-kougoren-summer-championship-2021-boys`: 使用ティー不明: miyako-cc 6809y
 - `tohoku-kougoren-summer-championship-2021-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2021-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2021-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2021-boys`: Boys and girls printed on one sheet (21tohkdk_f_a.pdf); played 2021-11-12 (postponed)
-- `tohoku-kougoren-summer-championship-2021-girls`: コース情報未登録: 宮古カントリークラブ
 - `tohoku-kougoren-summer-championship-2021-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2021-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2021-girls`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2021-girls`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
 - `tohoku-kougoren-summer-championship-2021-girls`: Boys and girls printed on one sheet (21tohkdk_f_a.pdf); played 2021-11-12 (postponed)
-- `tohoku-kougoren-summer-championship-2022-boys`: コース情報未登録: 宮古カントリークラブ
+- `tohoku-kougoren-summer-championship-2022-boys`: 使用ティー不明: miyako-cc 6809y
 - `tohoku-kougoren-summer-championship-2022-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2022-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2022-boys`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2022-girls`: コース情報未登録: 宮古カントリークラブ
 - `tohoku-kougoren-summer-championship-2022-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2022-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2022-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2023-boys`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2023-boys`: 使用ティー不明: tomiya-cc 6576y
 - `tohoku-kougoren-summer-championship-2023-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2023-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2023-boys`: to_par computed from par 72 per round
 - `tohoku-kougoren-summer-championship-2023-boys`: Non-finishers (欠場/棄権/失格/DQ/NR) kept with rank code and the printed text in note; rounds hold any completed first-round score
-- `tohoku-kougoren-summer-championship-2023-girls`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2023-girls`: 使用ティー不明: tomiya-cc 6065y
 - `tohoku-kougoren-summer-championship-2023-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2023-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2023-girls`: to_par computed from par 72 per round
-- `tohoku-kougoren-summer-championship-2024-boys`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2024-boys`: 使用ティー不明: tomiya-cc Noney
 - `tohoku-kougoren-summer-championship-2024-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2024-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2024-boys`: Only the IN 9 holes were played (result sheet prints OUT 0 for every player); round_holes=[9], par=36 (IN), to_par computed from it, yardage left empty (sheet gives 18-hole yardage)
-- `tohoku-kougoren-summer-championship-2024-girls`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2024-girls`: 使用ティー不明: tomiya-cc Noney
 - `tohoku-kougoren-summer-championship-2024-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2024-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-summer-championship-2024-girls`: Only the IN 9 holes were played (result sheet prints OUT 0 for every player); round_holes=[9], par=36 (IN), to_par computed from it, yardage left empty (sheet gives 18-hole yardage)
-- `tohoku-kougoren-summer-championship-2025-boys`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2025-boys`: 使用ティー不明: tomiya-cc 6554y
 - `tohoku-kougoren-summer-championship-2025-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2025-boys`: School names published in short form (e.g. 東北 = 東北高, 八戸光星 = 八戸学院光星高)
 - `tohoku-kougoren-summer-championship-2025-boys`: to_par computed from par 72
 - `tohoku-kougoren-summer-championship-2025-boys`: Federation results page text mentions a rain-shortened 9-hole event, but the result PDF shows 18-hole totals with OUT/IN; PDF values used
-- `tohoku-kougoren-summer-championship-2025-girls`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2025-girls`: 使用ティー不明: tomiya-cc 6046y
 - `tohoku-kougoren-summer-championship-2025-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2025-girls`: School names published in short form (e.g. 東北 = 東北高, 八戸光星 = 八戸学院光星高)
 - `tohoku-kougoren-summer-championship-2025-girls`: to_par computed from par 72
 - `tohoku-kougoren-summer-championship-2025-girls`: Federation results page text mentions a rain-shortened 9-hole event, but the result PDF shows 18-hole totals with OUT/IN; PDF values used
-- `tohoku-kougoren-summer-championship-2026-boys`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2026-boys`: 使用ティー不明: tomiya-cc 6554y
 - `tohoku-kougoren-summer-championship-2026-boys`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2026-boys`: School names published in short form (e.g. 東北 = 東北高, 八戸光星 = 八戸学院光星高)
 - `tohoku-kougoren-summer-championship-2026-boys`: to_par computed from par 72
 - `tohoku-kougoren-summer-championship-2026-boys`: Federation results page text mentions a rain-shortened 9-hole event, but the result PDF shows 18-hole totals with OUT/IN; PDF values used
-- `tohoku-kougoren-summer-championship-2026-girls`: コース情報未登録: 富谷カントリークラブ
+- `tohoku-kougoren-summer-championship-2026-girls`: 使用ティー不明: tomiya-cc 6046y
 - `tohoku-kougoren-summer-championship-2026-girls`: Single 18-hole round; tied totals separated by matching scorecard (countback) as published, so ranks are unique and not T-prefixed
 - `tohoku-kougoren-summer-championship-2026-girls`: School names published in short form (e.g. 東北 = 東北高, 八戸光星 = 八戸学院光星高)
 - `tohoku-kougoren-summer-championship-2026-girls`: to_par computed from par 72
 - `tohoku-kougoren-summer-championship-2026-girls`: Federation results page text mentions a rain-shortened 9-hole event, but the result PDF shows 18-hole totals with OUT/IN; PDF values used
-- `kougoren-summer-2015-boys-individual`: コース情報未登録: 宇部７２カントリークラブ 万年池東コース
 - `kougoren-summer-2015-boys-individual`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `kougoren-summer-2015-boys-individual`: Only his row is transcribed here; the full 2015 field (148 ranked on the final sheet) can be collected later from the same PDFs under this id.
 - `kougoren-summer-2015-boys-individual`: field_size_total = last rank on the final-day sheet (148); DNS/WD not checked.
@@ -3838,23 +3939,23 @@
 - `jga-junior-2026-girls-15-17`: 佐藤 心裕 shown as CUT at 143 although 143 players listed above the cut line; transcribed as published, verify
 - `jga-junior-2026-girls-15-17`: Girls winner/final standings not captured; yardage not captured
 - `jga-junior-2026-girls-15-17`: Transcribed via WebFetch summarization model; ALBA Net (alt. source) could not be checked (fetch permission not granted)
-- `kokusupo-2018-boys-individual`: コース情報未登録: 福井国際カントリークラブ
+- `kokusupo-2018-boys-individual`: 使用ティー不明: fukui-kokusai-cc Noney
 - `kokusupo-2018-boys-individual`: Source lists only name and prefecture (所属=都道府県); no school or grade published
 - `kokusupo-2018-boys-individual`: par not published on results page; to_par null
 - `kokusupo-2018-boys-individual`: Results site © Kyodo News Digital (official results system of the host prefecture, archived on the prefecture site)
 - `kokusupo-2018-boys-individual`: Tied ranks shown with T prefix (source prints same number)
 - `kokusupo-2018-boys-individual`: Name spacing: source full-width space between surname and given name kept as a half-width space
-- `kokusupo-2018-boys-team`: コース情報未登録: 福井国際カントリークラブ
+- `kokusupo-2018-boys-team`: 使用ティー不明: fukui-kokusai-cc Noney
 - `kokusupo-2018-boys-team`: Team page lists surnames only; members resolved to full names via individual results (same prefecture)
 - `kokusupo-2018-boys-team`: Member 'score' = member's 2-day total; all 3 scores counted (team day score = sum of 3 members, verified against individual rows)
 - `kokusupo-2018-boys-team`: Results site © Kyodo News Digital (official results system of the host prefecture, archived on the prefecture site)
-- `kokusupo-2022-boys-individual`: コース情報未登録: 西那須野カントリー倶楽部
+- `kokusupo-2022-boys-individual`: 使用ティー不明: nishinasuno-cc Noney
 - `kokusupo-2022-boys-individual`: Source lists only name and prefecture (所属=都道府県); no school or grade published
 - `kokusupo-2022-boys-individual`: par not published on results page; to_par null
 - `kokusupo-2022-boys-individual`: Results site © Kyodo News Digital (official results system of the host prefecture, archived on the prefecture site)
 - `kokusupo-2022-boys-individual`: Tied ranks shown with T prefix (source prints same number)
 - `kokusupo-2022-boys-individual`: Name spacing: source full-width space between surname and given name kept as a half-width space
-- `kokusupo-2022-boys-team`: コース情報未登録: 西那須野カントリー倶楽部
+- `kokusupo-2022-boys-team`: 使用ティー不明: nishinasuno-cc Noney
 - `kokusupo-2022-boys-team`: Team page lists surnames only; members resolved to full names via individual results (same prefecture)
 - `kokusupo-2022-boys-team`: Member 'score' = member's 2-day total; all 3 scores counted (team day score = sum of 3 members, verified against individual rows)
 - `kokusupo-2022-boys-team`: Results site © Kyodo News Digital (official results system of the host prefecture, archived on the prefecture site)
@@ -3887,7 +3988,6 @@
 - `kokusupo-2026-boys-team`: Team page lists surnames only; resolved via individual results
 - `kokusupo-2026-boys-team`: Day 2 cancelled (bear sighting at venue); final results based on Day 1 only (【2日目中止のため1日目の成績による】)
 - `kokusupo-2026-boys-team`: Results site © Kyodo News Digital
-- `jjga-all-star-2016-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
 - `jjga-all-star-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -3895,7 +3995,7 @@
 - `jjga-all-star-2016-boys-15-18`: The PDF's section header reads ∇12歳～18歳…の部 for this column; it is the 15-18 division (the other column is ∇12歳～14歳…, and players' grades match their high-school years in other events).
 - `jjga-all-star-2016-boys-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-all-star-2016-boys-15-18`: Event page: https://www.jjga.org/final/junior_allstar_2016_12-18
-- `jjga-all-star-2016-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2016-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6235y
 - `jjga-all-star-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -3903,166 +4003,155 @@
 - `jjga-all-star-2016-girls-15-18`: The PDF's section header reads ∇12歳～18歳…の部 for this column; it is the 15-18 division (the other column is ∇12歳～14歳…, and players' grades match their high-school years in other events).
 - `jjga-all-star-2016-girls-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-all-star-2016-girls-15-18`: Event page: https://www.jjga.org/final/junior_allstar_2016_12-18
-- `jjga-all-star-2020-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2020-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-all-star-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2020-boys-15-18`: Event page: https://www.jjga.org/final/allstar2020_result
-- `jjga-all-star-2020-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2020-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-all-star-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2020-girls-15-18`: Event page: https://www.jjga.org/final/allstar2020_result
-- `jjga-all-star-2021-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2021-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-all-star-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2021-boys-15-18`: Event page: https://www.jjga.org/final/allstar2021_result
-- `jjga-all-star-2021-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2021-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-all-star-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2021-girls-15-18`: Event page: https://www.jjga.org/final/allstar2021_result
-- `jjga-all-star-2022-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2022-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-all-star-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2022-boys-15-18`: Event page: https://www.jjga.org/final/allstar2022_result
-- `jjga-all-star-2022-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2022-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-all-star-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2022-girls-15-18`: Event page: https://www.jjga.org/final/allstar2022_result
-- `jjga-all-star-2023-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2023-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-all-star-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2023-boys-15-18`: Event page: https://www.jjga.org/final/allstar2023_result
-- `jjga-all-star-2023-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2023-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-all-star-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2023-girls-15-18`: Event page: https://www.jjga.org/final/allstar2023_result
-- `jjga-all-star-2024-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2024-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-all-star-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%aa%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-all-star-2024-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2024-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-all-star-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%aa%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-all-star-2025-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2025-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-all-star-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%aa%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-all-star-2025-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-all-star-2025-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-all-star-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-all-star-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-all-star-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-all-star-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-all-star-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%aa%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-alpha-club-2017-boys-15-18`: コース情報未登録: 矢板カントリークラブ
 - `jjga-alpha-club-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-alpha-club-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-alpha-club-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-alpha-club-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-alpha-club-2017-boys-15-18`: /result index lists 10月6～7日, but the result PDFs print 2017年10月7日・8日; PDF dates used.
 - `jjga-alpha-club-2017-boys-15-18`: Event page: https://www.jjga.org/final/alphaclub_2017_result
-- `jjga-alpha-club-2017-girls-15-18`: コース情報未登録: 矢板カントリークラブ
 - `jjga-alpha-club-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-alpha-club-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-alpha-club-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-alpha-club-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-alpha-club-2017-girls-15-18`: /result index lists 10月6～7日, but the result PDFs print 2017年10月7日・8日; PDF dates used.
 - `jjga-alpha-club-2017-girls-15-18`: Event page: https://www.jjga.org/final/alphaclub_2017_result
-- `jjga-alpha-club-2018-boys-15-18`: コース情報未登録: 矢板カントリークラブ
 - `jjga-alpha-club-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-alpha-club-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-alpha-club-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-alpha-club-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-alpha-club-2018-boys-15-18`: Event page: https://www.jjga.org/final/alphaclub2018_result
-- `jjga-alpha-club-2018-girls-15-18`: コース情報未登録: 矢板カントリークラブ
 - `jjga-alpha-club-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-alpha-club-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-alpha-club-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-alpha-club-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-alpha-club-2018-girls-15-18`: Event page: https://www.jjga.org/final/alphaclub2018_result
-- `jjga-alpha-club-2019-boys-15-18`: コース情報未登録: 矢板カントリークラブ
 - `jjga-alpha-club-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-alpha-club-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-alpha-club-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-alpha-club-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-alpha-club-2019-boys-15-18`: Event page: https://www.jjga.org/final/alphaclub2019_result
-- `jjga-alpha-club-2019-girls-15-18`: コース情報未登録: 矢板カントリークラブ
 - `jjga-alpha-club-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-alpha-club-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-alpha-club-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-alpha-club-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-alpha-club-2019-girls-15-18`: Event page: https://www.jjga.org/final/alphaclub2019_result
-- `jjga-daito-kentaku-east-2025-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
+- `jjga-daito-kentaku-east-2025-boys-15-18`: 使用ティー不明: shin-utsunomiya-cc 6773y
 - `jjga-daito-kentaku-east-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-east-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-east-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-east-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-east-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%a4%a7%e6%9d%b1%e5%bb%ba%e8%a8%97jr%e6%9d%b1%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-daito-kentaku-east-2025-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-daito-kentaku-east-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-east-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-east-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-east-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-east-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%a4%a7%e6%9d%b1%e5%bb%ba%e8%a8%97jr%e6%9d%b1%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-daito-kentaku-east-2026-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
+- `jjga-daito-kentaku-east-2026-boys-15-18`: 使用ティー不明: shin-utsunomiya-cc 6773y
 - `jjga-daito-kentaku-east-2026-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-east-2026-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-east-2026-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-east-2026-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-east-2026-boys-15-18`: Event page: https://www.jjga.org/final/2026daito_east_result
-- `jjga-daito-kentaku-east-2026-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-daito-kentaku-east-2026-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-east-2026-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-east-2026-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-east-2026-girls-15-18`: This PDF has a 種類 column; it reads 高校 for every row of this division.
 - `jjga-daito-kentaku-east-2026-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-east-2026-girls-15-18`: Event page: https://www.jjga.org/final/2026daito_east_result
-- `jjga-daito-kentaku-west-2025-boys-15-18`: コース情報未登録: 安芸カントリークラブ
+- `jjga-daito-kentaku-west-2025-boys-15-18`: 使用ティー不明: aki-cc 6941y
 - `jjga-daito-kentaku-west-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-west-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-west-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-west-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-west-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%a4%a7%e6%9d%b1%e5%bb%ba%e8%a8%97jr%e8%a5%bf%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-daito-kentaku-west-2025-girls-15-18`: コース情報未登録: 安芸カントリークラブ
 - `jjga-daito-kentaku-west-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-west-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-west-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-west-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-west-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%a4%a7%e6%9d%b1%e5%bb%ba%e8%a8%97jr%e8%a5%bf%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-daito-kentaku-west-2026-boys-15-18`: コース情報未登録: 安芸カントリークラブ
+- `jjga-daito-kentaku-west-2026-boys-15-18`: 使用ティー不明: aki-cc 6941y
 - `jjga-daito-kentaku-west-2026-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-west-2026-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-west-2026-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-west-2026-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-west-2026-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%a4%a7%e6%9d%b1%e5%bb%ba%e8%a8%97-%e8%a5%bf%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-daito-kentaku-west-2026-girls-15-18`: コース情報未登録: 安芸カントリークラブ
 - `jjga-daito-kentaku-west-2026-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-daito-kentaku-west-2026-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-daito-kentaku-west-2026-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-daito-kentaku-west-2026-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-daito-kentaku-west-2026-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%a4%a7%e6%9d%b1%e5%bb%ba%e8%a8%97-%e8%a5%bf%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-ishikawa-ryo-cup-2016-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフスタジアム
 - `jjga-ishikawa-ryo-cup-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4070,7 +4159,7 @@
 - `jjga-ishikawa-ryo-cup-2016-boys-15-18`: Rows below the printed line '以上の選手が最終日に進出' are rank 'cut' with their 36-hole scores.
 - `jjga-ishikawa-ryo-cup-2016-boys-15-18`: PDF filed under convention/2015 (2015年度 season) but played 2016-02-27..29. 阪根竜之介's row also exists in data/raw/sakane/sakane-jjga-ryo-cup-2016.json.
 - `jjga-ishikawa-ryo-cup-2016-boys-15-18`: Event page: https://www.jjga.org/result (2015年度大会一覧, direct PDF link)
-- `jjga-ishikawa-ryo-cup-2016-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフスタジアム
+- `jjga-ishikawa-ryo-cup-2016-girls-15-18`: 使用ティー不明: royal-meadow-gc 6185y
 - `jjga-ishikawa-ryo-cup-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4078,135 +4167,124 @@
 - `jjga-ishikawa-ryo-cup-2016-girls-15-18`: Rows below the printed line '以上の選手が最終日に進出' are rank 'cut' with their 36-hole scores.
 - `jjga-ishikawa-ryo-cup-2016-girls-15-18`: PDF filed under convention/2015 (2015年度 season) but played 2016-02-27..29. 阪根竜之介's row also exists in data/raw/sakane/sakane-jjga-ryo-cup-2016.json.
 - `jjga-ishikawa-ryo-cup-2016-girls-15-18`: Event page: https://www.jjga.org/result (2015年度大会一覧, direct PDF link)
-- `jjga-ishikawa-ryo-cup-2017-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2017-boys-15-18`: Rows below the printed line '以上の選手が最終日に進出' are rank 'cut' with their 36-hole scores.
 - `jjga-ishikawa-ryo-cup-2017-boys-15-18`: Event page: https://www.jjga.org/final/ishikawaryo_cup_2017_12-18
-- `jjga-ishikawa-ryo-cup-2017-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2017-girls-15-18`: 使用ティー不明: royal-meadow-gc 6185y
 - `jjga-ishikawa-ryo-cup-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2017-girls-15-18`: Event page: https://www.jjga.org/final/ishikawaryo_cup_2017_12-18
-- `jjga-ishikawa-ryo-cup-2018-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2018-boys-15-18`: Event page: https://www.jjga.org/final/2017ryocup_results_12-18
-- `jjga-ishikawa-ryo-cup-2018-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2018-girls-15-18`: 使用ティー不明: royal-meadow-gc 6185y
 - `jjga-ishikawa-ryo-cup-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2018-girls-15-18`: This PDF prints no 学年/所在地 columns for the girls' division: grade and school_prefecture are null for every row.
 - `jjga-ishikawa-ryo-cup-2018-girls-15-18`: Event page: https://www.jjga.org/final/2017ryocup_results_12-18
-- `jjga-ishikawa-ryo-cup-2019-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2019-boys-15-18`: Rows below the printed line '以上の選手が最終日に進出' are rank 'cut' with their 36-hole scores.
 - `jjga-ishikawa-ryo-cup-2019-boys-15-18`: Event page: https://www.jjga.org/final/ryocup2018_12-18_result
-- `jjga-ishikawa-ryo-cup-2019-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2019-girls-15-18`: 使用ティー不明: royal-meadow-gc 6185y
 - `jjga-ishikawa-ryo-cup-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2019-girls-15-18`: Rows below the printed line '以上の選手が最終日に進出' are rank 'cut' with their 36-hole scores.
 - `jjga-ishikawa-ryo-cup-2019-girls-15-18`: Event page: https://www.jjga.org/final/ryocup2018_12-18_result
-- `jjga-ishikawa-ryo-cup-2020-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2020-boys-15-18`: Event page: https://www.jjga.org/final/ryocup2019_12-18_result
-- `jjga-ishikawa-ryo-cup-2020-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2020-girls-15-18`: 使用ティー不明: royal-meadow-gc 6314y
 - `jjga-ishikawa-ryo-cup-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2020-girls-15-18`: Event page: https://www.jjga.org/final/ryocup2019_12-18_result
-- `jjga-ishikawa-ryo-cup-2021-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2021-boys-15-18`: Round holes [9, 18, 18]: a round was shortened to 9 holes (per printed scores).
 - `jjga-ishikawa-ryo-cup-2021-boys-15-18`: Event page: https://www.jjga.org/final/ryo-cup_2020-2021_12-18_result
-- `jjga-ishikawa-ryo-cup-2021-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2021-girls-15-18`: 使用ティー不明: royal-meadow-gc 6314y
 - `jjga-ishikawa-ryo-cup-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2021-girls-15-18`: Round holes [9, 18, 18]: a round was shortened to 9 holes (per printed scores).
 - `jjga-ishikawa-ryo-cup-2021-girls-15-18`: Event page: https://www.jjga.org/final/ryo-cup_2020-2021_12-18_result
-- `jjga-ishikawa-ryo-cup-2022-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2022-boys-15-18`: Event page: https://www.jjga.org/final/ryocup2021_12-18_result
-- `jjga-ishikawa-ryo-cup-2022-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2022-girls-15-18`: 使用ティー不明: royal-meadow-gc 6314y
 - `jjga-ishikawa-ryo-cup-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2022-girls-15-18`: Event page: https://www.jjga.org/final/ryocup2021_12-18_result
-- `jjga-ishikawa-ryo-cup-2023-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2023-boys-15-18`: Event page: https://www.jjga.org/final/ryocup2022-2023_12-18_result
-- `jjga-ishikawa-ryo-cup-2023-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2023-girls-15-18`: 使用ティー不明: royal-meadow-gc 6314y
 - `jjga-ishikawa-ryo-cup-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2023-girls-15-18`: Event page: https://www.jjga.org/final/ryocup2022-2023_12-18_result
-- `jjga-ishikawa-ryo-cup-2024-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e7%9f%b3%e5%b7%9d%e9%81%bc%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d-%e4%b8%ad%e9%ab%98%e7%94%9f%e3%81%ae%e9%83%a8%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-ishikawa-ryo-cup-2024-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2024-girls-15-18`: 使用ティー不明: royal-meadow-gc 6314y
 - `jjga-ishikawa-ryo-cup-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e7%9f%b3%e5%b7%9d%e9%81%bc%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d-%e4%b8%ad%e9%ab%98%e7%94%9f%e3%81%ae%e9%83%a8%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-ishikawa-ryo-cup-2025-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2025-boys-15-18`: Round column 2R (#2) is blank for every player in the PDF: that round was not played/counted; rounds list holds only the rounds played.
 - `jjga-ishikawa-ryo-cup-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e7%9f%b3%e5%b7%9d%e9%81%bc%e3%82%ab%e3%83%83%e3%83%97%e4%b8%ad%e9%ab%98%e7%94%9f%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-ishikawa-ryo-cup-2025-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2025-girls-15-18`: 使用ティー不明: royal-meadow-gc 6314y
 - `jjga-ishikawa-ryo-cup-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2025-girls-15-18`: Round column 2R (#2) is blank for every player in the PDF: that round was not played/counted; rounds list holds only the rounds played.
 - `jjga-ishikawa-ryo-cup-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e7%9f%b3%e5%b7%9d%e9%81%bc%e3%82%ab%e3%83%83%e3%83%97%e4%b8%ad%e9%ab%98%e7%94%9f%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-ishikawa-ryo-cup-2026-boys-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
 - `jjga-ishikawa-ryo-cup-2026-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2026-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2026-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2026-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2026-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e7%9f%b3%e5%b7%9d%e9%81%bc%e3%82%ab%e3%83%83%e3%83%97%e4%b8%ad%e9%ab%98%e7%94%9f%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-ishikawa-ryo-cup-2026-girls-15-18`: コース情報未登録: ロイヤルメドウゴルフ倶楽部
+- `jjga-ishikawa-ryo-cup-2026-girls-15-18`: 使用ティー不明: royal-meadow-gc 6321y
 - `jjga-ishikawa-ryo-cup-2026-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-ishikawa-ryo-cup-2026-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-ishikawa-ryo-cup-2026-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-ishikawa-ryo-cup-2026-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-ishikawa-ryo-cup-2026-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e7%9f%b3%e5%b7%9d%e9%81%bc%e3%82%ab%e3%83%83%e3%83%97%e4%b8%ad%e9%ab%98%e7%94%9f%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-junior-players-east-2016-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
 - `jjga-junior-players-east-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4214,7 +4292,7 @@
 - `jjga-junior-players-east-2016-boys-15-18`: 2016 Jr. Players page (https://www.jjga.org/final/juniorplayers_2016) links both finals; final.pdf is the East final (那須小川GC).
 - `jjga-junior-players-east-2016-boys-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-junior-players-east-2016-boys-15-18`: Event page: https://www.jjga.org/final/juniorplayers_2016
-- `jjga-junior-players-east-2016-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2016-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6235y
 - `jjga-junior-players-east-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4222,119 +4300,117 @@
 - `jjga-junior-players-east-2016-girls-15-18`: 2016 Jr. Players page (https://www.jjga.org/final/juniorplayers_2016) links both finals; final.pdf is the East final (那須小川GC).
 - `jjga-junior-players-east-2016-girls-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-junior-players-east-2016-girls-15-18`: Event page: https://www.jjga.org/final/juniorplayers_2016
-- `jjga-junior-players-east-2017-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
 - `jjga-junior-players-east-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2017-boys-15-18`: Yardage printed as 6,669/6,706 (two setups); yardage field uses the first.
 - `jjga-junior-players-east-2017-boys-15-18`: Event page: https://www.jjga.org/final/jrplayers2017_final_east
-- `jjga-junior-players-east-2017-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2017-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6235y
 - `jjga-junior-players-east-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2017-girls-15-18`: Event page: https://www.jjga.org/final/jrplayers2017_final_east
-- `jjga-junior-players-east-2018-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2018-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6633y
 - `jjga-junior-players-east-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2018-boys-15-18`: Event page: https://www.jjga.org/final/jjp2018_east_fr_result
-- `jjga-junior-players-east-2018-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2018-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6219y
 - `jjga-junior-players-east-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2018-girls-15-18`: Event page: https://www.jjga.org/final/jjp2018_east_fr_result
-- `jjga-junior-players-east-2019-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2019-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6633y
 - `jjga-junior-players-east-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2019-boys-15-18`: Event page: https://www.jjga.org/final/jjp_east2019_result
-- `jjga-junior-players-east-2019-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2019-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6235y
 - `jjga-junior-players-east-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2019-girls-15-18`: Event page: https://www.jjga.org/final/jjp_east2019_result
-- `jjga-junior-players-east-2020-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2020-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6612y
 - `jjga-junior-players-east-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2020-boys-15-18`: Event page: https://www.jjga.org/final/2020jjp_east_result
-- `jjga-junior-players-east-2020-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2020-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6201y
 - `jjga-junior-players-east-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2020-girls-15-18`: Event page: https://www.jjga.org/final/2020jjp_east_result
-- `jjga-junior-players-east-2021-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2021-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-junior-players-east-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2021-boys-15-18`: Round holes [9, 9]: a round was shortened to 9 holes (per printed scores).
 - `jjga-junior-players-east-2021-boys-15-18`: Event page: https://www.jjga.org/final/2021jjp_east_result
-- `jjga-junior-players-east-2021-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2021-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-junior-players-east-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2021-girls-15-18`: Round holes [9, 9]: a round was shortened to 9 holes (per printed scores).
 - `jjga-junior-players-east-2021-girls-15-18`: Event page: https://www.jjga.org/final/2021jjp_east_result
-- `jjga-junior-players-east-2022-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2022-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-junior-players-east-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2022-boys-15-18`: Event page: https://www.jjga.org/final/jjp_east2022_result
 - `jjga-junior-players-east-2022-boys-15-18`: 卒業年度が一致しない: 小原 力 (None) 2023 vs 2024
-- `jjga-junior-players-east-2022-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2022-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-junior-players-east-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2022-girls-15-18`: Event page: https://www.jjga.org/final/jjp_east2022_result
-- `jjga-junior-players-east-2023-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2023-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-junior-players-east-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2023-boys-15-18`: Event page: https://www.jjga.org/final/jjp_east2023_result
-- `jjga-junior-players-east-2023-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2023-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-junior-players-east-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2023-girls-15-18`: Event page: https://www.jjga.org/final/jjp_east2023_result
-- `jjga-junior-players-east-2024-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2024-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-junior-players-east-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e6%9d%b1%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-junior-players-east-2024-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2024-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-junior-players-east-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e6%9d%b1%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-junior-players-east-2025-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2025-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6615y
 - `jjga-junior-players-east-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e6%9d%b1%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%911%e6%97%a5%e7%9b%ae%e6%88%90%e7%b8%be%e3%83%bb-3
-- `jjga-junior-players-east-2025-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-junior-players-east-2025-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6207y
 - `jjga-junior-players-east-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-east-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-east-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-east-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-east-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e6%9d%b1%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%911%e6%97%a5%e7%9b%ae%e6%88%90%e7%b8%be%e3%83%bb-3
-- `jjga-junior-players-west-2016-boys-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4342,7 +4418,7 @@
 - `jjga-junior-players-west-2016-boys-15-18`: 2016 Jr. Players page (https://www.jjga.org/final/juniorplayers_2016) links both finals; FR_RESULTS.pdf is the West final (津CC).
 - `jjga-junior-players-west-2016-boys-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-junior-players-west-2016-boys-15-18`: Event page: https://www.jjga.org/final/juniorplayers_2016
-- `jjga-junior-players-west-2016-girls-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2016-girls-15-18`: 使用ティー不明: tsu-cc 6311y
 - `jjga-junior-players-west-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4350,75 +4426,69 @@
 - `jjga-junior-players-west-2016-girls-15-18`: 2016 Jr. Players page (https://www.jjga.org/final/juniorplayers_2016) links both finals; FR_RESULTS.pdf is the West final (津CC).
 - `jjga-junior-players-west-2016-girls-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-junior-players-west-2016-girls-15-18`: Event page: https://www.jjga.org/final/juniorplayers_2016
-- `jjga-junior-players-west-2017-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2017-boys-15-18`: 使用ティー不明: tsu-cc 6874y
 - `jjga-junior-players-west-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2017-boys-15-18`: 増田 樹 (WD): printed 2R value 72 has incomplete OUT/IN ([None, 72]); round not counted.
 - `jjga-junior-players-west-2017-boys-15-18`: Event page: https://www.jjga.org/final/jrplayers2017_final_west
-- `jjga-junior-players-west-2017-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2017-girls-15-18`: Event page: https://www.jjga.org/final/jrplayers2017_final_west
-- `jjga-junior-players-west-2018-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2018-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2018-boys-15-18`: Event page: https://www.jjga.org/final/jrplayers2018_final_west
-- `jjga-junior-players-west-2018-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2018-girls-15-18`: Event page: https://www.jjga.org/final/jrplayers2018_final_west
-- `jjga-junior-players-west-2019-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2019-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2019-boys-15-18`: Event page: https://www.jjga.org/final/jjp_west2019_result
-- `jjga-junior-players-west-2019-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2019-girls-15-18`: Event page: https://www.jjga.org/final/jjp_west2019_result
-- `jjga-junior-players-west-2020-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2020-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2020-boys-15-18`: Event page: https://www.jjga.org/final/2020jjp_west_result
-- `jjga-junior-players-west-2020-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2020-girls-15-18`: Event page: https://www.jjga.org/final/2020jjp_west_result
-- `jjga-junior-players-west-2021-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2021-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2021-boys-15-18`: Event page: https://www.jjga.org/final/2021jjp_west_result
-- `jjga-junior-players-west-2021-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2021-girls-15-18`: Event page: https://www.jjga.org/final/2021jjp_west_result
-- `jjga-junior-players-west-2022-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2022-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2022-boys-15-18`: PDF note: ※18ホール短縮プレーになりました (event shortened to one 18-hole round).
 - `jjga-junior-players-west-2022-boys-15-18`: Event page: https://www.jjga.org/final/jr-player_west2022_result-2
-- `jjga-junior-players-west-2022-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4426,168 +4496,156 @@
 - `jjga-junior-players-west-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2022-girls-15-18`: PDF note: ※18ホール短縮プレーになりました (event shortened to one 18-hole round).
 - `jjga-junior-players-west-2022-girls-15-18`: Event page: https://www.jjga.org/final/jr-player_west2022_result-2
-- `jjga-junior-players-west-2023-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2023-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2023-boys-15-18`: Event page: https://www.jjga.org/final/jjp_west2023_result
-- `jjga-junior-players-west-2023-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2023-girls-15-18`: Event page: https://www.jjga.org/final/jjp_west2023_result
-- `jjga-junior-players-west-2024-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2024-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e8%a5%bf%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-junior-players-west-2024-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e8%a5%bf%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-junior-players-west-2025-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2025-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e8%a5%bf%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-junior-players-west-2025-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e8%a5%bf%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-junior-players-west-2026-boys-15-18`: コース情報未登録: 津カントリー倶楽部
+- `jjga-junior-players-west-2026-boys-15-18`: 使用ティー不明: tsu-cc 6846y
 - `jjga-junior-players-west-2026-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2026-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2026-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2026-boys-15-18`: This PDF has a 種類 column; it reads 高校 for every row of this division.
 - `jjga-junior-players-west-2026-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2026-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e8%a5%bf%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-junior-players-west-2026-girls-15-18`: コース情報未登録: 津カントリー倶楽部
 - `jjga-junior-players-west-2026-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-junior-players-west-2026-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-junior-players-west-2026-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-junior-players-west-2026-girls-15-18`: This PDF has a 種類 column; it reads 高校 for every row of this division.
 - `jjga-junior-players-west-2026-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-junior-players-west-2026-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90jr-%e3%83%97%e3%83%ac%e3%83%bc%e3%83%a4%e3%83%bc%e3%82%ba-%e8%a5%bf%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-kodaira-cup-2023-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-kodaira-cup-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-2023-boys-15-18`: This PDF has a 種類 column; it reads 高校 for every row of this division.
 - `jjga-kodaira-cup-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-2023-boys-15-18`: Event page: https://www.jjga.org/final/%e3%80%90%e5%b0%8f%e5%b9%b3%e6%99%ba%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-kodaira-cup-2023-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-kodaira-cup-2023-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-kodaira-cup-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-2023-girls-15-18`: This PDF has a 種類 column; it reads 高校 for every row of this division.
 - `jjga-kodaira-cup-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-2023-girls-15-18`: Event page: https://www.jjga.org/final/%e3%80%90%e5%b0%8f%e5%b9%b3%e6%99%ba%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-kodaira-cup-2024-boys-15-18`: コース情報未登録: トーシンプリンスビルゴルフコース
+- `jjga-kodaira-cup-2024-boys-15-18`: 使用ティー不明: toshin-princeville-gc 6821y
 - `jjga-kodaira-cup-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%b0%8f%e5%b9%b3%e6%99%ba%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-kodaira-cup-2024-girls-15-18`: コース情報未登録: トーシンプリンスビルゴルフコース
+- `jjga-kodaira-cup-2024-girls-15-18`: 使用ティー不明: toshin-princeville-gc 6328y
 - `jjga-kodaira-cup-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-2024-girls-15-18`: Girls' PDF header prints 令和6年8月31日・9月1日 but its title says 大会最終日（9月16日）; dates taken from the boys' PDF and the /result index (2024-09-15/16).
 - `jjga-kodaira-cup-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%b0%8f%e5%b9%b3%e6%99%ba%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-kodaira-cup-2025-boys-15-18`: コース情報未登録: セブンハンドレッドクラブ
+- `jjga-kodaira-cup-2025-boys-15-18`: 使用ティー不明: seven-hundred-club 7101y
 - `jjga-kodaira-cup-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%b0%8f%e5%b9%b3%e6%99%ba%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-kodaira-cup-2025-girls-15-18`: コース情報未登録: セブンハンドレッドクラブ
+- `jjga-kodaira-cup-2025-girls-15-18`: 使用ティー不明: seven-hundred-club 6321y
 - `jjga-kodaira-cup-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e5%b0%8f%e5%b9%b3%e6%99%ba%e3%82%ab%e3%83%83%e3%83%97%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c-2
-- `jjga-kodaira-cup-east-2022-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-kodaira-cup-east-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-east-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-east-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-east-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-east-2022-boys-15-18`: Event page: https://www.jjga.org/final/palmax_kodairacup2022_east_final_result
-- `jjga-kodaira-cup-east-2022-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-kodaira-cup-east-2022-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-kodaira-cup-east-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-east-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-east-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-east-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-east-2022-girls-15-18`: Event page: https://www.jjga.org/final/palmax_kodairacup2022_east_final_result
-- `jjga-kodaira-cup-west-2022-boys-15-18`: コース情報未登録: ザ・カントリークラブ
 - `jjga-kodaira-cup-west-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-west-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-west-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-west-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-west-2022-boys-15-18`: Event page: https://www.jjga.org/final/palmax_kodairacup2022_west_final_result
-- `jjga-kodaira-cup-west-2022-girls-15-18`: コース情報未登録: ザ・カントリークラブ
 - `jjga-kodaira-cup-west-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-kodaira-cup-west-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-kodaira-cup-west-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-kodaira-cup-west-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-kodaira-cup-west-2022-girls-15-18`: Event page: https://www.jjga.org/final/palmax_kodairacup2022_west_final_result
-- `jjga-rmj-cup-2022-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
+- `jjga-rmj-cup-2022-boys-15-18`: 使用ティー不明: shin-utsunomiya-cc 6773y
 - `jjga-rmj-cup-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2022-boys-15-18`: Event page: https://www.jjga.org/final/richardmillecup2022_result
-- `jjga-rmj-cup-2022-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-rmj-cup-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2022-girls-15-18`: Event page: https://www.jjga.org/final/richardmillecup2022_result
-- `jjga-rmj-cup-2023-boys-15-18`: コース情報未登録: ホテル&リゾート那須霞ヶ城ゴルフクラブ
 - `jjga-rmj-cup-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2023-boys-15-18`: Event page: https://www.jjga.org/events/%f0%9f%8f%86%e3%80%90richard-mille-japan-foundation-presents-%e5%ae%ae%e9%87%8c%e5%84%aa%e4%bd%9c%e3%83%bb%e9%9d%92%e6%9c%a8%e7%80%ac%e4%bb%a4%e5%a5%88%e3%83%bb%e6%88%90%e7%94%b0%e7%be%8e%e5%af%bf-2
-- `jjga-rmj-cup-2023-girls-15-18`: コース情報未登録: ホテル&リゾート那須霞ヶ城ゴルフクラブ
+- `jjga-rmj-cup-2023-girls-15-18`: 使用ティー不明: nasu-kasumigajo-gc 6225y
 - `jjga-rmj-cup-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2023-girls-15-18`: Event page: https://www.jjga.org/events/%f0%9f%8f%86%e3%80%90richard-mille-japan-foundation-presents-%e5%ae%ae%e9%87%8c%e5%84%aa%e4%bd%9c%e3%83%bb%e9%9d%92%e6%9c%a8%e7%80%ac%e4%bb%a4%e5%a5%88%e3%83%bb%e6%88%90%e7%94%b0%e7%be%8e%e5%af%bf-2
-- `jjga-rmj-cup-2024-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
+- `jjga-rmj-cup-2024-boys-15-18`: 使用ティー不明: shin-utsunomiya-cc 6773y
 - `jjga-rmj-cup-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%83%aa%e3%82%b7%e3%83%a3%e3%83%bc%e3%83%ab%e3%83%9f%e3%83%ab%e3%80%91%e6%9c%80%e7%b5%82%e6%97%a5%e6%88%90%e7%b8%be
-- `jjga-rmj-cup-2024-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-rmj-cup-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%83%aa%e3%82%b7%e3%83%a3%e3%83%bc%e3%83%ab%e3%83%9f%e3%83%ab%e3%80%91%e6%9c%80%e7%b5%82%e6%97%a5%e6%88%90%e7%b8%be
-- `jjga-rmj-cup-2025-boys-15-18`: コース情報未登録: ホテル&リゾート那須霞ヶ城ゴルフクラブ
 - `jjga-rmj-cup-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2025-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90rmj%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-rmj-cup-2025-girls-15-18`: コース情報未登録: ホテル&リゾート那須霞ヶ城ゴルフクラブ
+- `jjga-rmj-cup-2025-girls-15-18`: 使用ティー不明: nasu-kasumigajo-gc 6225y
 - `jjga-rmj-cup-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-rmj-cup-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-rmj-cup-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-rmj-cup-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-rmj-cup-2025-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90rmj%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-spring-2016-boys-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-2016-boys-15-18`: 使用ティー不明: sanko-72-cc 6645y
 - `jjga-spring-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4596,51 +4654,51 @@
 - `jjga-spring-2016-boys-15-18`: OUT+IN != round for 桐生慎太郎 (1R): 41+42 vs 81
 - `jjga-spring-2016-boys-15-18`: OUT+IN != round for 大番 飛来 (1R): 41+45 vs 81
 - `jjga-spring-2016-boys-15-18`: Event page: https://www.jjga.org/final/spring_2016
-- `jjga-spring-2016-girls-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-2016-girls-15-18`: 使用ティー不明: sanko-72-cc 6117y
 - `jjga-spring-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2016-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2016-girls-15-18`: Event page: https://www.jjga.org/final/spring_2016
 - `jjga-spring-2016-girls-15-18`: 卒業年度が一致しない: 松﨑 奈未 (None) 2017 vs 2019
-- `jjga-spring-2017-boys-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-2017-boys-15-18`: 使用ティー不明: sanko-72-cc 6665y
 - `jjga-spring-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2017-boys-15-18`: Event page: https://www.jjga.org/final/spring2017
-- `jjga-spring-2017-girls-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-2017-girls-15-18`: 使用ティー不明: sanko-72-cc 6238y
 - `jjga-spring-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2017-girls-15-18`: Event page: https://www.jjga.org/final/spring2017
-- `jjga-spring-2018-boys-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-2018-boys-15-18`: 使用ティー不明: sanko-72-cc 6661y
 - `jjga-spring-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2018-boys-15-18`: Event page: https://www.jjga.org/final/spring2018_result
 - `jjga-spring-2018-boys-15-18`: 卒業年度が一致しない: 河内 勝行 (None) 2019 vs 2020
-- `jjga-spring-2018-girls-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-2018-girls-15-18`: 使用ティー不明: sanko-72-cc 6254y
 - `jjga-spring-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2018-girls-15-18`: Event page: https://www.jjga.org/final/spring2018_result
-- `jjga-spring-2020-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-spring-2020-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6612y
 - `jjga-spring-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2020-boys-15-18`: Event page: https://www.jjga.org/final/2020spring_result
-- `jjga-spring-2020-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-spring-2020-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6201y
 - `jjga-spring-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-2020-girls-15-18`: Event page: https://www.jjga.org/final/2020spring_result
-- `jjga-spring-east-2019-boys-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-east-2019-boys-15-18`: 使用ティー不明: sanko-72-cc 6661y
 - `jjga-spring-east-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4648,7 +4706,7 @@
 - `jjga-spring-east-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2019-boys-15-18`: /result index lists 4月29日・30日, but the result PDFs print 2019年4月28日・29日 (最終日 4月29日); PDF dates used.
 - `jjga-spring-east-2019-boys-15-18`: Event page: https://www.jjga.org/final/spring2019_east_result
-- `jjga-spring-east-2019-girls-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-spring-east-2019-girls-15-18`: 使用ティー不明: sanko-72-cc 6254y
 - `jjga-spring-east-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4656,63 +4714,57 @@
 - `jjga-spring-east-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2019-girls-15-18`: /result index lists 4月29日・30日, but the result PDFs print 2019年4月28日・29日 (最終日 4月29日); PDF dates used.
 - `jjga-spring-east-2019-girls-15-18`: Event page: https://www.jjga.org/final/spring2019_east_result
-- `jjga-spring-east-2021-boys-15-18`: コース情報未登録: 妙義カントリークラブ
 - `jjga-spring-east-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2021-boys-15-18`: Event page: https://www.jjga.org/final/spring_east2021_result
-- `jjga-spring-east-2021-girls-15-18`: コース情報未登録: 妙義カントリークラブ
+- `jjga-spring-east-2021-girls-15-18`: 使用ティー不明: myogi-cc 6303y
 - `jjga-spring-east-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2021-girls-15-18`: Event page: https://www.jjga.org/final/spring_east2021_result
-- `jjga-spring-east-2022-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-spring-east-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2022-boys-15-18`: Event page: https://www.jjga.org/infomation/spring_east2022_result
 - `jjga-spring-east-2022-boys-15-18`: 卒業年度が一致しない: 近藤 直杜 (None) 2024 vs 2025
-- `jjga-spring-east-2022-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-spring-east-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2022-girls-15-18`: Event page: https://www.jjga.org/infomation/spring_east2022_result
-- `jjga-spring-east-2023-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
+- `jjga-spring-east-2023-boys-15-18`: 使用ティー不明: shin-utsunomiya-cc 6771y
 - `jjga-spring-east-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2023-boys-15-18`: Event page: https://www.jjga.org/final/spring_east2023_result
-- `jjga-spring-east-2023-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-spring-east-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2023-girls-15-18`: Event page: https://www.jjga.org/final/spring_east2023_result
-- `jjga-spring-east-2024-boys-15-18`: コース情報未登録: 新宇都宮カントリークラブ
+- `jjga-spring-east-2024-boys-15-18`: 使用ティー不明: shin-utsunomiya-cc 6771y
 - `jjga-spring-east-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%b9%e3%83%97%e3%83%aa%e3%83%b3%e3%82%b0%e6%9d%b1%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-spring-east-2024-girls-15-18`: コース情報未登録: 新宇都宮カントリークラブ
 - `jjga-spring-east-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-east-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-east-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-east-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-east-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%b9%e3%83%97%e3%83%aa%e3%83%b3%e3%82%b0%e6%9d%b1%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-spring-west-2019-boys-15-18`: コース情報未登録: 宇治田原カントリー倶楽部
 - `jjga-spring-west-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-west-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-west-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-west-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-west-2019-boys-15-18`: Round holes [9, 18]: a round was shortened to 9 holes (per printed scores).
 - `jjga-spring-west-2019-boys-15-18`: Event page: https://www.jjga.org/final/spring2019_west_result
-- `jjga-spring-west-2019-girls-15-18`: コース情報未登録: 宇治田原カントリー倶楽部
+- `jjga-spring-west-2019-girls-15-18`: 使用ティー不明: ujitawara-cc 6159y
 - `jjga-spring-west-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-west-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-west-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4742,130 +4794,120 @@
 - `jjga-spring-west-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-west-2022-girls-15-18`: /result index lists 5月1日・2日, but the result PDFs print 令和4年5月14日・15日 (大会最終日 5月15日); PDF dates used.
 - `jjga-spring-west-2022-girls-15-18`: Event page: https://www.jjga.org/final/spring_west2022_result
-- `jjga-spring-west-2023-boys-15-18`: コース情報未登録: 安芸カントリークラブ
+- `jjga-spring-west-2023-boys-15-18`: 使用ティー不明: aki-cc 6941y
 - `jjga-spring-west-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-west-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-west-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-west-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-west-2023-boys-15-18`: Event page: https://www.jjga.org/final/spring_west2023_result
-- `jjga-spring-west-2023-girls-15-18`: コース情報未登録: 安芸カントリークラブ
 - `jjga-spring-west-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-west-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-west-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-west-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-west-2023-girls-15-18`: Event page: https://www.jjga.org/final/spring_west2023_result
-- `jjga-spring-west-2024-boys-15-18`: コース情報未登録: 安芸カントリークラブ
+- `jjga-spring-west-2024-boys-15-18`: 使用ティー不明: aki-cc 6941y
 - `jjga-spring-west-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-west-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-west-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-west-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-west-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%b9%e3%83%97%e3%83%aa%e3%83%b3%e3%82%b0%e8%a5%bf%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
 - `jjga-spring-west-2024-boys-15-18`: 卒業年度が一致しない: 後根 愛斗 (None) 2025 vs 2026
-- `jjga-spring-west-2024-girls-15-18`: コース情報未登録: 安芸カントリークラブ
 - `jjga-spring-west-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-spring-west-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-spring-west-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-spring-west-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-spring-west-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e3%82%b9%e3%83%97%e3%83%aa%e3%83%b3%e3%82%b0%e8%a5%bf%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-summer-classic-2016-boys-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-summer-classic-2016-boys-15-18`: 使用ティー不明: sanko-72-cc 6466y
 - `jjga-summer-classic-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-2016-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-2016-boys-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-summer-classic-2016-boys-15-18`: Event page: https://www.jjga.org/final/summer_classic_2016
-- `jjga-summer-classic-2016-girls-15-18`: コース情報未登録: サンコー72カントリークラブ
+- `jjga-summer-classic-2016-girls-15-18`: 使用ティー不明: sanko-72-cc 6029y
 - `jjga-summer-classic-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-2016-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-2016-girls-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-summer-classic-2016-girls-15-18`: Event page: https://www.jjga.org/final/summer_classic_2016
-- `jjga-summer-classic-2017-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-summer-classic-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-2017-boys-15-18`: Event page: https://www.jjga.org/final/summer2017_final_12-18
-- `jjga-summer-classic-2017-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-summer-classic-2017-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-summer-classic-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-2017-girls-15-18`: Event page: https://www.jjga.org/final/summer2017_final_12-18
-- `jjga-summer-classic-east-2018-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-summer-classic-east-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2018-boys-15-18`: Event page: https://www.jjga.org/final/summer_east_fr_results
-- `jjga-summer-classic-east-2018-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-summer-classic-east-2018-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-summer-classic-east-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2018-girls-15-18`: Event page: https://www.jjga.org/final/summer_east_fr_results
-- `jjga-summer-classic-east-2019-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-summer-classic-east-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2019-boys-15-18`: Event page: https://www.jjga.org/final/summer2019_east_result
-- `jjga-summer-classic-east-2019-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-summer-classic-east-2019-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-summer-classic-east-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2019-girls-15-18`: Event page: https://www.jjga.org/final/summer2019_east_result
-- `jjga-summer-classic-east-2020-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-summer-classic-east-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2020-boys-15-18`: Event page: https://www.jjga.org/final/2020_summer_east_final_result
-- `jjga-summer-classic-east-2020-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-summer-classic-east-2020-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-summer-classic-east-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2020-girls-15-18`: Event page: https://www.jjga.org/final/2020_summer_east_final_result
-- `jjga-summer-classic-east-2021-boys-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
 - `jjga-summer-classic-east-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2021-boys-15-18`: Event page: https://www.jjga.org/final/2021_summer_east_final_results
-- `jjga-summer-classic-east-2021-girls-15-18`: コース情報未登録: 宇都宮ガーデンゴルフクラブ
+- `jjga-summer-classic-east-2021-girls-15-18`: 使用ティー不明: utsunomiya-garden-gc 6328y
 - `jjga-summer-classic-east-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-east-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-east-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-east-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-east-2021-girls-15-18`: Event page: https://www.jjga.org/final/2021_summer_east_final_results
-- `jjga-summer-classic-west-2018-boys-15-18`: コース情報未登録: ジャパンビレッジゴルフ俱楽部
 - `jjga-summer-classic-west-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2018-boys-15-18`: Event page: https://www.jjga.org/final/summer2018_west_result
-- `jjga-summer-classic-west-2018-girls-15-18`: コース情報未登録: ジャパンビレッジゴルフ俱楽部
+- `jjga-summer-classic-west-2018-girls-15-18`: 使用ティー不明: japan-village-gc 6337y
 - `jjga-summer-classic-west-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2018-girls-15-18`: Event page: https://www.jjga.org/final/summer2018_west_result
-- `jjga-summer-classic-west-2019-boys-15-18`: コース情報未登録: 福知山カントリー倶楽部
 - `jjga-summer-classic-west-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2019-boys-15-18`: Event page: https://www.jjga.org/final/summer2019_west_result
-- `jjga-summer-classic-west-2019-girls-15-18`: コース情報未登録: 福知山カントリー倶楽部
+- `jjga-summer-classic-west-2019-girls-15-18`: 使用ティー不明: fukuchiyama-cc 6296y
 - `jjga-summer-classic-west-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2019-girls-15-18`: Event page: https://www.jjga.org/final/summer2019_west_result
-- `jjga-summer-classic-west-2020-boys-15-18`: コース情報未登録: 福知山カントリー倶楽部
 - `jjga-summer-classic-west-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
@@ -4873,174 +4915,165 @@
 - `jjga-summer-classic-west-2020-boys-15-18`: Printed position 14 for 塩塚大夢人 (161) is not consistent with the totals (15 lower totals); kept as printed.
 - `jjga-summer-classic-west-2020-boys-15-18`: Printed position 16 for 吉田 空雅 (159) is not consistent with the totals (13 lower totals); kept as printed.
 - `jjga-summer-classic-west-2020-boys-15-18`: Event page: https://www.jjga.org/final/summer2020_west_result
-- `jjga-summer-classic-west-2020-girls-15-18`: コース情報未登録: 福知山カントリー倶楽部
 - `jjga-summer-classic-west-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2020-girls-15-18`: Event page: https://www.jjga.org/final/summer2020_west_result
-- `jjga-summer-classic-west-2021-boys-15-18`: コース情報未登録: 福知山カントリー倶楽部
 - `jjga-summer-classic-west-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2021-boys-15-18`: Event page: https://www.jjga.org/final/2021_summer_west_final_results
-- `jjga-summer-classic-west-2021-girls-15-18`: コース情報未登録: 福知山カントリー倶楽部
 - `jjga-summer-classic-west-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-summer-classic-west-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-summer-classic-west-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-summer-classic-west-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-summer-classic-west-2021-girls-15-18`: Event page: https://www.jjga.org/final/2021_summer_west_final_results
-- `jjga-toyoko-inn-2016-boys-15-18`: コース情報未登録: アイランドゴルフリゾート那須
 - `jjga-toyoko-inn-2016-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2016-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2016-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2016-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2016-boys-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-toyoko-inn-2016-boys-15-18`: Event page: https://www.jjga.org/final/toyoko-inn_2016
-- `jjga-toyoko-inn-2016-girls-15-18`: コース情報未登録: アイランドゴルフリゾート那須
+- `jjga-toyoko-inn-2016-girls-15-18`: 使用ティー不明: island-golf-resort-nasu 6459y
 - `jjga-toyoko-inn-2016-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2016-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2016-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2016-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2016-girls-15-18`: The PDF prints only the final day; start/end dates from the https://www.jjga.org/result listing.
 - `jjga-toyoko-inn-2016-girls-15-18`: Event page: https://www.jjga.org/final/toyoko-inn_2016
-- `jjga-toyoko-inn-2017-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
 - `jjga-toyoko-inn-2017-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2017-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2017-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2017-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2017-boys-15-18`: Yardage printed as 6,669/6,706 (two setups); yardage field uses the first.
 - `jjga-toyoko-inn-2017-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn_2017result
-- `jjga-toyoko-inn-2017-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-toyoko-inn-2017-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6235y
 - `jjga-toyoko-inn-2017-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2017-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2017-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2017-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2017-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn_2017result
-- `jjga-toyoko-inn-2018-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-toyoko-inn-2018-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6612y
 - `jjga-toyoko-inn-2018-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2018-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2018-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2018-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2018-boys-15-18`: Division printed as 高校男子の部 (high-school division; the other column is 中学男子の部) instead of 15歳～18歳.
 - `jjga-toyoko-inn-2018-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn2018_12-18_result
-- `jjga-toyoko-inn-2018-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-toyoko-inn-2018-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6212y
 - `jjga-toyoko-inn-2018-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2018-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2018-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2018-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2018-girls-15-18`: Division printed as 高校女子の部 (high-school division; the other column is 中学女子の部) instead of 15歳～18歳.
 - `jjga-toyoko-inn-2018-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn2018_12-18_result
-- `jjga-toyoko-inn-2019-boys-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-toyoko-inn-2019-boys-15-18`: 使用ティー不明: nasu-ogawa-gc 6612y
 - `jjga-toyoko-inn-2019-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2019-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2019-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2019-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2019-boys-15-18`: Both columns of the PDF are headed ∇12歳～18歳男子の部; the left column is the 15-18 division (its players appear in 15-18 divisions of other 2019/2020 events, the right column's in 12-14 divisions).
 - `jjga-toyoko-inn-2019-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn2019_12-18result
-- `jjga-toyoko-inn-2019-girls-15-18`: コース情報未登録: 那須小川ゴルフクラブ
+- `jjga-toyoko-inn-2019-girls-15-18`: 使用ティー不明: nasu-ogawa-gc 6201y
 - `jjga-toyoko-inn-2019-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2019-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2019-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2019-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2019-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn2019_12-18result
-- `jjga-toyoko-inn-2020-boys-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2020-boys-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6674y
 - `jjga-toyoko-inn-2020-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2020-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2020-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2020-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2020-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn2020_result
-- `jjga-toyoko-inn-2020-girls-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2020-girls-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6082y
 - `jjga-toyoko-inn-2020-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2020-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2020-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2020-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2020-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn2020_result
-- `jjga-toyoko-inn-2021-boys-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2021-boys-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6674y
 - `jjga-toyoko-inn-2021-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2021-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2021-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2021-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2021-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn2021_result
-- `jjga-toyoko-inn-2021-girls-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
 - `jjga-toyoko-inn-2021-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2021-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2021-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2021-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2021-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn2021_result
-- `jjga-toyoko-inn-2022-boys-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2022-boys-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6674y
 - `jjga-toyoko-inn-2022-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2022-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2022-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2022-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2022-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn2022_result
-- `jjga-toyoko-inn-2022-girls-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2022-girls-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6082y
 - `jjga-toyoko-inn-2022-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2022-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2022-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2022-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2022-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn2022_result
-- `jjga-toyoko-inn-2023-boys-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2023-boys-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6674y
 - `jjga-toyoko-inn-2023-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2023-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2023-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2023-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2023-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e6%9d%b1%e6%a8%aa%e3%82%a4%e3%83%b3%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-toyoko-inn-2023-girls-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2023-girls-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6082y
 - `jjga-toyoko-inn-2023-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2023-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2023-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2023-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2023-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e6%9d%b1%e6%a8%aa%e3%82%a4%e3%83%b3%e6%b1%ba%e5%8b%9d%e3%80%91%e5%a4%a7%e4%bc%9a%e7%b5%90%e6%9e%9c
-- `jjga-toyoko-inn-2024-boys-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2024-boys-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6674y
 - `jjga-toyoko-inn-2024-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2024-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2024-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2024-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2024-boys-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e6%9d%b1%e6%a8%aa%e3%82%a4%e3%83%b3%e6%b1%ba%e5%8b%9d%e3%80%91%e6%9c%80%e7%b5%82%e6%88%90%e7%b8%be
-- `jjga-toyoko-inn-2024-girls-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2024-girls-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6082y
 - `jjga-toyoko-inn-2024-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2024-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2024-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2024-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2024-girls-15-18`: Event page: https://www.jjga.org/final/%f0%9f%8f%86%e3%80%90%e6%9d%b1%e6%a8%aa%e3%82%a4%e3%83%b3%e6%b1%ba%e5%8b%9d%e3%80%91%e6%9c%80%e7%b5%82%e6%88%90%e7%b8%be
-- `jjga-toyoko-inn-2025-boys-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2025-boys-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6674y
 - `jjga-toyoko-inn-2025-boys-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2025-boys-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2025-boys-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2025-boys-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2025-boys-15-18`: Event page: https://www.jjga.org/final/toyokoinn_2026_result
-- `jjga-toyoko-inn-2025-girls-15-18`: コース情報未登録: ニュー・セントアンドリュース ゴルフクラブ・ジャパン
+- `jjga-toyoko-inn-2025-girls-15-18`: 使用ティー不明: new-st-andrews-gc-japan 6088y
 - `jjga-toyoko-inn-2025-girls-15-18`: Parsed programmatically from the JJGA result PDF (pdfplumber word positions); every OUT+IN pair and every round total checked against the printed round and total columns.
 - `jjga-toyoko-inn-2025-girls-15-18`: JJGA results print no school names: school is null and school_prefecture is the printed 所在地 column (the player's registered prefecture, not necessarily the school's).
 - `jjga-toyoko-inn-2025-girls-15-18`: grade = the circled ①-③ printed in the 15-18 division, taken as the high-school year (JJGA's 12-14 division lists junior-high ①-③).
 - `jjga-toyoko-inn-2025-girls-15-18`: Ties are written as T-ranks (JJGA prints shared positions as plain numbers); to_par computed from the printed par and holes played.
 - `jjga-toyoko-inn-2025-girls-15-18`: Event page: https://www.jjga.org/final/toyokoinn_2026_result
 - `jjga-toyoko-inn-2025-girls-15-18`: 卒業年度が一致しない: 中山 凜花 (None) 2027 vs 2028
-- `fukui-ga-junior-2026-boys`: コース情報未登録: 芦原ゴルフクラブ 湖コース
+- `fukui-ga-junior-2026-boys`: 使用ティー不明: awara-gc-ko Noney
 - `fukui-ga-junior-2026-boys`: Published ranks are sequential (優勝/準優勝/3..), ties broken by playoff/countback with no T marks; kept as published.
 - `fukui-ga-junior-2026-boys`: Result sheet shows no school names or grades; HS status from the 高校生の部 division only.
-- `fukui-ga-junior-2026-girls`: コース情報未登録: 芦原ゴルフクラブ 湖コース
+- `fukui-ga-junior-2026-girls`: 使用ティー不明: awara-gc-ko Noney
 - `fukui-ga-junior-2026-girls`: Published ranks are sequential (優勝/準優勝/3..), ties broken by playoff/countback with no T marks; kept as published.
 - `fukui-ga-junior-2026-girls`: Result sheet shows no school names or grades; HS status from the 高校生の部 division only.
-- `nagano-ga-junior-2026-boys`: コース情報未登録: 松本カントリークラブ
+- `nagano-ga-junior-2026-boys`: 使用ティー不明: matsumoto-cc Noney
 - `nagano-ga-junior-2026-boys`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `nagano-ga-junior-2026-boys`: Sheet shows no school or grade; HS status from the 高校生男子/女子 division. Par 72 from the hole-by-hole PAR row.
 - `nagano-ga-junior-2026-boys`: Ranks 2 and 3 both 79, decided by matching scorecard (順位決定方法: マッチングスコア2); kept as published.
-- `nagano-ga-junior-2026-girls`: コース情報未登録: 松本カントリークラブ
+- `nagano-ga-junior-2026-girls`: 使用ティー不明: matsumoto-cc Noney
 - `nagano-ga-junior-2026-girls`: Result PDF is a scanned image (no text layer); values transcribed by reading the page images. Verify against the PDF before publishing.
 - `nagano-ga-junior-2026-girls`: Sheet shows no school or grade; HS status from the 高校生男子/女子 division. Par 72 from the hole-by-hole PAR row.
-- `shizuoka-ga-junior-hsa-2025-boys`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
 - `shizuoka-ga-junior-hsa-2025-boys`: Published ranks are sequential with ties broken by countback (no T marks); rank kept as published.
 - `shizuoka-ga-junior-hsa-2025-boys`: 2025 result sheet lists no school names or grades; players are identified as HS only via the 高校の部 division.
-- `shizuoka-ga-junior-hsa-2025-girls`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
 - `shizuoka-ga-junior-hsa-2025-girls`: Published ranks are sequential with ties broken by countback (no T marks); rank kept as published.
 - `shizuoka-ga-junior-hsa-2025-girls`: 2025 result sheet lists no school names or grades; players are identified as HS only via the 高校の部 division.
-- `shizuoka-ga-junior-hsb-2025-boys`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
 - `shizuoka-ga-junior-hsb-2025-boys`: Published ranks are sequential with ties broken by countback (no T marks); rank kept as published.
 - `shizuoka-ga-junior-hsb-2025-boys`: 2025 result sheet lists no school names or grades; players are identified as HS only via the 高校の部 division.
-- `shizuoka-ga-junior-hsb-2025-girls`: コース情報未登録: 葛城ゴルフ倶楽部 宇刈コース
+- `shizuoka-ga-junior-hsb-2025-girls`: 使用ティー不明: katsuragi-gc-ukari 5476y
 - `shizuoka-ga-junior-hsb-2025-girls`: 2025 result sheet lists no school names or grades; players are identified as HS only via the 高校の部 division.
 - `ehime-ga-hs-championship-2021-boys`: 優勝 shown as rank 1
 - `ehime-ga-hs-championship-2021-boys`: Scheduled 5/15; shortened to a one-day event on 6/19 held together with the 国体少年男子 selection (per the federation schedule page)
@@ -5050,92 +5083,92 @@
 - `ehime-ga-hs-championship-2021-girls`: Scheduled 5/15; shortened to a one-day event on 6/19 held together with the 国体少年男子 selection (per the federation schedule page)
 - `ehime-ga-hs-championship-2021-girls`: Sheet prints names and OUT/IN/GR only: school and grade not printed; par not printed
 - `ehime-ga-hs-championship-2021-girls`: Middle-school entrants were listed on a separate sheet (omitted)
-- `fukuoka-ga-junior-hs-2024-boys`: コース情報未登録: 若松ゴルフ倶楽部
+- `fukuoka-ga-junior-hs-2024-boys`: 使用ティー不明: wakamatsu-gc Noney
 - `fukuoka-ga-junior-hs-2024-boys`: Published ranks are sequential (ties broken by countback, 優勝/準優勝 shown as 1/2), kept as published
 - `fukuoka-ga-junior-hs-2024-boys`: Results list no school or grade; players identified as high-school students only by the 高校生の部 division. school_prefecture=福岡 assumed from prefectural eligibility (not printed)
 - `fukuoka-ga-junior-hs-2024-boys`: Par 72 for 若松ゴルフ倶楽部 from course listings, not from the result sheet; yardage/tee not published
-- `fukuoka-ga-junior-hs-2024-girls`: コース情報未登録: 若松ゴルフ倶楽部
+- `fukuoka-ga-junior-hs-2024-girls`: 使用ティー不明: wakamatsu-gc Noney
 - `fukuoka-ga-junior-hs-2024-girls`: Published ranks are sequential (ties broken by countback, 優勝/準優勝 shown as 1/2), kept as published
 - `fukuoka-ga-junior-hs-2024-girls`: Results list no school or grade; players identified as high-school students only by the 高校生の部 division. school_prefecture=福岡 assumed from prefectural eligibility (not printed)
 - `fukuoka-ga-junior-hs-2024-girls`: Par 72 for 若松ゴルフ倶楽部 from course listings, not from the result sheet; yardage/tee not published
-- `fukuoka-ga-junior-hs-2025-boys`: コース情報未登録: 若松ゴルフ倶楽部
+- `fukuoka-ga-junior-hs-2025-boys`: 使用ティー不明: wakamatsu-gc Noney
 - `fukuoka-ga-junior-hs-2025-boys`: Published ranks are sequential (ties broken by countback, 優勝/準優勝 shown as 1/2), kept as published
 - `fukuoka-ga-junior-hs-2025-boys`: Results list no school or grade; players identified as high-school students only by the 高校生の部 division. school_prefecture=福岡 assumed from prefectural eligibility (not printed)
 - `fukuoka-ga-junior-hs-2025-boys`: Par 72 for 若松ゴルフ倶楽部 from course listings, not from the result sheet; yardage/tee not published
-- `fukuoka-ga-junior-hs-2025-girls`: コース情報未登録: 若松ゴルフ倶楽部
+- `fukuoka-ga-junior-hs-2025-girls`: 使用ティー不明: wakamatsu-gc Noney
 - `fukuoka-ga-junior-hs-2025-girls`: Published ranks are sequential (ties broken by countback, 優勝/準優勝 shown as 1/2), kept as published
 - `fukuoka-ga-junior-hs-2025-girls`: Results list no school or grade; players identified as high-school students only by the 高校生の部 division. school_prefecture=福岡 assumed from prefectural eligibility (not printed)
 - `fukuoka-ga-junior-hs-2025-girls`: Par 72 for 若松ゴルフ倶楽部 from course listings, not from the result sheet; yardage/tee not published
-- `fukuoka-ga-junior-hs-2026-boys`: コース情報未登録: 若松ゴルフ倶楽部
+- `fukuoka-ga-junior-hs-2026-boys`: 使用ティー不明: wakamatsu-gc Noney
 - `fukuoka-ga-junior-hs-2026-boys`: Published ranks are sequential (ties broken by countback, 優勝/準優勝 shown as 1/2), kept as published
 - `fukuoka-ga-junior-hs-2026-boys`: Results list no school or grade; players identified as high-school students only by the 高校生の部 division. school_prefecture=福岡 assumed from prefectural eligibility (not printed)
 - `fukuoka-ga-junior-hs-2026-boys`: Par 72 for 若松ゴルフ倶楽部 from course listings, not from the result sheet; yardage/tee not published
-- `fukuoka-ga-junior-hs-2026-girls`: コース情報未登録: 若松ゴルフ倶楽部
+- `fukuoka-ga-junior-hs-2026-girls`: 使用ティー不明: wakamatsu-gc Noney
 - `fukuoka-ga-junior-hs-2026-girls`: Published ranks are sequential (ties broken by countback, 優勝/準優勝 shown as 1/2), kept as published
 - `fukuoka-ga-junior-hs-2026-girls`: Results list no school or grade; players identified as high-school students only by the 高校生の部 division. school_prefecture=福岡 assumed from prefectural eligibility (not printed)
 - `fukuoka-ga-junior-hs-2026-girls`: Par 72 for 若松ゴルフ倶楽部 from course listings, not from the result sheet; yardage/tee not published
-- `kagoshima-ga-junior-hs-2024-boys`: コース情報未登録: かごしま空港36カントリークラブ
+- `kagoshima-ga-junior-hs-2024-boys`: 使用ティー不明: kagoshima-kuko-36-cc Noney
 - `kagoshima-ga-junior-hs-2024-boys`: Published ranks are sequential (ties broken by countback; 優勝/準優勝 shown as 1/2), kept as published
 - `kagoshima-ga-junior-hs-2024-boys`: No school/grade printed; identified as high-school players by the 高校(生)男子の部 division. school_prefecture assumed from the prefectural event
 - `kagoshima-ga-junior-hs-2024-boys`: Girls played a combined 中高 女子の部 with no school shown, so girls are not included
 - `kagoshima-ga-junior-hs-2024-boys`: Par not on the sheet; to_par null
 - `kagoshima-ga-junior-hs-2024-boys`: Names: whitespace removed
-- `kagoshima-ga-junior-hs-2025-boys`: コース情報未登録: 蒲生カントリークラブ
+- `kagoshima-ga-junior-hs-2025-boys`: 使用ティー不明: kamo-cc-kagoshima Noney
 - `kagoshima-ga-junior-hs-2025-boys`: Published ranks are sequential (ties broken by countback; 優勝/準優勝 shown as 1/2), kept as published
 - `kagoshima-ga-junior-hs-2025-boys`: No school/grade printed; identified as high-school players by the 高校(生)男子の部 division. school_prefecture assumed from the prefectural event
 - `kagoshima-ga-junior-hs-2025-boys`: Girls played a combined 中高 女子の部 with no school shown, so girls are not included
 - `kagoshima-ga-junior-hs-2025-boys`: Par not on the sheet; to_par null
 - `kagoshima-ga-junior-hs-2025-boys`: Names: whitespace removed
-- `kagoshima-ga-junior-hs-2026-boys`: コース情報未登録: かごしま空港36カントリークラブ
+- `kagoshima-ga-junior-hs-2026-boys`: 使用ティー不明: kagoshima-kuko-36-cc Noney
 - `kagoshima-ga-junior-hs-2026-boys`: Published ranks are sequential (ties broken by countback; 優勝/準優勝 shown as 1/2), kept as published
 - `kagoshima-ga-junior-hs-2026-boys`: No school/grade printed; identified as high-school players by the 高校(生)男子の部 division. school_prefecture assumed from the prefectural event
 - `kagoshima-ga-junior-hs-2026-boys`: Girls played a combined 中高 女子の部 with no school shown, so girls are not included
 - `kagoshima-ga-junior-hs-2026-boys`: Par not on the sheet; to_par null
 - `kagoshima-ga-junior-hs-2026-boys`: Names: whitespace removed
-- `kagoshima-ga-kyushu-junior-qualifier-2025-boys`: コース情報未登録: グリーンヒルカントリークラブ
+- `kagoshima-ga-kyushu-junior-qualifier-2025-boys`: 使用ティー不明: greenhill-cc-kagoshima Noney
 - `kagoshima-ga-kyushu-junior-qualifier-2025-boys`: 15-17 age division (九州ジュニア選手権 local qualifier); no school/grade printed. May include a 15-year-old 中学3年 in principle
 - `kagoshima-ga-kyushu-junior-qualifier-2025-boys`: Par not on the sheet; to_par null
 - `kagoshima-ga-kyushu-junior-qualifier-2025-boys`: Names: whitespace removed (spacing inconsistent)
-- `kagoshima-ga-kyushu-junior-qualifier-2025-girls`: コース情報未登録: グリーンヒルカントリークラブ
+- `kagoshima-ga-kyushu-junior-qualifier-2025-girls`: 使用ティー不明: greenhill-cc-kagoshima Noney
 - `kagoshima-ga-kyushu-junior-qualifier-2025-girls`: 15-17 age division (九州ジュニア選手権 local qualifier); no school/grade printed. May include a 15-year-old 中学3年 in principle
 - `kagoshima-ga-kyushu-junior-qualifier-2025-girls`: Par not on the sheet; to_par null
 - `kagoshima-ga-kyushu-junior-qualifier-2025-girls`: Names: whitespace removed (spacing inconsistent)
-- `kagoshima-ga-kyushu-junior-qualifier-2026-boys`: コース情報未登録: グリーンヒルカントリークラブ
+- `kagoshima-ga-kyushu-junior-qualifier-2026-boys`: 使用ティー不明: greenhill-cc-kagoshima Noney
 - `kagoshima-ga-kyushu-junior-qualifier-2026-boys`: 15-17 age division (九州ジュニア選手権 local qualifier); no school/grade printed. May include a 15-year-old 中学3年 in principle
 - `kagoshima-ga-kyushu-junior-qualifier-2026-boys`: Par not on the sheet; to_par null
 - `kagoshima-ga-kyushu-junior-qualifier-2026-boys`: Names: whitespace removed (spacing inconsistent)
-- `kagoshima-ga-kyushu-junior-qualifier-2026-girls`: コース情報未登録: グリーンヒルカントリークラブ
+- `kagoshima-ga-kyushu-junior-qualifier-2026-girls`: 使用ティー不明: greenhill-cc-kagoshima Noney
 - `kagoshima-ga-kyushu-junior-qualifier-2026-girls`: 15-17 age division (九州ジュニア選手権 local qualifier); no school/grade printed. May include a 15-year-old 中学3年 in principle
 - `kagoshima-ga-kyushu-junior-qualifier-2026-girls`: Par not on the sheet; to_par null
 - `kagoshima-ga-kyushu-junior-qualifier-2026-girls`: Names: whitespace removed (spacing inconsistent)
-- `sakane-acc-championship-2022`: コース情報未登録: Shark's Tooth Golf Course (Panama City Beach, FL)
+- `sakane-acc-championship-2022`: 使用ティー不明: sharks-tooth-gc Noney
 - `sakane-acc-championship-2022`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-acc-championship-2022`: seminoles.com recap is JavaScript-rendered and could not be read; theacc.com redirect loop.
-- `sakane-ajga-thunderbird-2016`: コース情報未登録: Grayhawk Golf Club (Scottsdale, AZ)
+- `sakane-ajga-thunderbird-2016`: 使用ティー不明: grayhawk-gc Noney
 - `sakane-ajga-thunderbird-2016`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-ajga-thunderbird-2016`: The JU roster bio (fetched) says he received an invitation to the Thunderbird International Junior Championship, but gives no finish. AJGA result page for 2016 not located; venue from search summaries only.
 - `sakane-ajga-thunderbird-2016`: Dates: AmateurGolf.com/Golfweek report on the 2016 AJGA Thunderbird (https://www.amateurgolf.com/Content/16626/), datelined Scottsdale May 30, 2016, 3 rounds -> May 28-30; venue per AJGA tournament history page.
 - `sakane-amateur-championship-2019`: コース情報未登録: Portmarnock Golf Club / The Island Golf Club (Ireland)
 - `sakane-amateur-championship-2019`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-amateur-championship-2019`: R&A site shows only the current year's leaderboard; no 2019 stroke-play list was found. Dates/venues from search summaries (irishgolfdesk), not a fetched results page.
-- `sakane-apt-childrens-hospital-2023`: コース情報未登録: Metamora Fields Golf Club (Metamora, IL)
+- `sakane-apt-childrens-hospital-2023`: 使用ティー不明: metamora-fields-gc Noney
 - `sakane-apt-childrens-hospital-2023`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-apt-childrens-hospital-2023`: No public result found (fpgt.com now redirects to a domain-for-sale page; the APT event could not be identified).
 - `sakane-apt-childrens-hospital-2023`: Identified as the APT's OSF Children's Hospital of Illinois Pro-Am & Championship (72 holes); championship-round dates and venue from https://newsroom.osfhealthcare.org/osf-childrens-hospital-of-illinois-golf-pro-am-tournament/ (identification by name match, not confirmed by a result).
 - `sakane-asia-pacific-amateur-2021`: コース情報未登録: Dubai Creek Golf & Yacht Club (Dubai, UAE)
 - `sakane-asia-pacific-amateur-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-asia-pacific-amateur-2021`: field_size_total 93 = 50 on the final table (incl. one retirement) + 43 missed cut, as summarized from the page.
-- `sakane-asun-championship-2018`: コース情報未登録: Legends Course at Chateau Elan (Braselton, Ga.)
+- `sakane-asun-championship-2018`: 使用ティー不明: legends-at-chateau-elan Noney
 - `sakane-asun-championship-2018`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-asun-championship-2018`: Round 2 was played as par 70 per the recap; tournament par not stated.
-- `sakane-asun-championship-2021`: コース情報未登録: UGA Golf Course (Athens, Ga.)
+- `sakane-asun-championship-2021`: 使用ティー不明: uga-golf-course Noney
 - `sakane-asun-championship-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-asun-championship-2021`: Round 3 not published in the pages fetched; official PDFs on asunsports.org returned HTTP 403 to curl and were not read.
-- `sakane-college-golf-kickoff-2020`: コース情報未登録: Marsh Landing Country Club (Ponte Vedra Beach, FL)
+- `sakane-college-golf-kickoff-2020`: 使用ティー不明: marsh-landing-cc Noney
 - `sakane-college-golf-kickoff-2020`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-college-golf-kickoff-2020`: Event not identified (not on JU's 2019-20 or 2020-21 schedules). No public result found.
 - `sakane-college-golf-kickoff-2020`: Identified as the 'College Am Golf Kickoff' (College Am Golf series); dates/venue from the AmateurGolf.com event listing https://www.amateurgolf.com/amateur-golf-tournaments/9434/College-Am-Golf-Kickoff (read via search summary; page now redirects).
-- `sakane-ecu-intercollegiate-2019`: コース情報未登録: Brook Valley Country Club (Greenville, NC)
+- `sakane-ecu-intercollegiate-2019`: 使用ティー不明: brook-valley-cc Noney
 - `sakane-ecu-intercollegiate-2019`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-ecu-intercollegiate-2019`: Recap labels the 65 as -6 and the total as -7 (inconsistent par); to_par taken as printed for the total.
 - `sakane-florida-amateur-2018`: コース情報未登録: The Concession Golf Club & Ritz-Carlton Members Golf Club (Bradenton, FL)
@@ -5155,13 +5188,13 @@
 - `sakane-fpgt-zellwood-2023`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-fpgt-zellwood-2023`: No public result found (fpgt.com now redirects to a domain-for-sale page; the APT event could not be identified).
 - `sakane-fpgt-zellwood-2023`: date unknown; year from the player's record
-- `sakane-gators-invitational-2021`: コース情報未登録: Mark Bostick Golf Course (Gainesville, FL)
+- `sakane-gators-invitational-2021`: 使用ティー不明: mark-bostick-gc Noney
 - `sakane-gators-invitational-2021`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-gators-invitational-2021`: JU schedule (fetched) confirms Jacksonville played (team 14th of 21) but his result is only in a results PDF under /documents/, which judolphins.com robots.txt disallows; other recaps fetched do not mention him.
-- `sakane-golfweek-conference-challenge-2018`: コース情報未登録: Cedar Rapids Country Club (Cedar Rapids, Iowa)
+- `sakane-golfweek-conference-challenge-2018`: 使用ティー不明: cedar-rapids-cc Noney
 - `sakane-golfweek-conference-challenge-2018`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-golfweek-conference-challenge-2018`: R1 not printed; derived from total.
-- `sakane-golfweek-program-challenge-2019`: コース情報未登録: Caledonia Golf & Fish Club (Pawleys Island, S.C.)
+- `sakane-golfweek-program-challenge-2019`: 使用ティー不明: caledonia-golf-fish-club Noney
 - `sakane-golfweek-program-challenge-2019`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-golfweek-program-challenge-2019`: Recap says 'second'; roster bio says 'T-2'. Total 196 = sum of rounds.
 - `sakane-kft-qschool-1st-stage-2022`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
@@ -5170,15 +5203,15 @@
 - `sakane-kft-qschool-2nd-stage-2022`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-kft-qschool-2nd-stage-2022`: Site not stated in the claim; no public result naming him found.
 - `sakane-kft-qschool-2nd-stage-2022`: dates approximate: month only (PGA TOUR 2022 Q-School info article https://www.pgatour.com/korn-ferry-tour/article/news/latest/2022/06/09/qualifying-tournament-q-school-registration-sites-links-info-cost-membership-status-faq-fyi: Second Stage Oct 11-14 / 18-21 at 5 sites; his site unknown)
-- `sakane-kft-utah-championship-2021`: コース情報未登録: Oakridge Country Club (Farmington, UT)
+- `sakane-kft-utah-championship-2021`: 使用ティー不明: oakridge-cc-utah Noney
 - `sakane-kft-utah-championship-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-kft-utah-championship-2021`: Venue/start date not on the fetched page.
 - `sakane-kft-utah-championship-2021`: Start date/venue: PGA TOUR round-1 wrap-up https://www.pgatour.com/korn-ferry-tour/article/news/daily-wrapup/2021/08/05/joshua-creel--mark-blakefield-share-18-hole-lead-at-utah-championship-presented-by-zions-bank (Thursday Aug 5, Oakridge CC).
-- `sakane-kft-utah-monday-qualifier-2021`: コース情報未登録: Talons Cove Golf Course (Saratoga Springs, UT)
+- `sakane-kft-utah-monday-qualifier-2021`: 使用ティー不明: talons-cove-gc Noney
 - `sakane-kft-utah-monday-qualifier-2021`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-kft-utah-monday-qualifier-2021`: Monday-qualifier results not found publicly.
 - `sakane-kft-utah-monday-qualifier-2021`: Date/venue: Salt Lake Tribune 2021-08-04 'three former BYU golfers' (https://www.sltrib.com/sports/byu-cougars/2021/08/04/three-former-byu-golfers/) says Monday qualifying was at Talons Cove; Monday of tournament week = Aug 2, 2021.
-- `sakane-landic-challenge-2015`: コース情報未登録: 芥屋ゴルフ倶楽部
+- `sakane-landic-challenge-2015`: 使用ティー不明: keya-gc Noney
 - `sakane-landic-challenge-2015`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-landic-challenge-2015`: Event identity (2015 edition at 芥屋GC, winner 池村寛世) seen only in a web-search summary of ALBA Net; ALBA leaderboard returned HTTP 429 and was not read. JGTO (jgto.org) results not located; JGTO terms prohibit reuse (restricted).
 - `sakane-landic-challenge-2015`: Dates/venue come from a search-result summary, not a fetched page; treat as unverified.
@@ -5187,28 +5220,28 @@
 - `sakane-mexican-amateur-2018`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-mexican-amateur-2018`: No public result found by search.
 - `sakane-mexican-amateur-2018`: Dates/venue (91st Mexico International Amateur): Washington Golf article https://wagolf.org/news/hatley-mccullough-make-good-showing-mexican-amateur.
-- `sakane-ncaa-championship-2021`: コース情報未登録: Grayhawk Golf Club (Scottsdale, AZ)
+- `sakane-ncaa-championship-2021`: 使用ティー不明: grayhawk-gc Noney
 - `sakane-ncaa-championship-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-ncaa-championship-2021`: Claim states only participation/first-in-school-history; both confirmed. Dates are his three stroke-play rounds.
-- `sakane-ncaa-championship-2022`: コース情報未登録: Grayhawk Golf Club (Scottsdale, AZ)
+- `sakane-ncaa-championship-2022`: 使用ティー不明: grayhawk-gc Noney
 - `sakane-ncaa-championship-2022`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-ncaa-championship-2022`: Claim is participation only; confirmed. rank uses the existing 'R2:Tn' convention (position after round 2).
-- `sakane-ncaa-columbus-regional-2018`: コース情報未登録: Scarlet Course, The Ohio State University (Columbus, Ohio)
+- `sakane-ncaa-columbus-regional-2018`: 使用ティー不明: ohio-state-scarlet Noney
 - `sakane-ncaa-columbus-regional-2018`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-ncaa-columbus-regional-2018`: R1 76 is derived from the recap wording, not printed as a number.
-- `sakane-ncaa-tallahassee-regional-2021`: コース情報未登録: Seminole Legacy Golf Club (Tallahassee, FL)
+- `sakane-ncaa-tallahassee-regional-2021`: 使用ティー不明: seminole-legacy-gc Noney
 - `sakane-ncaa-tallahassee-regional-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-ncaa-tallahassee-regional-2021`: Field 75 from the JU schedule ('of 75').
 - `sakane-nikkan-amateur-2014`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-nikkan-amateur-2014`: Web searches (JP/EN) found no public result page.
 - `sakane-nikkan-amateur-2014`: date unknown; year from the player's record
-- `sakane-old-corkscrew-2021`: コース情報未登録: Old Corkscrew Golf Club (Estero, FL)
+- `sakane-old-corkscrew-2021`: 使用ティー不明: old-corkscrew-gc Noney
 - `sakane-old-corkscrew-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
-- `sakane-patriot-all-america-2021`: コース情報未登録: The Wigwam - Gold Course (Litchfield Park, AZ)
+- `sakane-patriot-all-america-2021`: 使用ティー不明: wigwam-gold Noney
 - `sakane-patriot-all-america-2021`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-patriot-all-america-2021`: Event is played Dec 28-31, so '2021' could be the Dec 2020 or Dec 2021 edition. patriotallamerica.com returned HTTP 403; AmateurGolf.com history is members-only.
 - `sakane-patriot-all-america-2021`: Assumed the Dec 2021 (11th) edition, not Dec 2020 (he was 2021 All-ASUN). Dates: event plays Dec 29-31 annually per https://patriotallamerica.com/the-patriot/ (search summary); final round Friday Dec 31, 2021 per https://gcaa.coach/news/2822-plata-howe-earn-2021-patriot-all-america-titles-after-stellar-final-rounds.
-- `sakane-quail-valley-2017`: コース情報未登録: Quail Valley (Vero Beach, Fla.)
+- `sakane-quail-valley-2017`: 使用ティー不明: quail-valley-golf-river-club Noney
 - `sakane-quail-valley-2017`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-quail-valley-2017`: Course name and par not stated in the 2017 recaps; to_par left null.
 - `sakane-quebec-open-2022`: コース情報未登録: Club de Golf Le Blainvillier (Blainville, Québec)
@@ -5218,22 +5251,22 @@
 - `sakane-quebec-open-monday-qualifier-2022`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-quebec-open-monday-qualifier-2022`: Exact date not stated ('earlier this week' before Aug 4).
 - `sakane-quebec-open-monday-qualifier-2022`: dates approximate: month only (PGA TOUR Canada preview 2022-08-03 https://www.pgatour.com/americas/article/news/latest/2022/08/03/after-big-win--goodwin-headlines-field-at-quebec-open-: qualifier held 'earlier this week' at Rosemère Fontainebleau, i.e. Aug 1 or 2, 2022)
-- `sakane-sea-best-invitational-2021`: コース情報未登録: TPC Sawgrass - Dye's Valley (Ponte Vedra Beach, FL)
+- `sakane-sea-best-invitational-2021`: 使用ティー不明: tpc-sawgrass-dyes-valley Noney
 - `sakane-sea-best-invitational-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
-- `sakane-seminole-intercollegiate-2018`: コース情報未登録: Golden Eagle Country Club (Tallahassee, FL)
+- `sakane-seminole-intercollegiate-2018`: 使用ティー不明: golden-eagle-gcc 6965y
 - `sakane-seminole-intercollegiate-2018`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-seminole-intercollegiate-2018`: JU roster bio prints 68-71-69 for this event (internally inconsistent with its own 212); the official stats sheet and recap give 68-71-73.
 - `sakane-seminole-intercollegiate-2018`: SID PDF is hosted on nolefan.org (fan archive of FSU sports-information notes); robots.txt returned HTTP 406 so could not be checked.
-- `sakane-seminole-intercollegiate-2019`: コース情報未登録: Golden Eagle Country Club (Tallahassee, FL)
+- `sakane-seminole-intercollegiate-2019`: 使用ティー不明: golden-eagle-gcc Noney
 - `sakane-seminole-intercollegiate-2019`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-seminole-intercollegiate-2019`: SID PDF hosted on nolefan.org (robots.txt not checkable, HTTP 406).
-- `sakane-terra-cotta-2021`: コース情報未登録: Naples National Golf Club (Naples, FL)
+- `sakane-terra-cotta-2021`: 使用ティー不明: naples-national-gc Noney
 - `sakane-terra-cotta-2021`: Only Sakane's self-reported line (resume); no public result page was found or fetchable. Not verified.
 - `sakane-terra-cotta-2021`: AmateurGolf.com historical leaderboards are members-only; no public result found. Venue is the event's usual course per AmateurGolf.com, not confirmed for 2021.
 - `sakane-terra-cotta-2021`: dates approximate: month only (Global Golf Post 2021-04-26 https://read.nxtbook.com/global_golf_post/local/20210426_can/terracotta_gamer.html and AmateurGolf.com article 27742 dated 2021-04-24; exact days not stated)
-- `sakane-timuquana-collegiate-2021`: コース情報未登録: Timuquana Country Club (Jacksonville, FL)
+- `sakane-timuquana-collegiate-2021`: 使用ティー不明: timuquana-cc Noney
 - `sakane-timuquana-collegiate-2021`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
-- `sakane-wolfpack-intercollegiate-2018`: コース情報未登録: Lonnie Poole Golf Course (Raleigh, NC)
+- `sakane-wolfpack-intercollegiate-2018`: 使用ティー不明: lonnie-poole-gc Noney
 - `sakane-wolfpack-intercollegiate-2018`: Only Sakane's row transcribed (verification of one player's resume), not the full field.
 - `sakane-wolfpack-intercollegiate-2018`: Recap misprints the total as 266; rounds sum to 206 and the roster bio says 206.
 - `jgaprof-ev003b40ad-2018-boys-hs`: rows come from JGA player pages (profile), not from an official result sheet: field incomplete, only our matched players
@@ -17511,9 +17544,6 @@
 - `jgaprof-ev1ec35e50-2022-girls`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev1ec35e50-2022-girls`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-ev1ec35e50-2022-girls`: JGA profile 主な戦歴 is as of 2023-08-25; profile year column is 年度 as shown
-- `jgaprof-ev1f0b1f57-2002-boys`: rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players
-- `jgaprof-ev1f0b1f57-2002-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
-- `jgaprof-ev1f0b1f57-2002-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-ev1f0b1f57-2017-boys`: rows come from JGA player pages (profile), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-ev1f0b1f57-2017-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev1f0b1f57-2017-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
@@ -17538,6 +17568,7 @@
 - `jgaprof-ev1f0b1f57-2022-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev1f0b1f57-2022-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-ev1f0b1f57-2022-boys`: JGA profile 主な戦歴 is as of 2025-10-19; profile year column is 年度 as shown
+- `jgaprof-ev1f0b1f57-2022-boys`: 2026-12-26: JGA の戦歴で開始日の年が2002、終了日が2022になっていた (入力の誤り)。終了日の年に合わせた。jgaprof-ev1f0b1f57-2002-boys の4行をこのファイルにまとめた
 - `jgaprof-ev1f0b1f57-2023-boys`: rows come from JGA player pages (profile, ranking_history), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-ev1f0b1f57-2023-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev1f0b1f57-2023-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
@@ -17680,9 +17711,6 @@
 - `jgaprof-ev2191f3f3-2019-girls-elem`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-ev2191f3f3-2019-girls-elem`: division not shown on the player page; rows grouped by school level: player was in elementary school (by graduation_year)
 - `jgaprof-ev2191f3f3-2019-girls-elem`: JGA profile 主な戦歴 is as of 2025-08-22; profile year column is 年度 as shown
-- `jgaprof-ev2215fe10-2004-girls`: rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players
-- `jgaprof-ev2215fe10-2004-girls`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
-- `jgaprof-ev2215fe10-2004-girls`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-ev2215fe10-2012-girls`: rows come from JGA player pages (profile), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-ev2215fe10-2012-girls`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev2215fe10-2012-girls`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
@@ -17702,6 +17730,10 @@
 - `jgaprof-ev2215fe10-2024-boys`: rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-ev2215fe10-2024-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev2215fe10-2024-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
+- `jgaprof-ev2215fe10-2024-girls`: rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players
+- `jgaprof-ev2215fe10-2024-girls`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
+- `jgaprof-ev2215fe10-2024-girls`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
+- `jgaprof-ev2215fe10-2024-girls`: 2026-12-26: JGA の戦歴で開始日の年が2004、終了日が2024になっていた (入力の誤り)。終了日の年に合わせた
 - `jgaprof-ev2218f942-2012-girls`: rows come from JGA player pages (profile), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-ev2218f942-2012-girls`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-ev2218f942-2012-girls`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
@@ -27544,9 +27576,6 @@
 - `jgaprof-evc77856d0-2021-girls-jhs`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-evc77856d0-2021-girls-jhs`: division not shown on the player page; rows grouped by school level: player was in junior high school (by graduation_year)
 - `jgaprof-evc77856d0-2021-girls-jhs`: JGA profile 主な戦歴 is as of 2026-10-04; profile year column is 年度 as shown
-- `jgaprof-evc7970d9e-2002-boys`: rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players
-- `jgaprof-evc7970d9e-2002-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
-- `jgaprof-evc7970d9e-2002-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-evc7970d9e-2013-boys`: rows come from JGA player pages (profile), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-evc7970d9e-2013-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-evc7970d9e-2013-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
@@ -27563,6 +27592,10 @@
 - `jgaprof-evc7970d9e-2014-girls`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-evc7970d9e-2014-girls`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
 - `jgaprof-evc7970d9e-2014-girls`: JGA profile 主な戦歴 is as of 2026-10-04; profile year column is 年度 as shown
+- `jgaprof-evc7970d9e-2022-boys`: rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players
+- `jgaprof-evc7970d9e-2022-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
+- `jgaprof-evc7970d9e-2022-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
+- `jgaprof-evc7970d9e-2022-boys`: 2026-12-26: JGA の戦歴で開始日の年が2002、終了日が2022になっていた (入力の誤り)。終了日の年に合わせた
 - `jgaprof-evc7f3daf2-2017-boys`: rows come from JGA player pages (profile), not from an official result sheet: field incomplete, only our matched players
 - `jgaprof-evc7f3daf2-2017-boys`: tournament name, dates and rank as shown on the player page; venue/par/organizer not shown
 - `jgaprof-evc7f3daf2-2017-boys`: player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years
@@ -31272,6 +31305,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_00e42a68e5d8 → p_8a70ff848357 (吉﨑大樹)
 - `player-dedup`: 同一人物としてまとめた: p_00efccd929ef → p_c8380cb07589 (新井 隆一)
 - `player-dedup`: 同一人物としてまとめた: p_012b5ffa1823 → p_25d6ef7f6fd7 (名越 大地)
+- `player-dedup`: 同一人物としてまとめた: p_01330dea494a → p_9e01de3a9a7d (岩﨑 大地)
 - `player-dedup`: 同一人物としてまとめた: p_0143804c3ca6 → p_974ec937db53 (大橋 浩太朗)
 - `player-dedup`: 同一人物としてまとめた: p_0160713dcbf4 → p_bf58f5e7b870 (倉重 実風)
 - `player-dedup`: 同一人物としてまとめた: p_0195c4c86351 → p_1524d62d7b95 (福岡 靖菜)
@@ -31286,7 +31320,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_02851c496721 → p_4aca4a2a7e78 (西澤 梓)
 - `player-dedup`: 同一人物としてまとめた: p_028c6362dd8e → p_a852a0604343 (吉田 太一)
 - `player-dedup`: 同一人物としてまとめた: p_02b2c646d18d → p_4e7c28090223 (渋川 煌)
-- `player-dedup`: 同一人物としてまとめた: p_030136bef78d → p_a193a13f27e9 (黒﨑 美羽)
+- `player-dedup`: 同一人物としてまとめた: p_030136bef78d → p_8acc96d05973 (黑﨑美羽)
 - `player-dedup`: 同一人物としてまとめた: p_0303a5e4b98f → p_a3f9a185fa81 (長谷川 希愛)
 - `player-dedup`: 同一人物としてまとめた: p_0307d520c354 → p_b3c259f8fa45 (山中 頌)
 - `player-dedup`: 同一人物としてまとめた: p_032d39b7f887 → p_64190e197d1d (岡村 皇希)
@@ -31299,6 +31333,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_046c3ac42e64 → p_fe264a1a1460 (片岡佳央)
 - `player-dedup`: 同一人物としてまとめた: p_047177a97615 → p_05b104e9e33e (登 愛菜)
 - `player-dedup`: 同一人物としてまとめた: p_0478d952bf4e → p_e4233530308e (髙浦 維吹)
+- `player-dedup`: 同一人物としてまとめた: p_04ff6c21961c → p_41f60c78fed2 (臼田 涼音)
 - `player-dedup`: 同一人物としてまとめた: p_0503589dc096 → p_535a83c19516 (前山怜香)
 - `player-dedup`: 同一人物としてまとめた: p_057b7ec400a2 → p_3da47f36fab4 (新田 智央)
 - `player-dedup`: 同一人物としてまとめた: p_0595edb45ae5 → p_dbff81db577e (髙橋 海理)
@@ -31317,7 +31352,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_098a1fd836e9 → p_33813489b615 (桑島 大紀)
 - `player-dedup`: 同一人物としてまとめた: p_099759f918f5 → p_c74642b46a6d (佐々木 俊輔)
 - `player-dedup`: 同一人物としてまとめた: p_09a53ab405d6 → p_7ef722f8c5c1 (宮本 光剛)
-- `player-dedup`: 同一人物としてまとめた: p_09a583ff186e → p_b13549b32bae (三原 颯真)
 - `player-dedup`: 同一人物としてまとめた: p_09d0503cc228 → p_34bb0e0c056a (與儀 夢)
 - `player-dedup`: 同一人物としてまとめた: p_09d49ccb5b3c → p_dfed41944edf (川嵜晃生)
 - `player-dedup`: 同一人物としてまとめた: p_09ec82546231 → p_4523c927995e (馬場 道成)
@@ -31350,6 +31384,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_101c033c0054 → p_36800aa92b37 (朝枝宝)
 - `player-dedup`: 同一人物としてまとめた: p_101edff5ab35 → p_7fdcc08582a3 (西山 こころ)
 - `player-dedup`: 同一人物としてまとめた: p_103d4af4ba49 → p_34171b6df7ec (川崎天翔)
+- `player-dedup`: 同一人物としてまとめた: p_107debcff8c2 → p_38e0531edf62 (新城 ディラン 唯人)
 - `player-dedup`: 同一人物としてまとめた: p_10e0f4a69c0f → p_e232df3fdae1 (五十嵐 凛)
 - `player-dedup`: 同一人物としてまとめた: p_112c5b7d3303 → p_a5898c1b3aa2 (三本木智輝)
 - `player-dedup`: 同一人物としてまとめた: p_1183a27a11f8 → p_b4b38b1336e5 (重常来未)
@@ -31363,6 +31398,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_12b74261302a → p_52bde0914c4b (寺岡鈴音)
 - `player-dedup`: 同一人物としてまとめた: p_12fe9701fe98 → p_f3b01cfb91d3 (堤 俊太郎)
 - `player-dedup`: 同一人物としてまとめた: p_1358d90d9582 → p_1a2929919aee (花下苺)
+- `player-dedup`: 同一人物としてまとめた: p_135b9a8551cb → p_93cbb5e21bad (浦 理玖史)
 - `player-dedup`: 同一人物としてまとめた: p_138ea7f24bd8 → p_334fa4ecc4ed (野瀬 友晴)
 - `player-dedup`: 同一人物としてまとめた: p_13ce6e0e6ac3 → p_b0ba77d21805 (浦西 亮輔)
 - `player-dedup`: 同一人物としてまとめた: p_13de7817a334 → p_33e44e255d9a (鳥海 颯汰)
@@ -31376,9 +31412,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_1486589195b9 → p_8d877190db7c (渡邊詩織)
 - `player-dedup`: 同一人物としてまとめた: p_14af63fc7ef3 → p_23a39d557cd6 (吉本 龍斗)
 - `player-dedup`: 同一人物としてまとめた: p_14cba62a0f37 → p_4e914f15e2cc (平原 綾太)
+- `player-dedup`: 同一人物としてまとめた: p_152798099706 → p_fbe601e623ab (武廣 えみり)
 - `player-dedup`: 同一人物としてまとめた: p_15507192932b → p_bd783b2a6c5d (高田将)
 - `player-dedup`: 同一人物としてまとめた: p_1569cec9819a → p_024ee46e3b66 (溝部 渉)
 - `player-dedup`: 同一人物としてまとめた: p_156e0c4c0ed9 → p_1b761cc0a495 (濵口 紘)
+- `player-dedup`: 同一人物としてまとめた: p_15870a0bb63e → p_1210617cacd5 (濵口 潤)
 - `player-dedup`: 同一人物としてまとめた: p_15961faeb60d → p_fa4ecba4b985 (湯原 光)
 - `player-dedup`: 同一人物としてまとめた: p_159ceaeec55f → p_2ccb681c6812 (流尚暉)
 - `player-dedup`: 同一人物としてまとめた: p_15e8c899d2fa → p_c37e1254a3ec (楠田常乃)
@@ -31396,6 +31434,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_175d5335428b → p_803b0420f015 (植村 夏帆)
 - `player-dedup`: 同一人物としてまとめた: p_17bf720f3229 → p_8db41ce55f1d (伴 俊希)
 - `player-dedup`: 同一人物としてまとめた: p_17d25ef1f070 → p_1d5bbefbf835 (佐藤 涼音)
+- `player-dedup`: 同一人物としてまとめた: p_17f12facbdc5 → p_62f8d070de73 (水谷 海琉)
 - `player-dedup`: 同一人物としてまとめた: p_181534aed393 → p_7b2f2e339d4a (長谷川千尋)
 - `player-dedup`: 同一人物としてまとめた: p_185b49a387c7 → p_600a0b62bdc5 (西村隼)
 - `player-dedup`: 同一人物としてまとめた: p_188d05c684bd → p_a40b6d7dc865 (小田 栞)
@@ -31404,14 +31443,18 @@
 - `player-dedup`: 同一人物としてまとめた: p_189e2a95eeee → p_642f6c8dc881 (浅野裕紀)
 - `player-dedup`: 同一人物としてまとめた: p_18cd57c4b380 → p_ed86c2cd5207 (須田 愛美佳)
 - `player-dedup`: 同一人物としてまとめた: p_1918f4fdde64 → p_b22173cc5b66 (塩谷 凜太郎)
+- `player-dedup`: 同一人物としてまとめた: p_192c58d42c10 → p_a7ca720c84a3 (木暮凌太)
 - `player-dedup`: 同一人物としてまとめた: p_1959d238cd3c → p_50fbec37c5ed (齋藤 和瑛)
+- `player-dedup`: 同一人物としてまとめた: p_19b47871747b → p_31815f87eba2 (福崎凛々)
 - `player-dedup`: 同一人物としてまとめた: p_19f88f266704 → p_abef3810648f (香川ちよみ)
 - `player-dedup`: 同一人物としてまとめた: p_19fed87f3eb9 → p_28b2e59ee9b5 (新地 真美夏)
 - `player-dedup`: 同一人物としてまとめた: p_1a4576e920bc → p_f5da61efd010 (宮内美空)
 - `player-dedup`: 同一人物としてまとめた: p_1a6e46529ad3 → p_2216ccf8da05 (西脇優衣)
+- `player-dedup`: 同一人物としてまとめた: p_1ada68d25d04 → p_419fdeabf4b2 (中尾優月)
 - `player-dedup`: 同一人物としてまとめた: p_1ae3cc7b7803 → p_aa2109a530d7 (堀本奈菜)
 - `player-dedup`: 同一人物としてまとめた: p_1af2f94ac31c → p_b167ea84b064 (上野 琴美)
 - `player-dedup`: 同一人物としてまとめた: p_1b19b140ce42 → p_9179f6a1e173 (安川真琳)
+- `player-dedup`: 同一人物としてまとめた: p_1b2507e9d7ad → p_496a5e3cbb35 (長友 凜太郎)
 - `player-dedup`: 同一人物としてまとめた: p_1b269d2dba9c → p_7814caa51582 (田名田 嵩明)
 - `player-dedup`: 同一人物としてまとめた: p_1b2d0343a48d → p_bd591d42d952 (桜庭禄碩)
 - `player-dedup`: 同一人物としてまとめた: p_1b68f1a54a5a → p_c56a5f832f76 (寺山 晴登)
@@ -31427,6 +31470,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_1cb0df0fb220 → p_ee6c81710171 (叶 結衣)
 - `player-dedup`: 同一人物としてまとめた: p_1d519e161ffe → p_8313464704a4 (沖村 柊)
 - `player-dedup`: 同一人物としてまとめた: p_1e09d62b04ef → p_70229cb6df96 (佐野 夏奈)
+- `player-dedup`: 同一人物としてまとめた: p_1e0e42f63796 → p_16696b7b34b9 (マルシャデス山本怜央)
 - `player-dedup`: 同一人物としてまとめた: p_1e2f1c434d2a → p_ab1c1a61020e (片岡 由香)
 - `player-dedup`: 同一人物としてまとめた: p_1ea77915891a → p_44abdcad8c1b (細川 泰志)
 - `player-dedup`: 同一人物としてまとめた: p_1ee01c3eaed4 → p_5c49b06ffb63 (大賀愛娘)
@@ -31451,6 +31495,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_20fea29263ca → p_c2f06c142ead (髙田 圭一郎)
 - `player-dedup`: 同一人物としてまとめた: p_211e02f5f95c → p_883075dc5450 (末永 萌夏)
 - `player-dedup`: 同一人物としてまとめた: p_2122e8765c26 → p_0314e0c6308b (本間 渉)
+- `player-dedup`: 同一人物としてまとめた: p_213e75993816 → p_211fb2241ffa (岩田 愛里沙)
 - `player-dedup`: 同一人物としてまとめた: p_21440de21c7d → p_924758b46915 (細野 勇策)
 - `player-dedup`: 同一人物としてまとめた: p_2186ad0da366 → p_09303b1bc481 (河野海来)
 - `player-dedup`: 同一人物としてまとめた: p_2187044c22e0 → p_ddb8be6808be (小池愛莉)
@@ -31465,11 +31510,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_225829088688 → p_0314e0c6308b (本間 渉)
 - `player-dedup`: 同一人物としてまとめた: p_22b60cddece1 → p_4af1d8e19310 (大島 仁)
 - `player-dedup`: 同一人物としてまとめた: p_2324c0f49832 → p_be7369b532b9 (本田 恋華)
+- `player-dedup`: 同一人物としてまとめた: p_23407b39bfd4 → p_ab11b00dc09d (田中 澄南里)
 - `player-dedup`: 同一人物としてまとめた: p_235dcecc6dd4 → p_15fdda831040 (寺西飛香留)
 - `player-dedup`: 同一人物としてまとめた: p_238d0a958495 → p_061347fb642d (栁原星空)
 - `player-dedup`: 同一人物としてまとめた: p_23a5708bbc57 → p_916a5b67a260 (井土 裕介)
 - `player-dedup`: 同一人物としてまとめた: p_23d3e5c11fef → p_1e4375ee9ea1 (坂本 優心)
 - `player-dedup`: 同一人物としてまとめた: p_23f8fb45c20f → p_80f9245ed97d (皆吉 愛寿香)
+- `player-dedup`: 同一人物としてまとめた: p_23f9066849f7 → p_f585d642fd1e (吉川 奏風)
 - `player-dedup`: 同一人物としてまとめた: p_2400b2a906dd → p_bdab335aa3d7 (本橋史菜)
 - `player-dedup`: 同一人物としてまとめた: p_2402e0d06f52 → p_f5c44838b234 (赤瀬 新菜)
 - `player-dedup`: 同一人物としてまとめた: p_2409da60d09f → p_6db891fb7417 (髙坂信一郎)
@@ -31522,6 +31569,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_2b246ac58a3c → p_3d79b09c5b18 (仁木 卓磨)
 - `player-dedup`: 同一人物としてまとめた: p_2b55d3c008c2 → p_b35c69b4b1eb (丸山 夏蓮)
 - `player-dedup`: 同一人物としてまとめた: p_2b5c6416f9e8 → p_de537b0f9721 (荒井竜之進)
+- `player-dedup`: 同一人物としてまとめた: p_2b730c49bddd → p_6db3d2b2807d (髙野 愛姫)
 - `player-dedup`: 同一人物としてまとめた: p_2ba7922e6b04 → p_5e5385a85067 (井口雄斗)
 - `player-dedup`: 同一人物としてまとめた: p_2bd57d8b5d4d → p_14dda1672df6 (寺田 陽斗)
 - `player-dedup`: 同一人物としてまとめた: p_2c13e003b3ad → p_ea6133101db2 (大高優維)
@@ -31530,6 +31578,8 @@
 - `player-dedup`: 同一人物としてまとめた: p_2c8f1194a75d → p_fd47eb80ee02 (小山田 泰雅)
 - `player-dedup`: 同一人物としてまとめた: p_2ce434808f49 → p_fc7111899a53 (眞銅 彩加)
 - `player-dedup`: 同一人物としてまとめた: p_2cec79d737f4 → p_ff2673bdeb56 (前野拳志)
+- `player-dedup`: 同一人物としてまとめた: p_2cedaa52cec0 → p_83106ac543a9 (谷口 凜音)
+- `player-dedup`: 同一人物としてまとめた: p_2d1e55558d7d → p_d2dd653817ca (三瀬舞凜)
 - `player-dedup`: 同一人物としてまとめた: p_2d3c170ae381 → p_95401cbbc359 (岡田 大樹)
 - `player-dedup`: 同一人物としてまとめた: p_2d4fe657fbcd → p_9e550adeb9d2 (陀安楓)
 - `player-dedup`: 同一人物としてまとめた: p_2db2bd171896 → p_aac75e397fae (魚見 彩倉)
@@ -31542,10 +31592,12 @@
 - `player-dedup`: 同一人物としてまとめた: p_2e87de2a2a07 → p_a1345285f626 (江坂実桜)
 - `player-dedup`: 同一人物としてまとめた: p_2ea677e4328c → p_d3c85a77b08f (久我 健心)
 - `player-dedup`: 同一人物としてまとめた: p_2eb92a47c0f3 → p_531fb5791960 (小村 優太)
+- `player-dedup`: 同一人物としてまとめた: p_2ec0d37d7047 → p_433b5d58e29e (三浦 隆治)
 - `player-dedup`: 同一人物としてまとめた: p_2eee2e66032f → p_1d3d02e31ed3 (加藤 麗奈)
 - `player-dedup`: 同一人物としてまとめた: p_2f2001ed4106 → p_e1df5148ad91 (鷲尾菜花)
 - `player-dedup`: 同一人物としてまとめた: p_2f33759ae3b8 → p_71332fceb005 (池田 優斗)
 - `player-dedup`: 同一人物としてまとめた: p_2f3971914ab1 → p_4a2f66287cd0 (伊澤丈一郎)
+- `player-dedup`: 同一人物としてまとめた: p_2f3d4cf64f07 → p_b22173cc5b66 (塩谷 凜太郎)
 - `player-dedup`: 同一人物としてまとめた: p_2f5e9a23152e → p_bf58f5e7b870 (倉重 実風)
 - `player-dedup`: 同一人物としてまとめた: p_2fab74c8fb5d → p_72949bc6de6c (小島 玲人)
 - `player-dedup`: 同一人物としてまとめた: p_2fb7b6ab05f1 → p_8f0f5cd03953 (白木 康友)
@@ -31563,8 +31615,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_312c0fed6882 → p_abfb715fb223 (清水 莉理)
 - `player-dedup`: 同一人物としてまとめた: p_3203360af53c → p_125c82607ff9 (正宗 茉梨亜)
 - `player-dedup`: 同一人物としてまとめた: p_3207560ee675 → p_7d6695714bb7 (加藤 渉)
+- `player-dedup`: 同一人物としてまとめた: p_323804659bd7 → p_e711dc588947 (西山 知里)
 - `player-dedup`: 同一人物としてまとめた: p_3264e254ba51 → p_40e53e52f239 (小林 航大)
 - `player-dedup`: 同一人物としてまとめた: p_3278a86a9508 → p_bbdbcc47cc87 (松﨑 泰知)
+- `player-dedup`: 同一人物としてまとめた: p_32982d6a56c9 → p_f94f03fdc1e8 (原田愛美莉)
+- `player-dedup`: 同一人物としてまとめた: p_329df1f7627b → p_5a380d815ef0 (中村 凛)
 - `player-dedup`: 同一人物としてまとめた: p_32e9af441c62 → p_e232df3fdae1 (五十嵐 凛)
 - `player-dedup`: 同一人物としてまとめた: p_3301230b6878 → p_412c21a68954 (市元 紳一朗)
 - `player-dedup`: 同一人物としてまとめた: p_335fa2f20782 → p_c1cf4bab57ac (菊池 諒太郎)
@@ -31588,6 +31643,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_35a81a4e43d8 → p_6a45ec4374cd (樽井 友哉)
 - `player-dedup`: 同一人物としてまとめた: p_35c9a174106a → p_54437e67b877 (柴﨑 香凛)
 - `player-dedup`: 同一人物としてまとめた: p_35e9e4706ef2 → p_7cfef296e6f3 (高島琉)
+- `player-dedup`: 同一人物としてまとめた: p_3634fa122480 → p_41f60c78fed2 (臼田 涼音)
 - `player-dedup`: 同一人物としてまとめた: p_3690596527f6 → p_f65f54363cc7 (小田嶋 永遠)
 - `player-dedup`: 同一人物としてまとめた: p_36a10f7affbd → p_1a1ca566aa2e (藤崎蒼太)
 - `player-dedup`: 同一人物としてまとめた: p_36f7ee1927e6 → p_161429bbf1ec (田中 貫太)
@@ -31596,6 +31652,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_37bb0c747b0e → p_b00029259742 (大久保 友貴)
 - `player-dedup`: 同一人物としてまとめた: p_37bb6d5f1b18 → p_d5f280755bff (清丘俊)
 - `player-dedup`: 同一人物としてまとめた: p_37d4f64567a9 → p_758cf08cbf4a (川上 知夏)
+- `player-dedup`: 同一人物としてまとめた: p_3863ad45f83f → p_359b2bcb10ab (金子 愼之介)
 - `player-dedup`: 同一人物としてまとめた: p_386dba34fe63 → p_6f15af8c8df1 (三好将介)
 - `player-dedup`: 同一人物としてまとめた: p_386e63de01dd → p_864d4d7cda15 (久常 優樹)
 - `player-dedup`: 同一人物としてまとめた: p_38bc7695887d → p_06cc98ee9b10 (新井 陸大)
@@ -31605,12 +31662,15 @@
 - `player-dedup`: 同一人物としてまとめた: p_3965bcac8340 → p_8b70dcf5ea2b (上田 翔太)
 - `player-dedup`: 同一人物としてまとめた: p_3985a1bf7fba → p_575900a7db70 (山室日菜)
 - `player-dedup`: 同一人物としてまとめた: p_3993b0d00d5a → p_2216ccf8da05 (西脇優衣)
+- `player-dedup`: 同一人物としてまとめた: p_39973cb75542 → p_3765f46ab1af (マニックスジョイ明美)
+- `player-dedup`: 同一人物としてまとめた: p_399a96e06f19 → p_df83385c8130 (黒見勇太)
 - `player-dedup`: 同一人物としてまとめた: p_39bc8696aaee → p_b7793ce7745b (藤井 響)
 - `player-dedup`: 同一人物としてまとめた: p_39ec6fb79978 → p_13e9ac7b22b7 (横山 もも)
 - `player-dedup`: 同一人物としてまとめた: p_39f481f0cf98 → p_39c181452a00 (上田梨紗子)
 - `player-dedup`: 同一人物としてまとめた: p_3a65f822622c → p_586b55c34a1e (野澤 竜次)
 - `player-dedup`: 同一人物としてまとめた: p_3a8531d7079c → p_215fe5d3ac83 (小泉 星空斗)
 - `player-dedup`: 同一人物としてまとめた: p_3aae807bb276 → p_49b61937ddfc (朴 相大)
+- `player-dedup`: 同一人物としてまとめた: p_3ad21da6714c → p_2c0c1d620368 (川端 悠衣)
 - `player-dedup`: 同一人物としてまとめた: p_3af93d023f0f → p_77008f876496 (上道成生)
 - `player-dedup`: 同一人物としてまとめた: p_3b3191fdbe4e → p_1c7eac3b3030 (笠原慶太)
 - `player-dedup`: 同一人物としてまとめた: p_3b58ca18ef34 → p_1e581d5023bf (成田 光希)
@@ -31623,6 +31683,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_3d565eba13c4 → p_3ac158e80625 (中西 梨純)
 - `player-dedup`: 同一人物としてまとめた: p_3dc9e594910a → p_59644ea9b5da (金拿仕)
 - `player-dedup`: 同一人物としてまとめた: p_3e26a03f0b20 → p_fe7944e88c1b (川﨑 孔大郎)
+- `player-dedup`: 同一人物としてまとめた: p_3e56f21d9538 → p_9ac6477327b5 (大塚 恵冬)
 - `player-dedup`: 同一人物としてまとめた: p_3e66fac63d12 → p_8889c1d4e595 (小木野 太優)
 - `player-dedup`: 同一人物としてまとめた: p_3e92ddd30e42 → p_2dd5cc860c6e (須藤 晶)
 - `player-dedup`: 同一人物としてまとめた: p_3ef54f5c301a → p_3c4f815dbe78 (清水 唯斗)
@@ -31645,6 +31706,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_40fd987bd6ee → p_9442de52a7a8 (蓑手 陽和)
 - `player-dedup`: 同一人物としてまとめた: p_410e132ca0f0 → p_bf43316ef7f3 (山本 瑠奈)
 - `player-dedup`: 同一人物としてまとめた: p_414120d90cbe → p_44dc112d0688 (伊藤 せあら)
+- `player-dedup`: 同一人物としてまとめた: p_419fc171a5ad → p_17717826902f (中山 凜花)
 - `player-dedup`: 同一人物としてまとめた: p_41cc624faba5 → p_3b7a727a6065 (島川 桃子)
 - `player-dedup`: 同一人物としてまとめた: p_420f61baf96a → p_4ec21912b7b1 (内田 俊太郎)
 - `player-dedup`: 同一人物としてまとめた: p_424d43f1ffe8 → p_c0596d336c04 (原舞香)
@@ -31656,6 +31718,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_430586682351 → p_7afd4b043437 (戸張 美音)
 - `player-dedup`: 同一人物としてまとめた: p_434fb6876ec0 → p_c45bb4b09831 (柳谷ひよ)
 - `player-dedup`: 同一人物としてまとめた: p_43a611e6ecca → p_f290c8bc5588 (西山 大翔)
+- `player-dedup`: 同一人物としてまとめた: p_441ac962588b → p_919b38df44c1 (野中凜々子)
 - `player-dedup`: 同一人物としてまとめた: p_4423b99d685e → p_b4b14af055f2 (濱中祐輝)
 - `player-dedup`: 同一人物としてまとめた: p_4464555a841a → p_22e1267d5c2e (河合 慈英)
 - `player-dedup`: 同一人物としてまとめた: p_44647abe3b10 → p_84a399a6c7b6 (申 朋香)
@@ -31668,6 +31731,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_454e765fa3eb → p_868da1edb888 (後藤 彩吹)
 - `player-dedup`: 同一人物としてまとめた: p_455daddd4a2d → p_bd783b2a6c5d (高田将)
 - `player-dedup`: 同一人物としてまとめた: p_4560ee198e8b → p_f30d7de1b9f3 (池田 春樹)
+- `player-dedup`: 同一人物としてまとめた: p_45db63a8ddd6 → p_d9db38a687f3 (本間 一太)
 - `player-dedup`: 同一人物としてまとめた: p_460e3c9ea6c5 → p_260f0805c89b (上野 剣慎)
 - `player-dedup`: 同一人物としてまとめた: p_46200bc73317 → p_dc68ba539c59 (田仲 琉雅)
 - `player-dedup`: 同一人物としてまとめた: p_46306dfdfc9c → p_34483fe90bf0 (加藤 健正)
@@ -31676,9 +31740,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_46f526d441fd → p_67ab167b1aab (藤山 開晟)
 - `player-dedup`: 同一人物としてまとめた: p_4724802af27b → p_901624f8975d (河﨑 涼太)
 - `player-dedup`: 同一人物としてまとめた: p_472c7f2938fb → p_e60732a81a31 (平田 妃希)
+- `player-dedup`: 同一人物としてまとめた: p_4750901abdab → p_403a49cc196f (西浦凜汰朗)
 - `player-dedup`: 同一人物としてまとめた: p_47640e16794e → p_a4812296233e (中野 舞子)
 - `player-dedup`: 同一人物としてまとめた: p_4787d8074d01 → p_c264bfeee1a8 (文屋 快)
 - `player-dedup`: 同一人物としてまとめた: p_479f9f24b12d → p_204ab8fe949d (和泉 健太郎)
+- `player-dedup`: 同一人物としてまとめた: p_47fa6638e883 → p_75e9173ad2cc (堀川 雪花)
 - `player-dedup`: 同一人物としてまとめた: p_48073311361d → p_ba9cbba33e05 (山門莉子)
 - `player-dedup`: 同一人物としてまとめた: p_4809dd579c13 → p_afefad5b7aae (德永 歩)
 - `player-dedup`: 同一人物としてまとめた: p_4815e091369c → p_dbff81db577e (髙橋 海理)
@@ -31687,6 +31753,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_489bea2b7a6d → p_2e6f46827f63 (山﨑 晴稀)
 - `player-dedup`: 同一人物としてまとめた: p_48d1db7f8570 → p_05b420aa73c6 (佐藤 あおい)
 - `player-dedup`: 同一人物としてまとめた: p_495e52695a19 → p_4770c9def8f1 (加藤勇翔)
+- `player-dedup`: 同一人物としてまとめた: p_496280c5b62c → p_3186b4c03ca5 (中島 凛)
 - `player-dedup`: 同一人物としてまとめた: p_499577a6062a → p_1215eef11361 (朱美宇)
 - `player-dedup`: 同一人物としてまとめた: p_499894e49fe6 → p_c1cf4bab57ac (菊池 諒太郎)
 - `player-dedup`: 同一人物としてまとめた: p_49b9b973b2bb → p_a43506ee5383 (米原 海斗)
@@ -31697,6 +31764,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_4aea7a0e8ecb → p_f959924e1adb (岡野天馬)
 - `player-dedup`: 同一人物としてまとめた: p_4b01f4bc0d39 → p_3966e56eeba9 (山田 叡門)
 - `player-dedup`: 同一人物としてまとめた: p_4b7ac2b9100b → p_4ea76e596461 (斎藤 優空)
+- `player-dedup`: 同一人物としてまとめた: p_4bfd7f106fd4 → p_204b42c60d73 (足立 凜々花)
 - `player-dedup`: 同一人物としてまとめた: p_4c300717432f → p_3e364c022021 (近藤 莉子)
 - `player-dedup`: 同一人物としてまとめた: p_4c44a100b3ba → p_49c9c1c8baf2 (橋口仁海)
 - `player-dedup`: 同一人物としてまとめた: p_4c6192c0a303 → p_4d723d9b66ad (井戸川 純平)
@@ -31706,6 +31774,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_4d8d77e154ed → p_0e55f5642d90 (金岡杏実)
 - `player-dedup`: 同一人物としてまとめた: p_4de2e020e050 → p_534c7686d3d4 (茂苅 大)
 - `player-dedup`: 同一人物としてまとめた: p_4e0868ae6549 → p_e40a0590bfda (沖田悠輔)
+- `player-dedup`: 同一人物としてまとめた: p_4e426e8114a5 → p_dc98c088870f (田中海翔)
 - `player-dedup`: 同一人物としてまとめた: p_4e8a2d089d9e → p_f6d26f7bba1a (八田凱斗)
 - `player-dedup`: 同一人物としてまとめた: p_4e8e701ecefd → p_de40c81482d1 (中道 ゆい)
 - `player-dedup`: 同一人物としてまとめた: p_4ef310a3796d → p_228908214ba8 (茂木美桜)
@@ -31727,21 +31796,27 @@
 - `player-dedup`: 同一人物としてまとめた: p_513438d142ee → p_2050a71707c9 (後藤周治)
 - `player-dedup`: 同一人物としてまとめた: p_51512a2a3bf8 → p_dae1f554c306 (石岡 蒼太)
 - `player-dedup`: 同一人物としてまとめた: p_516093e97086 → p_26e56481cbce (高橋 黎)
+- `player-dedup`: 同一人物としてまとめた: p_51df39c7da98 → p_1ba3bc728fbd (谷水 優太)
 - `player-dedup`: 同一人物としてまとめた: p_51fecf0a84a0 → p_dd10d90a3e8e (濵渕 裕生)
 - `player-dedup`: 同一人物としてまとめた: p_524944eecdd5 → p_96dcb8f1ac6f (木下 護元)
 - `player-dedup`: 同一人物としてまとめた: p_5293adef84f5 → p_82b6fb544fd0 (佐々木 花虹)
 - `player-dedup`: 同一人物としてまとめた: p_5298cbce19c8 → p_485fff4941d7 (石橋 怜久)
 - `player-dedup`: 同一人物としてまとめた: p_530e572198b8 → p_fa3d61c5ce66 (奥田亮太朗)
 - `player-dedup`: 同一人物としてまとめた: p_53706bdbabd1 → p_47942ced4a53 (平山 拓美)
+- `player-dedup`: 同一人物としてまとめた: p_537823b38a3f → p_6a6e8e497d02 (小里 智也)
+- `player-dedup`: 同一人物としてまとめた: p_538144c46169 → p_c2ccb53ac7f9 (厳 惟依)
 - `player-dedup`: 同一人物としてまとめた: p_538ece70c119 → p_e2a4f0be409b (相山蓮音)
 - `player-dedup`: 同一人物としてまとめた: p_53b0e9f69c08 → p_0c82bb9e32e3 (富塚玲音)
+- `player-dedup`: 同一人物としてまとめた: p_53d319ed933d → p_04631dcca890 (石田 彦一朗)
 - `player-dedup`: 同一人物としてまとめた: p_5421a0fccbaf → p_65add199d8b2 (梅田 彩里)
 - `player-dedup`: 同一人物としてまとめた: p_5435eddf39a7 → p_5e1bdea73025 (玉城豪華)
 - `player-dedup`: 同一人物としてまとめた: p_544b6a0303cb → p_94b14d233ec7 (上霞希歩)
 - `player-dedup`: 同一人物としてまとめた: p_5450be2cd4b6 → p_7284913d2b44 (川﨑 燦)
+- `player-dedup`: 同一人物としてまとめた: p_547cad203fa1 → p_c8dc818da383 (大村祥太)
 - `player-dedup`: 同一人物としてまとめた: p_54a1aac8aed1 → p_13dcf4592f50 (目黒風)
 - `player-dedup`: 同一人物としてまとめた: p_54d0243f8c22 → p_4962dc629520 (佐野 美奈)
 - `player-dedup`: 同一人物としてまとめた: p_5526f9ac7100 → p_61b11b8be9ef (西川 紗加)
+- `player-dedup`: 同一人物としてまとめた: p_55578256621b → p_3ae98ee08cf0 (齋藤 里奈)
 - `player-dedup`: 同一人物としてまとめた: p_556f30625bcc → p_8b6c3d3c1bde (平田兼慎)
 - `player-dedup`: 同一人物としてまとめた: p_5576cf393587 → p_9183b5fc4d42 (中西 悠加)
 - `player-dedup`: 同一人物としてまとめた: p_557afcb73227 → p_c45bb4b09831 (柳谷ひよ)
@@ -31797,12 +31872,14 @@
 - `player-dedup`: 同一人物としてまとめた: p_5fb541e541e0 → p_433e1cff19c9 (池田 拓己)
 - `player-dedup`: 同一人物としてまとめた: p_5fdb1a728650 → p_acc2c408024b (塩路 千尋)
 - `player-dedup`: 同一人物としてまとめた: p_5feaa415e34a → p_a0f6de595f51 (安那 亜沙)
+- `player-dedup`: 同一人物としてまとめた: p_5ffc6cb162d5 → p_e205943be9ca (茅島 隆太)
 - `player-dedup`: 同一人物としてまとめた: p_60a3bf85ce9d → p_84b545c87064 (鈴木 陽彩)
 - `player-dedup`: 同一人物としてまとめた: p_60d20f7db6e6 → p_15b81819d513 (田中健太郎)
 - `player-dedup`: 同一人物としてまとめた: p_60ec8ac805d3 → p_a8d87664565f (山﨑駿)
 - `player-dedup`: 同一人物としてまとめた: p_613b2026b7d8 → p_dd475f446cb4 (杉山 来應)
 - `player-dedup`: 同一人物としてまとめた: p_616449e7bc9c → p_4820c4a20cca (中原拓飛)
 - `player-dedup`: 同一人物としてまとめた: p_6186f5257460 → p_42b079c02090 (川原莉緒)
+- `player-dedup`: 同一人物としてまとめた: p_618e6cf043aa → p_7bf7c69350dd (木村真帆)
 - `player-dedup`: 同一人物としてまとめた: p_6190b9371cc3 → p_1b84674141b6 (矢内一匡)
 - `player-dedup`: 同一人物としてまとめた: p_61a4ac747169 → p_e4f8db809ea7 (三上 花乃)
 - `player-dedup`: 同一人物としてまとめた: p_61ad7f3d3e50 → p_1785601e54ff (山崎 雄大)
@@ -31818,9 +31895,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_636640e1c59e → p_8d403aac99a8 (一江真希)
 - `player-dedup`: 同一人物としてまとめた: p_6396fd94a35d → p_6c6ca58a3283 (髙木 暢仁)
 - `player-dedup`: 同一人物としてまとめた: p_63cd97d4a261 → p_1518adaa0cf2 (佐々木 琉月)
+- `player-dedup`: 同一人物としてまとめた: p_63e928410a1e → p_f4da82584169 (田中 翔)
 - `player-dedup`: 同一人物としてまとめた: p_63e9e03d3252 → p_f00c8f79ef39 (荒木 清太郎)
 - `player-dedup`: 同一人物としてまとめた: p_63fd6cc2a0ab → p_23a39d557cd6 (吉本 龍斗)
 - `player-dedup`: 同一人物としてまとめた: p_6402013b038f → p_fee7a2322ff2 (竹川 雄喜)
+- `player-dedup`: 同一人物としてまとめた: p_640741b1261d → p_23e4fc322d3f (髙栁 守吏)
 - `player-dedup`: 同一人物としてまとめた: p_64097aaa0115 → p_c2662a4e46b0 (下川 恵都)
 - `player-dedup`: 同一人物としてまとめた: p_64182b5e29c9 → p_4fbef52c365f (熊裕大)
 - `player-dedup`: 同一人物としてまとめた: p_6435b4820bfb → p_5ac42792c771 (川﨑 智洋)
@@ -31832,9 +31911,12 @@
 - `player-dedup`: 同一人物としてまとめた: p_653c9a07edcd → p_6f68476953e4 (中川 成美)
 - `player-dedup`: 同一人物としてまとめた: p_657c54e0ce24 → p_87d2fd5e5cd9 (佐藤 心々)
 - `player-dedup`: 同一人物としてまとめた: p_6584ad5c9ebb → p_2846aca5d18b (松本 壱虎)
+- `player-dedup`: 同一人物としてまとめた: p_6589cffe55cb → p_1bad73dc7167 (エズデンシちなさ)
 - `player-dedup`: 同一人物としてまとめた: p_659baa35a634 → p_6682083a401d (伊東 百華)
 - `player-dedup`: 同一人物としてまとめた: p_65cde13ba8a7 → p_b81d0467341a (北田聖久)
+- `player-dedup`: 同一人物としてまとめた: p_65ffa705c204 → p_93e6067d0bda (矢内凜)
 - `player-dedup`: 同一人物としてまとめた: p_6604aec234f0 → p_abd8126ece8a (髙屋駿)
+- `player-dedup`: 同一人物としてまとめた: p_660c6633b36a → p_3a74abebaa0a (髙橋 明日香)
 - `player-dedup`: 同一人物としてまとめた: p_666b027714a7 → p_7775a9bc70d0 (篠﨑 夢叶)
 - `player-dedup`: 同一人物としてまとめた: p_66a8fed25be6 → p_7d7f109ca600 (光成 颯)
 - `player-dedup`: 同一人物としてまとめた: p_66c34c33bce4 → p_72c45fd400aa (井上 俊樹)
@@ -31858,6 +31940,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_6a4c9069d3b8 → p_d0d8daae76fa (田中 伸乃輔)
 - `player-dedup`: 同一人物としてまとめた: p_6a5243ffaa85 → p_8fe032456e2b (山中大輝)
 - `player-dedup`: 同一人物としてまとめた: p_6a5b67e7abf9 → p_9183b5fc4d42 (中西 悠加)
+- `player-dedup`: 同一人物としてまとめた: p_6a72f88a2661 → p_260306a9c529 (濵邉歩)
 - `player-dedup`: 同一人物としてまとめた: p_6a85d1022bbc → p_0d2e69b6e4d6 (神田 陽色)
 - `player-dedup`: 同一人物としてまとめた: p_6abac6649d4b → p_9b3afca2e528 (髙江 龍星)
 - `player-dedup`: 同一人物としてまとめた: p_6abdeed0fe48 → p_b8940129f4d3 (山本斎)
@@ -31872,8 +31955,10 @@
 - `player-dedup`: 同一人物としてまとめた: p_6c9de77487d2 → p_815372a89a53 (田中仁)
 - `player-dedup`: 同一人物としてまとめた: p_6cda7076efd3 → p_17bb91b30f01 (井上 大樹)
 - `player-dedup`: 同一人物としてまとめた: p_6cdab70fb666 → p_3d6d81af48f4 (北條 陽雲)
+- `player-dedup`: 同一人物としてまとめた: p_6d1d4dc536f3 → p_7cb3e3a51273 (藤代 成実)
 - `player-dedup`: 同一人物としてまとめた: p_6d2174866b86 → p_8b6c3d3c1bde (平田兼慎)
 - `player-dedup`: 同一人物としてまとめた: p_6d7502b76c02 → p_1cbcdde74cc0 (黒川 逸輝)
+- `player-dedup`: 同一人物としてまとめた: p_6d7c6ea750a5 → p_b39458cdebc4 (井上 咲羅)
 - `player-dedup`: 同一人物としてまとめた: p_6d86579e83fb → p_b04f045081bd (高木 美咲)
 - `player-dedup`: 同一人物としてまとめた: p_6da3dbb33942 → p_4ee0b2f610f5 (橋口心海)
 - `player-dedup`: 同一人物としてまとめた: p_6db25c584e5f → p_c25eb2373a6f (石岡 丈)
@@ -31897,9 +31982,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_70534f27f7ba → p_c04bbb74f778 (上田萌々香)
 - `player-dedup`: 同一人物としてまとめた: p_705895e95120 → p_313d6b4996f1 (松浦俊輔)
 - `player-dedup`: 同一人物としてまとめた: p_706a1ff4eafb → p_e1a4369b3521 (長谷川 虎之丞)
+- `player-dedup`: 同一人物としてまとめた: p_707c9617a8bf → p_05505f77b311 (熊谷 宇晴)
 - `player-dedup`: 同一人物としてまとめた: p_709dff281a39 → p_369bc8ebab8c (松島 拓海)
 - `player-dedup`: 同一人物としてまとめた: p_70ed45e8aada → p_6b67d0fdf2e8 (石田優輝)
 - `player-dedup`: 同一人物としてまとめた: p_7124ddf88b2a → p_eadab13a9fed (木崎 哉汰)
+- `player-dedup`: 同一人物としてまとめた: p_71327b43f83c → p_50fbec37c5ed (齋藤 和瑛)
 - `player-dedup`: 同一人物としてまとめた: p_71c39a1b5d65 → p_cf4e6af50b9c (角田 寧音)
 - `player-dedup`: 同一人物としてまとめた: p_71c99a5a3270 → p_d81636ee30c8 (髙岸 鈴)
 - `player-dedup`: 同一人物としてまとめた: p_720a0e06f900 → p_b9fd07d1436e (久常 涼)
@@ -31910,14 +31997,17 @@
 - `player-dedup`: 同一人物としてまとめた: p_7306f22cf2b6 → p_f3be3f81aa0c (伊藤泰良)
 - `player-dedup`: 同一人物としてまとめた: p_732631280b70 → p_e6eca81e59cf (多良間伸平)
 - `player-dedup`: 同一人物としてまとめた: p_73298ff2e7b1 → p_72cfdc309bed (西山 陽斗)
+- `player-dedup`: 同一人物としてまとめた: p_73377bbad14e → p_93cbb5e21bad (浦 理玖史)
 - `player-dedup`: 同一人物としてまとめた: p_7373e2b6c49b → p_0afe9a45804e (垣 美穂)
 - `player-dedup`: 同一人物としてまとめた: p_739c1bea8e6d → p_aaf51e18dc97 (田川日々海)
 - `player-dedup`: 同一人物としてまとめた: p_73a7ae66e349 → p_8f79a160da8d (吉沢 己咲)
 - `player-dedup`: 同一人物としてまとめた: p_73d6a643181c → p_dbff81db577e (髙橋 海理)
 - `player-dedup`: 同一人物としてまとめた: p_73f767413411 → p_4a2f66287cd0 (伊澤丈一郎)
+- `player-dedup`: 同一人物としてまとめた: p_74048da0756e → p_d55997ea86b1 (五十嵐 優)
 - `player-dedup`: 同一人物としてまとめた: p_743de9af8dae → p_c2dd7f2837d0 (加藤 巴琉)
 - `player-dedup`: 同一人物としてまとめた: p_7446214d73bd → p_dcc324b301df (松山 りな)
 - `player-dedup`: 同一人物としてまとめた: p_746a7811968c → p_b0ece714edb2 (三本木実桜)
+- `player-dedup`: 同一人物としてまとめた: p_7487e144ab8d → p_2d60603a3047 (申 東宙)
 - `player-dedup`: 同一人物としてまとめた: p_74bdf1c98cef → p_ee6c81710171 (叶 結衣)
 - `player-dedup`: 同一人物としてまとめた: p_7511e0df2726 → p_0afe9a45804e (垣 美穂)
 - `player-dedup`: 同一人物としてまとめた: p_752006a839c7 → p_37ffced86819 (井戸川 奈摘)
@@ -31965,9 +32055,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_7aa035cc2684 → p_db439ed023d0 (卜部陽久)
 - `player-dedup`: 同一人物としてまとめた: p_7aa3ca79ba2a → p_625bfb016416 (大崎 心美)
 - `player-dedup`: 同一人物としてまとめた: p_7aa7b8b4ff03 → p_214cf92b826d (大金 夏美)
+- `player-dedup`: 同一人物としてまとめた: p_7abc22a29bb2 → p_435183ba6ce8 (武井大也)
 - `player-dedup`: 同一人物としてまとめた: p_7b068039ea09 → p_9183b5fc4d42 (中西 悠加)
 - `player-dedup`: 同一人物としてまとめた: p_7b07fe1ade5f → p_337cdfc47cf7 (渡辺櫂人)
 - `player-dedup`: 同一人物としてまとめた: p_7b8e2629e2ce → p_294735761f6f (小松里緒)
+- `player-dedup`: 同一人物としてまとめた: p_7bca29e68382 → p_682391911107 (小谷 海斗)
 - `player-dedup`: 同一人物としてまとめた: p_7bca49b2fb45 → p_6ec32c95989e (林田 万輪)
 - `player-dedup`: 同一人物としてまとめた: p_7bd12d1344df → p_49a55ecd22ca (中村 有希)
 - `player-dedup`: 同一人物としてまとめた: p_7bdebba43ac8 → p_4e28b18d346c (原田 大空)
@@ -31983,6 +32075,8 @@
 - `player-dedup`: 同一人物としてまとめた: p_7ce627b5ea78 → p_08985c90052f (後藤周冶)
 - `player-dedup`: 同一人物としてまとめた: p_7ceb1a1388ae → p_7ec06f6166d9 (大久保 花)
 - `player-dedup`: 同一人物としてまとめた: p_7d1ff7a5acce → p_ae5522bf1829 (井関千悟)
+- `player-dedup`: 同一人物としてまとめた: p_7d4997f341bc → p_25a08665e1a6 (ゴヴォロヴスキー 大河)
+- `player-dedup`: 同一人物としてまとめた: p_7d9049dba1f9 → p_21b1b74f370d (吉田 慎之介)
 - `player-dedup`: 同一人物としてまとめた: p_7db1ae5e1633 → p_55dd56e3ba52 (中野 麟太朗)
 - `player-dedup`: 同一人物としてまとめた: p_7dd4e60ed65d → p_b3c259f8fa45 (山中 頌)
 - `player-dedup`: 同一人物としてまとめた: p_7e5fdc71095d → p_41b2860cfecb (平山 航之)
@@ -31991,13 +32085,18 @@
 - `player-dedup`: 同一人物としてまとめた: p_7f7c6f0a8b81 → p_13c507702aa5 (木村 太一)
 - `player-dedup`: 同一人物としてまとめた: p_7f9637b583c5 → p_a95a05fa32bc (坂倉拓未)
 - `player-dedup`: 同一人物としてまとめた: p_7fb1ca3004ac → p_606f11804dfe (桐生 慎太郎)
+- `player-dedup`: 同一人物としてまとめた: p_7ff1c335f8e0 → p_48743e65f201 (本田愛来)
 - `player-dedup`: 同一人物としてまとめた: p_801af5336f69 → p_050e9e99e699 (園田 柚稀)
 - `player-dedup`: 同一人物としてまとめた: p_8041179bb9a8 → p_e8c5625d2c92 (神永 直輝)
 - `player-dedup`: 同一人物としてまとめた: p_806864cebfda → p_b81d0467341a (北田聖久)
 - `player-dedup`: 同一人物としてまとめた: p_806d145551ef → p_40e53e52f239 (小林 航大)
 - `player-dedup`: 同一人物としてまとめた: p_80f7dbb5fa4f → p_c1cf4bab57ac (菊池 諒太郎)
+- `player-dedup`: 同一人物としてまとめた: p_810f353490e6 → p_58652b77c218 (齊藤妙)
 - `player-dedup`: 同一人物としてまとめた: p_81167b9cc243 → p_36d9971721e4 (新垣 くらら)
+- `player-dedup`: 同一人物としてまとめた: p_8122948510df → p_f953babce395 (橋本圭市)
 - `player-dedup`: 同一人物としてまとめた: p_81321d6cf800 → p_e51d27b0d237 (杉﨑 優人)
+- `player-dedup`: 同一人物としてまとめた: p_816360eb2e2a → p_01f21fe485f4 (滝川茉凜)
+- `player-dedup`: 同一人物としてまとめた: p_817c32948d48 → p_369bc8ebab8c (松島 拓海)
 - `player-dedup`: 同一人物としてまとめた: p_819200456317 → p_3e051ceb0f7d (松尾 桃子)
 - `player-dedup`: 同一人物としてまとめた: p_819825802723 → p_1b8e0394d5a5 (守山 真央)
 - `player-dedup`: 同一人物としてまとめた: p_81acfce14c27 → p_1adb77d2ec1c (渡邊 優人)
@@ -32018,16 +32117,21 @@
 - `player-dedup`: 同一人物としてまとめた: p_842b37d87afc → p_c47dbc0232c7 (山川 ルナ)
 - `player-dedup`: 同一人物としてまとめた: p_8438e910a719 → p_1145e1909f97 (向井 七海)
 - `player-dedup`: 同一人物としてまとめた: p_8447e652494a → p_b3d5df4a6fcb (米山 遼)
-- `player-dedup`: 同一人物としてまとめた: p_846be4acd324 → p_640741b1261d (高柳 守吏)
+- `player-dedup`: 同一人物としてまとめた: p_846be4acd324 → p_23e4fc322d3f (髙栁 守吏)
 - `player-dedup`: 同一人物としてまとめた: p_84853e336a84 → p_557652bde254 (小林 夢羽)
 - `player-dedup`: 同一人物としてまとめた: p_8490d740c2f8 → p_f80262042cd3 (梅川 真里)
 - `player-dedup`: 同一人物としてまとめた: p_84c66c14c51a → p_b8b3fc2da33d (玉木 海凪)
 - `player-dedup`: 同一人物としてまとめた: p_84d6b10ddf09 → p_7c33fcaf632e (山嵜千加良)
+- `player-dedup`: 同一人物としてまとめた: p_84ed3eddbf07 → p_25a08665e1a6 (ゴヴォロヴスキー 大河)
 - `player-dedup`: 同一人物としてまとめた: p_852609296b26 → p_7308aa0b9b02 (日下瑞貴)
+- `player-dedup`: 同一人物としてまとめた: p_85305bebb4da → p_7dc4e7bc94bb (南田 佳凛)
+- `player-dedup`: 同一人物としてまとめた: p_8581029ed648 → p_a48bd390e826 (田邊 武士)
 - `player-dedup`: 同一人物としてまとめた: p_8591991ab663 → p_06c95f78cd84 (岩谷 奏)
 - `player-dedup`: 同一人物としてまとめた: p_859dc45c2c52 → p_7d5856112691 (上野 陸)
+- `player-dedup`: 同一人物としてまとめた: p_85a32a9ab912 → p_53a95ee28b2a (栁川 藤次郎)
 - `player-dedup`: 同一人物としてまとめた: p_85ca8f833281 → p_6410ae848361 (横山 元気)
 - `player-dedup`: 同一人物としてまとめた: p_85e3716c0039 → p_8245505bdd24 (髙山 大維志)
+- `player-dedup`: 同一人物としてまとめた: p_8635ce9ee4b0 → p_bd591d42d952 (桜庭禄碩)
 - `player-dedup`: 同一人物としてまとめた: p_867cf6f6dddc → p_c68f8c0ec786 (廣田直人)
 - `player-dedup`: 同一人物としてまとめた: p_869a06ea1ac7 → p_852ba0a7cb09 (上村 竜太)
 - `player-dedup`: 同一人物としてまとめた: p_86a0805c5edb → p_3fbb8cc0eb88 (森 愉生)
@@ -32046,14 +32150,18 @@
 - `player-dedup`: 同一人物としてまとめた: p_87d47e4d1657 → p_c0e2661f15f9 (浅井 晴太)
 - `player-dedup`: 同一人物としてまとめた: p_880413d8433a → p_606f11804dfe (桐生 慎太郎)
 - `player-dedup`: 同一人物としてまとめた: p_88099b191f80 → p_31fd79242760 (後藤 樹生)
+- `player-dedup`: 同一人物としてまとめた: p_884c65621d74 → p_61687d2e02ef (鈴木 みなみ)
 - `player-dedup`: 同一人物としてまとめた: p_8890b89b329e → p_0ef1a206a23d (尾関 彩美悠)
+- `player-dedup`: 同一人物としてまとめた: p_88b444651c28 → p_059fd2332eb6 (竹原 佳吾)
 - `player-dedup`: 同一人物としてまとめた: p_88b7400abab0 → p_a2ccedb48e0b (松島 生龍)
 - `player-dedup`: 同一人物としてまとめた: p_893b88a029cf → p_57ba0b858ebc (平山 心暖)
 - `player-dedup`: 同一人物としてまとめた: p_897a2022c779 → p_0ef1a206a23d (尾関 彩美悠)
 - `player-dedup`: 同一人物としてまとめた: p_89ae66db997a → p_aec32e99f29f (布目 紅羽)
 - `player-dedup`: 同一人物としてまとめた: p_89ba2b6322d3 → p_dfc056c94359 (佐々木 しおり)
 - `player-dedup`: 同一人物としてまとめた: p_8a5be9257dfd → p_922c273cd903 (植田梨奈)
+- `player-dedup`: 同一人物としてまとめた: p_8a8f7ee0beef → p_82179e382631 (古賀 凛子)
 - `player-dedup`: 同一人物としてまとめた: p_8aa308a44473 → p_7d5856112691 (上野 陸)
+- `player-dedup`: 同一人物としてまとめた: p_8af47933522f → p_5215241fa530 (高垣玲雄)
 - `player-dedup`: 同一人物としてまとめた: p_8b09d6a46bae → p_c401da16c93b (金岡 璃古)
 - `player-dedup`: 同一人物としてまとめた: p_8b12151585bd → p_1f6be7789952 (野村 昂生)
 - `player-dedup`: 同一人物としてまとめた: p_8b143883e548 → p_1026d2b863f5 (山田 倖太郎)
@@ -32070,6 +32178,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_8cd535c818ff → p_2c0c1d620368 (川端 悠衣)
 - `player-dedup`: 同一人物としてまとめた: p_8cf7bebc58ad → p_dcc324b301df (松山 りな)
 - `player-dedup`: 同一人物としてまとめた: p_8d06ef4cbeba → p_350197c894ba (岡田 拓也)
+- `player-dedup`: 同一人物としてまとめた: p_8d295cdff966 → p_70c0907f6326 (山﨑 壮真)
 - `player-dedup`: 同一人物としてまとめた: p_8d6e912fa109 → p_a54a8212c96a (高尾 翔)
 - `player-dedup`: 同一人物としてまとめた: p_8d9d9b3489dc → p_d9db867fc828 (中道 まい)
 - `player-dedup`: 同一人物としてまとめた: p_8dc51ff33d06 → p_60dd0ac02fb6 (神谷 至道)
@@ -32082,6 +32191,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_8e834780937d → p_1a2929919aee (花下苺)
 - `player-dedup`: 同一人物としてまとめた: p_8e924b79c89c → p_d8d0d87fdab1 (赤石愛花)
 - `player-dedup`: 同一人物としてまとめた: p_8eefc5fbd39c → p_cb2a0c0e4f40 (倉島 麻緒)
+- `player-dedup`: 同一人物としてまとめた: p_8f37df2020d2 → p_7be4217f223d (中窪 凛)
 - `player-dedup`: 同一人物としてまとめた: p_8fb98bc58f53 → p_32550ee052ee (山本武蔵)
 - `player-dedup`: 同一人物としてまとめた: p_8fce08b55415 → p_a6cd6ee7fa17 (佐々木 史奈)
 - `player-dedup`: 同一人物としてまとめた: p_8fd3bb476f6b → p_586b55c34a1e (野澤 竜次)
@@ -32092,6 +32202,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_908639e76474 → p_a72afb416855 (長谷川 貴優)
 - `player-dedup`: 同一人物としてまとめた: p_909e8f919893 → p_3382f844996b (近藤 直杜)
 - `player-dedup`: 同一人物としてまとめた: p_912bb6f0341d → p_4ee0b2f610f5 (橋口心海)
+- `player-dedup`: 同一人物としてまとめた: p_913fbb738f04 → p_a67b857e801c (濱中 翔梧)
 - `player-dedup`: 同一人物としてまとめた: p_91bf6e57f64e → p_7b58f45342bb (唐下 明徒)
 - `player-dedup`: 同一人物としてまとめた: p_91dae28efdc8 → p_228908214ba8 (茂木美桜)
 - `player-dedup`: 同一人物としてまとめた: p_92146fc6c681 → p_2f0311b3f5b8 (福留 京介)
@@ -32114,6 +32225,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_93b59f8078e3 → p_f154bd843950 (伯耆田晴太)
 - `player-dedup`: 同一人物としてまとめた: p_93b6f6f13e1c → p_70d88af96948 (村中良蘭)
 - `player-dedup`: 同一人物としてまとめた: p_93d9db51947e → p_4e28b18d346c (原田 大空)
+- `player-dedup`: 同一人物としてまとめた: p_93e028b1b366 → p_a3b3b82fb1c6 (西山 修生)
 - `player-dedup`: 同一人物としてまとめた: p_93f35ed1d753 → p_e6eca81e59cf (多良間伸平)
 - `player-dedup`: 同一人物としてまとめた: p_9472b06e9f61 → p_dba63c5d6227 (小山内 亜泉)
 - `player-dedup`: 同一人物としてまとめた: p_948efdc40e8a → p_8c2b21320758 (小野里 リア)
@@ -32126,6 +32238,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_955634e426a7 → p_4b3d4a2ee093 (菊地 りお)
 - `player-dedup`: 同一人物としてまとめた: p_957cb0857801 → p_4750571d30f7 (鈴木 柊里)
 - `player-dedup`: 同一人物としてまとめた: p_95f8ce076919 → p_8bad13c54e5e (東出 大雅)
+- `player-dedup`: 同一人物としてまとめた: p_96140bab4b7a → p_261c404c0469 (岩国 佑来)
 - `player-dedup`: 同一人物としてまとめた: p_964f8588cc9c → p_196c07965d51 (福武 采実)
 - `player-dedup`: 同一人物としてまとめた: p_967af54f6e15 → p_49bf2fc00aec (水野 優)
 - `player-dedup`: 同一人物としてまとめた: p_96a9eb9bc3bd → p_89c8b2579bc7 (西田 侑生)
@@ -32144,7 +32257,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_98b8435f04a0 → p_dbe29c24f349 (小松莉杏)
 - `player-dedup`: 同一人物としてまとめた: p_98c2d24d725c → p_a24b6b04a227 (小野 貴之)
 - `player-dedup`: 同一人物としてまとめた: p_98efc01f0c00 → p_8b45837d4267 (筆本翔太)
-- `player-dedup`: 同一人物としてまとめた: p_996d31510b73 → p_bf168eaf9641 (寺西 遼馬)
+- `player-dedup`: 同一人物としてまとめた: p_996d31510b73 → p_52ca88f67b95 (寺⻄ 遼馬)
 - `player-dedup`: 同一人物としてまとめた: p_9984c6e68804 → p_bf58f5e7b870 (倉重 実風)
 - `player-dedup`: 同一人物としてまとめた: p_99a251ece013 → p_8b2fff1a4f72 (藤田 侑)
 - `player-dedup`: 同一人物としてまとめた: p_99be5b4b3457 → p_922b1652b59a (金子 桃果)
@@ -32158,6 +32271,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_9b07e0a28228 → p_628971ab6935 (竹内 麗花)
 - `player-dedup`: 同一人物としてまとめた: p_9b4683e9fdd7 → p_e6cff97ee795 (土屋 愁)
 - `player-dedup`: 同一人物としてまとめた: p_9b4bb71dbffe → p_ea536fb1a3fa (小島 駿斗)
+- `player-dedup`: 同一人物としてまとめた: p_9b5c3b67a7de → p_179f7ad8f9d6 (廣瀬太一)
 - `player-dedup`: 同一人物としてまとめた: p_9b73b43994d1 → p_5d272e22f963 (髙橋 美羽)
 - `player-dedup`: 同一人物としてまとめた: p_9b7d3523a43e → p_88591d7275bb (上田 涼真)
 - `player-dedup`: 同一人物としてまとめた: p_9b86b7173fe4 → p_8a235c9cd722 (髙橋 勇郎)
@@ -32187,12 +32301,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_9e098479c013 → p_4253744dc30b (南沢弥)
 - `player-dedup`: 同一人物としてまとめた: p_9e0bb861e83b → p_0b54b98752fd (吉岡 瑞葵)
 - `player-dedup`: 同一人物としてまとめた: p_9e37f0fb5800 → p_b5d5859b149e (上村 大和)
+- `player-dedup`: 同一人物としてまとめた: p_9e477bbb2dd4 → p_e2fa70f307cb (貞永 葵生)
 - `player-dedup`: 同一人物としてまとめた: p_9e79cd36264b → p_23a39d557cd6 (吉本 龍斗)
 - `player-dedup`: 同一人物としてまとめた: p_9eb50e2556ad → p_06e43dc8d586 (宮城柚)
 - `player-dedup`: 同一人物としてまとめた: p_9ee00a8446af → p_0ec6af534a01 (竹ノ内 南)
 - `player-dedup`: 同一人物としてまとめた: p_9ef337563545 → p_7ac4670b5c9f (室坂彩葉)
-- `player-dedup`: 同一人物としてまとめた: p_9f0df1f34a24 → p_a7450e0def29 (大嶋 港)
 - `player-dedup`: 同一人物としてまとめた: p_9f278fb68e52 → p_09a0755cb7a2 (小川 うらら)
+- `player-dedup`: 同一人物としてまとめた: p_9f66d8d3de54 → p_183495bb5563 (圓角育未)
 - `player-dedup`: 同一人物としてまとめた: p_9fb75cd094fa → p_69122c2e7fb2 (崎村光生)
 - `player-dedup`: 同一人物としてまとめた: p_a023e9e56c7a → p_2195f96601bf (高原 花奈)
 - `player-dedup`: 同一人物としてまとめた: p_a0752bd9deb3 → p_db9f276246e0 (中村 悠大)
@@ -32207,6 +32322,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_a156e2996f73 → p_03c14ee31888 (村田朋香)
 - `player-dedup`: 同一人物としてまとめた: p_a17030b622ce → p_cb77522afcf9 (上野 菜々子)
 - `player-dedup`: 同一人物としてまとめた: p_a17703561efa → p_cff3cd2cbbc5 (坂本 遥)
+- `player-dedup`: 同一人物としてまとめた: p_a193a13f27e9 → p_8acc96d05973 (黑﨑美羽)
 - `player-dedup`: 同一人物としてまとめた: p_a1ce9d91c461 → p_fbe601e623ab (武廣 えみり)
 - `player-dedup`: 同一人物としてまとめた: p_a2111cebcf33 → p_94d1f9e06fc0 (髙橋 幸久)
 - `player-dedup`: 同一人物としてまとめた: p_a2238492a37c → p_f59758657549 (山田 龍之介)
@@ -32236,16 +32352,19 @@
 - `player-dedup`: 同一人物としてまとめた: p_a502f5b9cc31 → p_192c959e1301 (小山内祐太)
 - `player-dedup`: 同一人物としてまとめた: p_a51d16950932 → p_0016dfbe95c3 (工藤 妙奈)
 - `player-dedup`: 同一人物としてまとめた: p_a5595f70120d → p_d63a8b21eff6 (古澤 築)
+- `player-dedup`: 同一人物としてまとめた: p_a57d3a2dbb91 → p_04e0cfc57902 (中橋 隆慶)
 - `player-dedup`: 同一人物としてまとめた: p_a5ed1b6f83ba → p_11d9203c0ed9 (伊東 海太)
 - `player-dedup`: 同一人物としてまとめた: p_a65019ffb9ec → p_ab5791567b21 (松岡龍也)
 - `player-dedup`: 同一人物としてまとめた: p_a66328a5040f → p_6446ce6fa8cb (岡崎 錬)
 - `player-dedup`: 同一人物としてまとめた: p_a67b43cb564f → p_cf98ce55c7f2 (村田 幸大郎)
 - `player-dedup`: 同一人物としてまとめた: p_a6ae7e1dce8f → p_c2f06c142ead (髙田 圭一郎)
+- `player-dedup`: 同一人物としてまとめた: p_a6ff7da3dfe8 → p_9f9098704518 (斎藤 隼人)
 - `player-dedup`: 同一人物としてまとめた: p_a714d0740d60 → p_dac3d90334ea (平井悠登)
 - `player-dedup`: 同一人物としてまとめた: p_a721da45d2b4 → p_97291dbf098f (野地 陽向)
 - `player-dedup`: 同一人物としてまとめた: p_a7341c942a89 → p_bf6091f5997a (松山 翼)
 - `player-dedup`: 同一人物としてまとめた: p_a73d46208b92 → p_a0c33ea52045 (石井 菜花)
 - `player-dedup`: 同一人物としてまとめた: p_a7538c90e187 → p_b4ddb458763c (和田 良太)
+- `player-dedup`: 同一人物としてまとめた: p_a784b8a8214f → p_1ebdbfe3597c (大村 仁乃)
 - `player-dedup`: 同一人物としてまとめた: p_a796547b62c8 → p_2a44444e18a0 (熊澤 愛)
 - `player-dedup`: 同一人物としてまとめた: p_a798a709d115 → p_1f981841e819 (有薗 純)
 - `player-dedup`: 同一人物としてまとめた: p_a7a769f7d063 → p_85df0bb1bc31 (平井 大雅)
@@ -32263,6 +32382,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_a8a76e04c9bf → p_17717826902f (中山 凜花)
 - `player-dedup`: 同一人物としてまとめた: p_a8b030737703 → p_2ff33f3dda35 (横山 愛華)
 - `player-dedup`: 同一人物としてまとめた: p_a916233f8199 → p_ff5bd5250f1d (祗園 美衣菜)
+- `player-dedup`: 同一人物としてまとめた: p_a931afafa5f2 → p_29192fec6536 (清本 美波)
 - `player-dedup`: 同一人物としてまとめた: p_a94cc6abe68f → p_f48b98928636 (岩川礼央)
 - `player-dedup`: 同一人物としてまとめた: p_a9700687954e → p_06c668bf104c (町田虎汰朗)
 - `player-dedup`: 同一人物としてまとめた: p_a9d977a616bc → p_35a6fd6596d1 (西田茉楓)
@@ -32287,6 +32407,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_ac50790098fb → p_33bd629728d0 (池田 侑羅)
 - `player-dedup`: 同一人物としてまとめた: p_ac6454e891d9 → p_e1940aea4193 (鏡綱世)
 - `player-dedup`: 同一人物としてまとめた: p_ac884d34bfbf → p_d2dc066a3a3c (大音 優也)
+- `player-dedup`: 同一人物としてまとめた: p_ac986d082d76 → p_a4efaf2c840b (五月女 愛來)
 - `player-dedup`: 同一人物としてまとめた: p_acd05a3fa9ff → p_97291dbf098f (野地 陽向)
 - `player-dedup`: 同一人物としてまとめた: p_ad0705428024 → p_cf10f318c9f9 (今渕 将翔)
 - `player-dedup`: 同一人物としてまとめた: p_ad192da8ec16 → p_a4812296233e (中野 舞子)
@@ -32298,6 +32419,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_adc21d3d850e → p_a28a8211eb97 (関柚花)
 - `player-dedup`: 同一人物としてまとめた: p_adf14392b4c6 → p_42d96fae752e (酒井 遼也)
 - `player-dedup`: 同一人物としてまとめた: p_adfb651f3a42 → p_7a2992d03b94 (村田 朱絵里)
+- `player-dedup`: 同一人物としてまとめた: p_ae0263aead15 → p_00e91cfe7a79 (佐藤 ミラー)
 - `player-dedup`: 同一人物としてまとめた: p_ae0abb8397a4 → p_194f81035a84 (山本 裕也)
 - `player-dedup`: 同一人物としてまとめた: p_ae1562fbcc55 → p_bd581c61ecea (真庭 光花)
 - `player-dedup`: 同一人物としてまとめた: p_ae445a589b9d → p_8ca35fc89a73 (増田 雄飛)
@@ -32341,17 +32463,22 @@
 - `player-dedup`: 同一人物としてまとめた: p_b411fb4529e9 → p_ebdde413b2dc (安田 祐香)
 - `player-dedup`: 同一人物としてまとめた: p_b4193be39fcd → p_bb33d973e011 (髙木 綾夏)
 - `player-dedup`: 同一人物としてまとめた: p_b4632ae75da3 → p_a23743269f27 (古江 彩佳)
+- `player-dedup`: 同一人物としてまとめた: p_b4b0491b8915 → p_b4eb6b112069 (齊藤 耕太)
+- `player-dedup`: 同一人物としてまとめた: p_b4e37e9a9459 → p_186e8234c096 (渋野暉璃子)
+- `player-dedup`: 同一人物としてまとめた: p_b4f8cebb6185 → p_42b07261833b (田邊 凜羽)
 - `player-dedup`: 同一人物としてまとめた: p_b52466d953d6 → p_2c529a89ea06 (花田 結希乃)
 - `player-dedup`: 同一人物としてまとめた: p_b528280834dc → p_888870ba95a3 (江川 琴実)
 - `player-dedup`: 同一人物としてまとめた: p_b5de60b4af5c → p_2f8015f9d83c (小笠原 瑞季)
 - `player-dedup`: 同一人物としてまとめた: p_b5ea583c9c29 → p_f58cf2362cf4 (森田 就子)
 - `player-dedup`: 同一人物としてまとめた: p_b602d233781f → p_f9d4049db195 (中西 絵里奈)
 - `player-dedup`: 同一人物としてまとめた: p_b603bab2ddcb → p_88fcc1507ce4 (髙橋 巨基)
+- `player-dedup`: 同一人物としてまとめた: p_b6345f6e236b → p_ee5db7b89e06 (松本 凜子)
 - `player-dedup`: 同一人物としてまとめた: p_b69ea9258137 → p_617762983f0a (島田 ゆら)
 - `player-dedup`: 同一人物としてまとめた: p_b6c1ea219c4e → p_3df3f93c0e6f (和田凱斗)
-- `player-dedup`: 同一人物としてまとめた: p_b6c6a80b952b → p_6589cffe55cb (ｴｽﾞﾃﾞﾝｼちなさ)
+- `player-dedup`: 同一人物としてまとめた: p_b6c6a80b952b → p_1bad73dc7167 (エズデンシちなさ)
 - `player-dedup`: 同一人物としてまとめた: p_b6dfe6efac61 → p_d628da0d93c6 (林 あいこ)
 - `player-dedup`: 同一人物としてまとめた: p_b6e8e5662d96 → p_af0d496d5d9c (下村 丈治)
+- `player-dedup`: 同一人物としてまとめた: p_b72a7444c72d → p_bd581c61ecea (真庭 光花)
 - `player-dedup`: 同一人物としてまとめた: p_b75452de7157 → p_7ac4670b5c9f (室坂彩葉)
 - `player-dedup`: 同一人物としてまとめた: p_b76d0ff46981 → p_a56d74fabdfd (水尻 大貴)
 - `player-dedup`: 同一人物としてまとめた: p_b79254a4e3fb → p_03469d83e127 (髙尾淳仁)
@@ -32372,6 +32499,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_b99d7019ee38 → p_a366386d5e62 (清本 貴秀)
 - `player-dedup`: 同一人物としてまとめた: p_b9b1986f105a → p_55dd56e3ba52 (中野 麟太朗)
 - `player-dedup`: 同一人物としてまとめた: p_b9d96f3ab1c9 → p_13a3acfb2f5a (佐川佳帆)
+- `player-dedup`: 同一人物としてまとめた: p_ba1b21635020 → p_bc20804eb0cd (関本 悠希)
 - `player-dedup`: 同一人物としてまとめた: p_ba2e19dd2d4f → p_dbe29c24f349 (小松莉杏)
 - `player-dedup`: 同一人物としてまとめた: p_baa725937571 → p_b76a7c5e8963 (上原 嘉連)
 - `player-dedup`: 同一人物としてまとめた: p_bab32af0c6f7 → p_ad6a648cfe6f (竹川加寿斗)
@@ -32388,8 +32516,12 @@
 - `player-dedup`: 同一人物としてまとめた: p_bcabe60c15a2 → p_b8af4c57b698 (吉行 アムロ)
 - `player-dedup`: 同一人物としてまとめた: p_bcc12933e6ca → p_49a55ecd22ca (中村 有希)
 - `player-dedup`: 同一人物としてまとめた: p_bcc912759895 → p_bd783b2a6c5d (高田将)
+- `player-dedup`: 同一人物としてまとめた: p_bcfb3c6fa6bb → p_5f2c946bbef3 (廣木 直翔)
+- `player-dedup`: 同一人物としてまとめた: p_bcfff43d17cb → p_d84e0b785652 (吉村克徳)
 - `player-dedup`: 同一人物としてまとめた: p_bd6710dc4c04 → p_2e8fa54afd4c (須江 唯加)
 - `player-dedup`: 同一人物としてまとめた: p_bd9fd61ab3f6 → p_606f11804dfe (桐生 慎太郎)
+- `player-dedup`: 同一人物としてまとめた: p_bdccad3f3015 → p_54437e67b877 (柴﨑 香凛)
+- `player-dedup`: 同一人物としてまとめた: p_bdf175816286 → p_2ac68e1e8f7a (圓角有希)
 - `player-dedup`: 同一人物としてまとめた: p_bdff464bbf40 → p_5cb2ec9ea1c2 (髙木 希晄)
 - `player-dedup`: 同一人物としてまとめた: p_be1f7db0394b → p_d863761a59a8 (森笠夢菜)
 - `player-dedup`: 同一人物としてまとめた: p_be4b31ba2aaa → p_04335e63cb88 (澤田 響)
@@ -32397,10 +32529,12 @@
 - `player-dedup`: 同一人物としてまとめた: p_bea0e72b4920 → p_ccc34608528b (山崎太喜)
 - `player-dedup`: 同一人物としてまとめた: p_bece0db98927 → p_7d7f109ca600 (光成 颯)
 - `player-dedup`: 同一人物としてまとめた: p_bece8a51e1d3 → p_8f8a23c848a5 (佐野 円梨)
+- `player-dedup`: 同一人物としてまとめた: p_bf168eaf9641 → p_52ca88f67b95 (寺⻄ 遼馬)
 - `player-dedup`: 同一人物としてまとめた: p_bf16ec3d7aac → p_2d0f087ef426 (八木 佑弥)
 - `player-dedup`: 同一人物としてまとめた: p_bf2bff4dec5e → p_ec2974a30f9d (島岡 聖)
 - `player-dedup`: 同一人物としてまとめた: p_bf3898c67d45 → p_02d6123de078 (友添一成)
 - `player-dedup`: 同一人物としてまとめた: p_bf4a3e88b57e → p_05aff4debd03 (江﨑 日奈)
+- `player-dedup`: 同一人物としてまとめた: p_bfa5c77c8fda → p_de6c5beac4c8 (大藪 優凛)
 - `player-dedup`: 同一人物としてまとめた: p_bff8bb90464c → p_25c73155e68f (岩井 聡季)
 - `player-dedup`: 同一人物としてまとめた: p_c014f613b819 → p_edce42b584d1 (高倉 瑠伊)
 - `player-dedup`: 同一人物としてまとめた: p_c0335436b0e7 → p_72f310d8db94 (長田美紀)
@@ -32418,6 +32552,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_c1e897b2246f → p_43a5aecd50c9 (石橋 澄空)
 - `player-dedup`: 同一人物としてまとめた: p_c1f15b05f292 → p_bd591d42d952 (桜庭禄碩)
 - `player-dedup`: 同一人物としてまとめた: p_c2376ccdfe68 → p_1b98b3eec8b0 (小林江梨子)
+- `player-dedup`: 同一人物としてまとめた: p_c24655c2cf47 → p_9ea60abcd703 (鈴木 隆太)
 - `player-dedup`: 同一人物としてまとめた: p_c25f60891a4a → p_ec2974a30f9d (島岡 聖)
 - `player-dedup`: 同一人物としてまとめた: p_c2619143d66f → p_9425a5c44118 (永江 綾)
 - `player-dedup`: 同一人物としてまとめた: p_c264ca86190e → p_c7f74e41c6c3 (近藤愛)
@@ -32492,10 +32627,11 @@
 - `player-dedup`: 同一人物としてまとめた: p_cd74d9da60c2 → p_235616d84fcf (落合 凌)
 - `player-dedup`: 同一人物としてまとめた: p_cd843e5c1a29 → p_4593dcfcf790 (呉屋 陽星)
 - `player-dedup`: 同一人物としてまとめた: p_cd876cad8955 → p_18799dd7d3bf (高木 りおん)
+- `player-dedup`: 同一人物としてまとめた: p_cd910a95a3b1 → p_fef7acad6591 (千田 萌花)
 - `player-dedup`: 同一人物としてまとめた: p_cdb6f799d8e9 → p_c24a35be5c10 (岡崎 亜優)
 - `player-dedup`: 同一人物としてまとめた: p_cded945d36b6 → p_3a44005969a5 (江口琴遥)
 - `player-dedup`: 同一人物としてまとめた: p_cdef7880f438 → p_72ec90f66e8f (野々瀬 圭)
-- `player-dedup`: 同一人物としてまとめた: p_ce8a5f845938 → p_9f66d8d3de54 (円角 育未)
+- `player-dedup`: 同一人物としてまとめた: p_ce8a5f845938 → p_183495bb5563 (圓角育未)
 - `player-dedup`: 同一人物としてまとめた: p_ce8fa2d69e9d → p_2d4667f470c4 (大石敦也)
 - `player-dedup`: 同一人物としてまとめた: p_ce989912f660 → p_9f38b25d7d79 (髙木 楓夏)
 - `player-dedup`: 同一人物としてまとめた: p_cf0c16f6866a → p_c7153d628616 (井上 聡大)
@@ -32508,6 +32644,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_cfd0bea3ea09 → p_67d6b06d0383 (下家 秀平)
 - `player-dedup`: 同一人物としてまとめた: p_d03f4c46a29d → p_2195f96601bf (高原 花奈)
 - `player-dedup`: 同一人物としてまとめた: p_d0680406192d → p_5d198e573593 (横内 優奈)
+- `player-dedup`: 同一人物としてまとめた: p_d07e35b466b0 → p_3ef238249494 (竹井 一起)
 - `player-dedup`: 同一人物としてまとめた: p_d085ac704438 → p_a8b618072719 (光部 集)
 - `player-dedup`: 同一人物としてまとめた: p_d0980aa57384 → p_161429bbf1ec (田中 貫太)
 - `player-dedup`: 同一人物としてまとめた: p_d0d96ec6cbf6 → p_f00227f62794 (田畑 蓮)
@@ -32516,7 +32653,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_d1228d4cf7a3 → p_8c8498227a71 (前有梨菜)
 - `player-dedup`: 同一人物としてまとめた: p_d1532ecb885d → p_31b7f5700977 (野村 壮志)
 - `player-dedup`: 同一人物としてまとめた: p_d17db4316aa6 → p_b3c259f8fa45 (山中 頌)
-- `player-dedup`: 同一人物としてまとめた: p_d1a712c6cc17 → p_bdf175816286 (円角有希)
+- `player-dedup`: 同一人物としてまとめた: p_d1a712c6cc17 → p_2ac68e1e8f7a (圓角有希)
 - `player-dedup`: 同一人物としてまとめた: p_d1ce5d13b666 → p_eada3c6f64a8 (唐木田梨乃)
 - `player-dedup`: 同一人物としてまとめた: p_d1e8025ea98d → p_4c5c12058b66 (小林 壱成)
 - `player-dedup`: 同一人物としてまとめた: p_d2078eba3afe → p_06cc98ee9b10 (新井 陸大)
@@ -32535,6 +32672,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_d3b679d374b7 → p_45e43063faae (山田地愛)
 - `player-dedup`: 同一人物としてまとめた: p_d3d807e3c027 → p_34483fe90bf0 (加藤 健正)
 - `player-dedup`: 同一人物としてまとめた: p_d3f9ac82523c → p_8ca35fc89a73 (増田 雄飛)
+- `player-dedup`: 同一人物としてまとめた: p_d438021d0b88 → p_72f9baed26fd (香川 凛央)
 - `player-dedup`: 同一人物としてまとめた: p_d4398a0ec608 → p_ea0aba8119ef (松尾慈亮)
 - `player-dedup`: 同一人物としてまとめた: p_d46895de6408 → p_4d27091a71d9 (町屋 朱理)
 - `player-dedup`: 同一人物としてまとめた: p_d47083539a5d → p_8d9c836d6591 (坂本 大賀)
@@ -32545,6 +32683,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_d58db4c89c1c → p_79b4e283eb89 (藤原 れあ)
 - `player-dedup`: 同一人物としてまとめた: p_d59f3bb83f58 → p_101b1fa6bb59 (佐藤巡)
 - `player-dedup`: 同一人物としてまとめた: p_d5dd3740bfe8 → p_382cdf0fda9e (西村 優菜)
+- `player-dedup`: 同一人物としてまとめた: p_d5f0a2c278f3 → p_9f8c3ad75ba3 (田村 萌来美)
 - `player-dedup`: 同一人物としてまとめた: p_d5f90805d44e → p_b5475602f21e (髙橋美琴)
 - `player-dedup`: 同一人物としてまとめた: p_d61cc102eead → p_5d4599e32b09 (永井 夢亜)
 - `player-dedup`: 同一人物としてまとめた: p_d64be5ad3c3b → p_a7ec124a1b8f (渡部 琉矢)
@@ -32568,7 +32707,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_d95bdce76785 → p_cb282cb10ede (滝田 詠夢)
 - `player-dedup`: 同一人物としてまとめた: p_d96ddf7ee804 → p_be556c331f8e (山田泰誠)
 - `player-dedup`: 同一人物としてまとめた: p_d9a2fb64678d → p_b0a0aa87dd7f (中西 風香)
-- `player-dedup`: 同一人物としてまとめた: p_d9eea73d8858 → p_b81203957a73 (香川 倫穂)
 - `player-dedup`: 同一人物としてまとめた: p_da09b69a32c1 → p_82d53d03ac48 (福田 孔思)
 - `player-dedup`: 同一人物としてまとめた: p_da0f6160facc → p_69122c2e7fb2 (崎村光生)
 - `player-dedup`: 同一人物としてまとめた: p_da2a6469ddd0 → p_d307ce93c2bf (三木瑛蓮)
@@ -32582,10 +32720,12 @@
 - `player-dedup`: 同一人物としてまとめた: p_dbdb9d4de857 → p_9c892268f623 (千葉 楽)
 - `player-dedup`: 同一人物としてまとめた: p_dbf09501e6c2 → p_87d2fd5e5cd9 (佐藤 心々)
 - `player-dedup`: 同一人物としてまとめた: p_dc1c668db7ea → p_7e3e36d63cb8 (細田 詩織)
+- `player-dedup`: 同一人物としてまとめた: p_dc27ef2dcca8 → p_3dea3468a877 (川上慶也)
 - `player-dedup`: 同一人物としてまとめた: p_dc376ff6dfd0 → p_9550c87ebefa (吉田 好輝)
 - `player-dedup`: 同一人物としてまとめた: p_dc46f9335c9c → p_befdd8b59aee (鈴木 友渚)
 - `player-dedup`: 同一人物としてまとめた: p_dc57f5a7374d → p_484fc7986003 (小櫻 陸)
 - `player-dedup`: 同一人物としてまとめた: p_dc5e9cd6a1c0 → p_bd9693cd137f (井村 栄斗)
+- `player-dedup`: 同一人物としてまとめた: p_dce7280cc2b4 → p_c2f06c142ead (髙田 圭一郎)
 - `player-dedup`: 同一人物としてまとめた: p_dcfaf6b8b8c9 → p_205acbef2bb6 (宮浦 拓都)
 - `player-dedup`: 同一人物としてまとめた: p_dd22bb2509a6 → p_14ae9ea1044a (岩本丞弘)
 - `player-dedup`: 同一人物としてまとめた: p_dd421e0ca513 → p_90097c2c2ea2 (藤野 蒼來)
@@ -32605,35 +32745,43 @@
 - `player-dedup`: 同一人物としてまとめた: p_de8ee29745d1 → p_e01e7f2bc2d0 (多田柊凛)
 - `player-dedup`: 同一人物としてまとめた: p_de959e3aa47d → p_3d6d81af48f4 (北條 陽雲)
 - `player-dedup`: 同一人物としてまとめた: p_deca1787a91f → p_3cb47f901b8d (河合 嶺)
-- `player-dedup`: 同一人物としてまとめた: p_df087dbac5fa → p_e0b0dbd7298b (多田 柊凜)
+- `player-dedup`: 同一人物としてまとめた: p_df087dbac5fa → p_e01e7f2bc2d0 (多田柊凛)
+- `player-dedup`: 同一人物としてまとめた: p_df3962638f08 → p_47d71213d728 (山本 龍之介)
 - `player-dedup`: 同一人物としてまとめた: p_df64c4387e40 → p_4902a421b5b6 (梅田 唯花)
 - `player-dedup`: 同一人物としてまとめた: p_df8d5ce2d5c9 → p_eada3c6f64a8 (唐木田梨乃)
 - `player-dedup`: 同一人物としてまとめた: p_dfa8ee084760 → p_ec1f839b2728 (藤田 一平)
 - `player-dedup`: 同一人物としてまとめた: p_dfab93abcc83 → p_0c82bb9e32e3 (富塚玲音)
+- `player-dedup`: 同一人物としてまとめた: p_dfc9bc867d64 → p_55e7d1a07375 (平野 誠一)
 - `player-dedup`: 同一人物としてまとめた: p_dfee3eb925d2 → p_96a451e330ec (赤石 拓斗)
 - `player-dedup`: 同一人物としてまとめた: p_e05feeb59089 → p_f6d26f7bba1a (八田凱斗)
 - `player-dedup`: 同一人物としてまとめた: p_e07ab1929639 → p_45b59f5f9e71 (中村光希)
+- `player-dedup`: 同一人物としてまとめた: p_e0b0dbd7298b → p_e01e7f2bc2d0 (多田柊凛)
 - `player-dedup`: 同一人物としてまとめた: p_e0b982dce1c7 → p_03213877a0f0 (松岡美咲)
 - `player-dedup`: 同一人物としてまとめた: p_e0c33d6f60c3 → p_82e79bcbb94a (藤田 かれん)
 - `player-dedup`: 同一人物としてまとめた: p_e0eb730e7bc1 → p_341d577ab6d1 (中田大賀)
+- `player-dedup`: 同一人物としてまとめた: p_e12c113e0db0 → p_04a909c0c5dc (岡田 隼輔)
 - `player-dedup`: 同一人物としてまとめた: p_e12d4dd0c4cd → p_40b9da87750a (石川 怜奈)
 - `player-dedup`: 同一人物としてまとめた: p_e13ab4d5e3f5 → p_f65f54363cc7 (小田嶋 永遠)
 - `player-dedup`: 同一人物としてまとめた: p_e13c02ace63c → p_5234436e2dd9 (久保美愛鈴)
 - `player-dedup`: 同一人物としてまとめた: p_e14a37ba40cd → p_673eb3ec3947 (久永 萌々香)
+- `player-dedup`: 同一人物としてまとめた: p_e167ca1310d3 → p_059f5253692b (馬城颯士)
 - `player-dedup`: 同一人物としてまとめた: p_e185e7e2d27d → p_3a15725327b8 (関藤 侑嗣)
 - `player-dedup`: 同一人物としてまとめた: p_e1c5a84d7ae1 → p_de5bace00ba1 (高橋 一真)
 - `player-dedup`: 同一人物としてまとめた: p_e216c1f1230f → p_8e74f3b48e5d (幅 小夏)
 - `player-dedup`: 同一人物としてまとめた: p_e24acc252c0e → p_852b1eac3896 (神道優奈)
+- `player-dedup`: 同一人物としてまとめた: p_e2571c9a6189 → p_de336882c2cd (斉藤 光)
 - `player-dedup`: 同一人物としてまとめた: p_e25d94598570 → p_93038ed06df8 (岩切 美空)
 - `player-dedup`: 同一人物としてまとめた: p_e27c9a213465 → p_4f6fa09eb1f9 (岩崎俊憲)
 - `player-dedup`: 同一人物としてまとめた: p_e293f9d44a89 → p_fede35df3828 (太田 若那)
 - `player-dedup`: 同一人物としてまとめた: p_e2c373f803e1 → p_7a681a9fe06d (森島 萌乃華)
 - `player-dedup`: 同一人物としてまとめた: p_e3023326257d → p_45dca629f80f (奥田 七菜)
+- `player-dedup`: 同一人物としてまとめた: p_e31a5cfc7b73 → p_25a08665e1a6 (ゴヴォロヴスキー 大河)
 - `player-dedup`: 同一人物としてまとめた: p_e31b7d7c7e3a → p_5b5c05a25fbf (中川聖太)
 - `player-dedup`: 同一人物としてまとめた: p_e3293dede5d1 → p_864d4d7cda15 (久常 優樹)
 - `player-dedup`: 同一人物としてまとめた: p_e33490eaaead → p_f00c8f79ef39 (荒木 清太郎)
 - `player-dedup`: 同一人物としてまとめた: p_e3435e287d39 → p_4d1bfa221af5 (飯室清春)
 - `player-dedup`: 同一人物としてまとめた: p_e361d94dff9d → p_a3f9a185fa81 (長谷川 希愛)
+- `player-dedup`: 同一人物としてまとめた: p_e381f4e138ff → p_bd591d42d952 (桜庭禄碩)
 - `player-dedup`: 同一人物としてまとめた: p_e3bd9461b504 → p_2ed3d7ab6943 (小寺 大佑)
 - `player-dedup`: 同一人物としてまとめた: p_e3cddf4bd0ae → p_0876153fcdc9 (山邊 一徳)
 - `player-dedup`: 同一人物としてまとめた: p_e43586f23120 → p_cb22e2377ebb (倉元 沙和)
@@ -32650,6 +32798,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_e4fcda295297 → p_e75cc63d8067 (長嶺 勝斗)
 - `player-dedup`: 同一人物としてまとめた: p_e551b79d669f → p_edc6e0cb9311 (岩谷楓花)
 - `player-dedup`: 同一人物としてまとめた: p_e5a33e1be755 → p_c72ce3248056 (千葉 堅)
+- `player-dedup`: 同一人物としてまとめた: p_e5ca2733c55b → p_a0e39276612a (西本 真優)
 - `player-dedup`: 同一人物としてまとめた: p_e5fa238e6a50 → p_819ef7927f8f (渡邉康生)
 - `player-dedup`: 同一人物としてまとめた: p_e642f565848c → p_a48bd390e826 (田邊 武士)
 - `player-dedup`: 同一人物としてまとめた: p_e66be87755a3 → p_059f5253692b (馬城颯士)
@@ -32657,11 +32806,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_e678f991df9f → p_0b1ac28dd3a6 (矢野 仁貴)
 - `player-dedup`: 同一人物としてまとめた: p_e6799d0ab0a3 → p_39af3324d89b (平原 颯太)
 - `player-dedup`: 同一人物としてまとめた: p_e6a8dd8edb0d → p_e71d78c07103 (佐相 ことみ)
+- `player-dedup`: 同一人物としてまとめた: p_e6b9e3df8252 → p_673eb3ec3947 (久永 萌々香)
 - `player-dedup`: 同一人物としてまとめた: p_e6e696684358 → p_587d3f3fed0a (木村勇吾)
 - `player-dedup`: 同一人物としてまとめた: p_e7111176f844 → p_ddbc2bf93a1c (武内 擢真)
 - `player-dedup`: 同一人物としてまとめた: p_e72a5b29e4db → p_6f36d9679ef9 (松山 茉生)
 - `player-dedup`: 同一人物としてまとめた: p_e7eab199e681 → p_a76aee3d91c0 (宮内 大遥)
 - `player-dedup`: 同一人物としてまとめた: p_e7f3277400b8 → p_b76a7c5e8963 (上原 嘉連)
+- `player-dedup`: 同一人物としてまとめた: p_e7fbb72502ea → p_0e01cfabc46a (柿澤 琢真)
 - `player-dedup`: 同一人物としてまとめた: p_e8373cf0feca → p_3db2da054c01 (小泉文乃)
 - `player-dedup`: 同一人物としてまとめた: p_e896ecdb41a6 → p_4db02e02dfe2 (秦 悠栞)
 - `player-dedup`: 同一人物としてまとめた: p_e8a06f3f1433 → p_a2c5b92fab9e (今井健)
@@ -32689,12 +32840,16 @@
 - `player-dedup`: 同一人物としてまとめた: p_ebd3eb966f23 → p_9211fd970365 (幸田 彩里)
 - `player-dedup`: 同一人物としてまとめた: p_ebdb8109c84b → p_ac38fc43198e (工藤 鈴夏)
 - `player-dedup`: 同一人物としてまとめた: p_ebddc932cee4 → p_72ec90f66e8f (野々瀬 圭)
+- `player-dedup`: 同一人物としてまとめた: p_ebeeca03ca4a → p_72915698cdda (山西 昴)
 - `player-dedup`: 同一人物としてまとめた: p_ec12b011759d → p_83a6676c893d (河北 拓真)
-- `player-dedup`: 同一人物としてまとめた: p_ec4474d3d647 → p_329df1f7627b (中村 凜)
+- `player-dedup`: 同一人物としてまとめた: p_ec4474d3d647 → p_5a380d815ef0 (中村 凛)
+- `player-dedup`: 同一人物としてまとめた: p_ec7c3804beaa → p_c901fcbc9ee5 (松谷 崇嗣)
 - `player-dedup`: 同一人物としてまとめた: p_ec8956e7d486 → p_44ba028ff15c (松田夏月輝)
 - `player-dedup`: 同一人物としてまとめた: p_ec999f988876 → p_31093b1edd50 (山下莉奈)
 - `player-dedup`: 同一人物としてまとめた: p_ec9d719f3671 → p_6f36d9679ef9 (松山 茉生)
 - `player-dedup`: 同一人物としてまとめた: p_ed522f21bd8c → p_13a3acfb2f5a (佐川佳帆)
+- `player-dedup`: 同一人物としてまとめた: p_ed6add4580d6 → p_9b51ba636ee3 (新地 凛太朗)
+- `player-dedup`: 同一人物としてまとめた: p_ed92116236c0 → p_061347fb642d (栁原星空)
 - `player-dedup`: 同一人物としてまとめた: p_eda4efb6d918 → p_96b5c722ced1 (鈴木 夏瑠)
 - `player-dedup`: 同一人物としてまとめた: p_edde774ce177 → p_eadab13a9fed (木崎 哉汰)
 - `player-dedup`: 同一人物としてまとめた: p_ee5821d75dd9 → p_08c4f9db1f41 (寺田雄哉)
@@ -32710,15 +32865,17 @@
 - `player-dedup`: 同一人物としてまとめた: p_efa9f283a095 → p_a6cd6ee7fa17 (佐々木 史奈)
 - `player-dedup`: 同一人物としてまとめた: p_efdf80d500e0 → p_ad6a648cfe6f (竹川加寿斗)
 - `player-dedup`: 同一人物としてまとめた: p_f03a35b47492 → p_5499997b82a1 (樽本桜)
-- `player-dedup`: 同一人物としてまとめた: p_f0639380b5d8 → p_bdccad3f3015 (柴﨑香凜)
+- `player-dedup`: 同一人物としてまとめた: p_f0639380b5d8 → p_54437e67b877 (柴﨑 香凛)
 - `player-dedup`: 同一人物としてまとめた: p_f06a1f6d564a → p_f5cbfbe28c7f (川口 充志)
 - `player-dedup`: 同一人物としてまとめた: p_f0810e1d3310 → p_b3b303bacdd8 (岡﨑 煌稀)
 - `player-dedup`: 同一人物としてまとめた: p_f091b1a1ab5e → p_6db1711894b8 (渡邊 桜紫)
+- `player-dedup`: 同一人物としてまとめた: p_f0a8830a2486 → p_9d570f8714f8 (藤澤 諒)
 - `player-dedup`: 同一人物としてまとめた: p_f0edef0ec6bf → p_57cc9a24c4c4 (髙田 嘩琳)
 - `player-dedup`: 同一人物としてまとめた: p_f10cf85f3468 → p_6eb4cdd11423 (高田英太郎)
 - `player-dedup`: 同一人物としてまとめた: p_f13474d0e81c → p_0cdd75758a50 (髙岡 龍)
 - `player-dedup`: 同一人物としてまとめた: p_f17d4b40d5a8 → p_ee1d71560492 (淺井 勇志)
 - `player-dedup`: 同一人物としてまとめた: p_f18175a7abc6 → p_dab6cf2f6a4c (峰澤 碩志)
+- `player-dedup`: 同一人物としてまとめた: p_f1872a973f06 → p_1bdfdba18316 (戸髙 玲奈)
 - `player-dedup`: 同一人物としてまとめた: p_f1a337bdfd9b → p_ee35d9b97c50 (岩﨑 星乃)
 - `player-dedup`: 同一人物としてまとめた: p_f29389cda7e4 → p_6488c0ce96f2 (山﨑 義也)
 - `player-dedup`: 同一人物としてまとめた: p_f2a35dcabb17 → p_04337f409aeb (小林 希紗姫)
@@ -32726,10 +32883,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_f2c01c65d827 → p_98ac394e6d60 (須崎日愛)
 - `player-dedup`: 同一人物としてまとめた: p_f2c607d7cd61 → p_687edef328e2 (松枝未倖)
 - `player-dedup`: 同一人物としてまとめた: p_f2d8bc3683fe → p_b11a02106acf (秋葉 怜奈)
+- `player-dedup`: 同一人物としてまとめた: p_f2ed488cff87 → p_14ad0851c514 (鈴木ジェナ愛)
 - `player-dedup`: 同一人物としてまとめた: p_f2f5cd25ace1 → p_4098750cef80 (稲垣 百花)
 - `player-dedup`: 同一人物としてまとめた: p_f31a3835ee31 → p_587d3f3fed0a (木村勇吾)
+- `player-dedup`: 同一人物としてまとめた: p_f3abf05c9c66 → p_fe1fa25e781d (比良田 凜子)
 - `player-dedup`: 同一人物としてまとめた: p_f3d188b37bd8 → p_161429bbf1ec (田中 貫太)
 - `player-dedup`: 同一人物としてまとめた: p_f431449d28a0 → p_6db891fb7417 (髙坂信一郎)
+- `player-dedup`: 同一人物としてまとめた: p_f4579415a7cc → p_9dc02346ac81 (林 愛輝美)
 - `player-dedup`: 同一人物としてまとめた: p_f49e004cda54 → p_b26dde5c0906 (田浦 玄尋)
 - `player-dedup`: 同一人物としてまとめた: p_f4a9ffa4aa8e → p_6992560aa4a6 (坂本 佳祐)
 - `player-dedup`: 同一人物としてまとめた: p_f4edb46e0134 → p_22e08e623ca7 (青山 ゆずゆ)
@@ -32754,6 +32914,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_f7787f9a79e2 → p_42a5c6028296 (阿形 凌央)
 - `player-dedup`: 同一人物としてまとめた: p_f7b12f85a215 → p_9163fafe905d (金子 舜)
 - `player-dedup`: 同一人物としてまとめた: p_f7b4e1f27a88 → p_b71544405445 (逢坂 遥)
+- `player-dedup`: 同一人物としてまとめた: p_f7d2cac3fe1e → p_4b54a1a1ef79 (大久保 麻波浪)
 - `player-dedup`: 同一人物としてまとめた: p_f81420300114 → p_e880dd4843b5 (寺尾悠希)
 - `player-dedup`: 同一人物としてまとめた: p_f83b76c62597 → p_42a5c6028296 (阿形 凌央)
 - `player-dedup`: 同一人物としてまとめた: p_f84b6b34f0e1 → p_2a23fa2328d1 (美麗 智志)
@@ -32774,7 +32935,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_f9ebe405d095 → p_96bd2bc4459f (首藤 姫奈)
 - `player-dedup`: 同一人物としてまとめた: p_fa017349426e → p_0e67c25b081d (真鍋 和馬)
 - `player-dedup`: 同一人物としてまとめた: p_fa1016eec31a → p_a708c3ca1524 (墨谷そら)
-- `player-dedup`: 同一人物としてまとめた: p_fa1a91b13abd → p_65ffa705c204 (矢内凛)
+- `player-dedup`: 同一人物としてまとめた: p_fa1a91b13abd → p_93e6067d0bda (矢内凜)
 - `player-dedup`: 同一人物としてまとめた: p_fa617a367bc6 → p_2a033915f792 (川合 玲那)
 - `player-dedup`: 同一人物としてまとめた: p_fa6693f89f13 → p_976c23097614 (宇佐見涼)
 - `player-dedup`: 同一人物としてまとめた: p_fa7b3c481dfc → p_3aa7d572e2d5 (山下莉奈)
@@ -32799,6 +32960,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_feddc152ec6e → p_110e664c77c9 (清本 貴秀)
 - `player-dedup`: 同一人物としてまとめた: p_fee6e1b74201 → p_b0f0fb422663 (梅本 りさ)
 - `player-dedup`: 同一人物としてまとめた: p_feec2be7cdc0 → p_f17a426590bb (畑凪咲)
+- `player-dedup`: 同一人物としてまとめた: p_fef2c832e0f0 → p_dd10d90a3e8e (濵渕 裕生)
 - `player-dedup`: 同一人物としてまとめた: p_ff002cc18f77 → p_f5bedd6d37b9 (森上 耀介)
 - `player-dedup`: 同一人物としてまとめた: p_ff1d386789a7 → p_1d820e629460 (田中 天晴)
 - `player-dedup`: 同一人物としてまとめた: p_ff6f9f455692 → p_33e44e255d9a (鳥海 颯汰)

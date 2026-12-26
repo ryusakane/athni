@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { CollegeTable, type CollegeRow } from "@/components/colleges/college-table";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import { focusPlayersSince2016, latestRanking, listColleges, rankingSeason, rosterSummary } from "@/lib/colleges/queries";
+import { focusPlayersSince2016, internationalSummary, latestRanking, listColleges, rankingSeason, rosterSummary } from "@/lib/colleges/queries";
 import type { College, ProgramGender, Ranking } from "@/lib/colleges/types";
 import { formatDate } from "@/lib/golf/format";
 
@@ -19,11 +19,14 @@ function programCell(college: College, gender: ProgramGender) {
   const program = college.programs.find((p) => p.gender === gender);
   if (!program) return null;
   const roster = program.roster.length ? rosterSummary(program) : null;
+  const intl = roster ? internationalSummary(program) : null;
   const ranking = latestRanking(program);
   return {
     rank: ranking?.rank ?? null,
     season: ranking ? rankingSeason(ranking) : null,
     roster: roster?.total ?? null,
+    intlShare: intl?.share ?? null,
+    intlOverCap: (intl?.overCap ?? 0) > 0,
     japanese: roster?.japanese.length ?? 0,
     japaneseSince2016: focusPlayersSince2016(program),
     collected: program.roster.length > 0 || program.coaches.length > 0,

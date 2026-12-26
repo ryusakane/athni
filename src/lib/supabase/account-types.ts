@@ -1,7 +1,8 @@
 // Row shapes of the account tables (supabase/migrations/0004_accounts.sql, 0006_name_kana.sql,
 // 0007_identity_checks.sql, 0008_student_recruiting_fields.sql, 0011_identity_match.sql).
 
-export type Role = "student" | "parent" | "coach" | "hs_coach";
+// admin: AthNi staff (0021_admin_review.sql); chosen at signup only by emails on the staff list.
+export type Role = "student" | "parent" | "coach" | "hs_coach" | "admin";
 
 export type Profile = {
   id: string;
@@ -60,6 +61,30 @@ export type StudentProfile = {
   visible_to_coaches: boolean;
   // Added in 0011_identity_match.sql: ISO 3166-1 alpha-2, e.g. "JP"
   country: string | null;
+  // Added in 0017_student_resume.sql
+  intro_en: string | null;
+  contact_email: string | null;
+  school_name_en: string | null;
+};
+
+export type VideoKind =
+  | "swing_face_on"
+  | "swing_down_the_line"
+  | "short_game"
+  | "putting"
+  | "on_course"
+  | "highlight"
+  | "other";
+
+// One video link on the student's profile and resume (0017_student_resume.sql).
+export type StudentVideo = {
+  id: string;
+  student_id: string;
+  kind: VideoKind;
+  url: string;
+  note: string | null;
+  recorded_on: string | null;
+  created_at: string;
 };
 
 // Street address, readable by the student and linked parents only (0011_identity_match.sql).

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { Stat } from "@/components/golf/stat";
 import type { Locale } from "@/i18n/config";
+import type { CourseTee } from "@/lib/golf/types";
 import { getDictionary } from "@/i18n/dictionaries";
 import { loadTournamentRows } from "@/lib/golf/browse";
 import {
@@ -43,7 +44,7 @@ function TournamentDetail({
   data: NonNullable<ReturnType<typeof getTournament>>;
 }) {
   const dict = getDictionary(lang);
-  const { tournament, course, tees, leaderboard, roundNumbers, conditions } = data;
+  const { tournament, course, tees, publishedTees, leaderboard, roundNumbers, conditions } = data;
   const name = localizedName(lang, tournament);
 
   return (
@@ -71,32 +72,15 @@ function TournamentDetail({
       {tees.length > 0 && (
         <section className="mt-10">
           <h2 className="text-xl font-semibold">{dict.tournament.tees}</h2>
-          <div className="mt-3 overflow-x-auto">
-            <table className="text-sm">
-              <thead className="border-b border-black/10 text-left text-foreground/60 dark:border-white/10">
-                <tr>
-                  <th className={th}>{dict.tournament.tee}</th>
-                  <th className={thNum}>{dict.tournament.par}</th>
-                  <th className={thNum}>{dict.tournament.yards}</th>
-                  <th className={thNum}>{dict.tournament.rating}</th>
-                  <th className={thNum}>{dict.tournament.slope}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {tees.map((tee) => (
-                  <tr key={tee.id} className="border-b border-black/5 dark:border-white/5">
-                    <td className={td}>
-                      {tee.tee_name} ({dict.labels[tee.gender]})
-                    </td>
-                    <td className={tdNum}>{tee.par}</td>
-                    <td className={tdNum}>{tee.yardage ?? "—"}</td>
-                    <td className={tdNum}>{tee.course_rating ?? dict.tournament.notRated}</td>
-                    <td className={tdNum}>{tee.slope_rating ?? dict.tournament.notRated}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <TeeTable lang={lang} tees={tees} />
+        </section>
+      )}
+
+      {tees.length === 0 && publishedTees.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-xl font-semibold">{dict.tournament.publishedTees}</h2>
+          <p className="mt-1 text-sm text-foreground/60">{dict.tournament.publishedTeesNote}</p>
+          <TeeTable lang={lang} tees={publishedTees} />
         </section>
       )}
 
@@ -202,6 +186,48 @@ function TournamentDetail({
         )}
         <p>{dict.player.nameNote}</p>
       </div>
+    </div>
+  );
+}
+
+function TeeTable({ lang, tees }: { lang: Locale; tees: CourseTee[] }) {
+  const dict = getDictionary(lang);
+  return (
+    <div className="mt-3 overflow-x-auto">
+      <table className="text-sm">
+        <thead className="border-b border-black/10 text-left text-foreground/60 dark:border-white/10">
+          <tr>
+            <th className={th}>{dict.tournament.tee}</th>
+            <th className={thNum}>{dict.tournament.par}</th>
+            <th className={thNum}>{dict.tournament.yards}</th>
+            <th className={thNum}>{dict.tournament.rating}</th>
+            <th className={thNum}>{dict.tournament.slope}</th>
+            <th className={th}>{dict.tournament.ratingSource}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {tees.map((tee) => (
+            <tr key={tee.id} className="border-b border-black/5 dark:border-white/5">
+              <td className={td}>
+                {tee.tee_name} ({dict.labels[tee.gender]})
+              </td>
+              <td className={tdNum}>{tee.par}</td>
+              <td className={tdNum}>{tee.yardage ?? "—"}</td>
+              <td className={tdNum}>{tee.course_rating ?? dict.tournament.notRated}</td>
+              <td className={tdNum}>{tee.slope_rating ?? dict.tournament.notRated}</td>
+              <td className={td}>
+                {tee.source_url?.startsWith("https://") ? (
+                  <a href={tee.source_url} className="underline" rel="noopener" target="_blank">
+                    {new URL(tee.source_url).hostname}
+                  </a>
+                ) : (
+                  "—"
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   );
 }

@@ -1,12 +1,12 @@
 {
  "tournament": {
-  "id": "jgaprof-ev2215fe10-2004-girls",
+  "id": "jgaprof-ev2215fe10-2024-girls",
   "name": "ネイバーズトロフィーチーム選手権(女子)",
   "name_en": null,
   "organizer": null,
   "event_type": "amateur",
-  "season_year": 2004,
-  "start_date": "2004-04-24",
+  "season_year": 2024,
+  "start_date": "2024-04-24",
   "end_date": "2024-04-26",
   "venue": null,
   "venue_prefecture": null,
@@ -55,7 +55,8 @@
   "issues": [
    "rows come from JGA player pages (ranking_history), not from an official result sheet: field incomplete, only our matched players",
    "tournament name, dates and rank as shown on the player page; venue/par/organizer not shown",
-   "player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years"
+   "player_name as shown on JGA; school/grade/school_prefecture filled from players.csv only when the season is within the matched player's high-school years",
+   "2026-12-26: JGA の戦歴で開始日の年が2004、終了日が2024になっていた (入力の誤り)。終了日の年に合わせた"
   ]
  }
 }

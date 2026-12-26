@@ -13,6 +13,7 @@ import {
   type StudentDocument,
   type StudentAddress,
   type StudentProfile,
+  type StudentVideo,
   type TargetCollege,
   type TargetStatus,
   type TestName,
@@ -22,7 +23,9 @@ import { AddressFields } from "./address-fields";
 import { ClaimedResults } from "./claimed-results";
 import { DocumentList, Documents, UploadButton } from "./documents";
 import { AccountHome } from "./account-home";
+import { ResumeStatsPanel, StudentResume } from "./resume";
 import { Roadmap } from "./roadmap";
+import { Videos } from "./videos";
 import { accountHref, sectionView, type AccountView, type SectionId } from "./views";
 import { buttonClass, DateSelect, Field, Input, inputClass, KanaInput, Notice, Section, secondaryButtonClass, YearSelect } from "./ui";
 
@@ -40,6 +43,7 @@ type Data = {
   targets: TargetCollege[];
   roadmap: string[];
   docs: StudentDocument[];
+  videos: StudentVideo[];
 };
 
 // The student's own screen. A linked parent sees the same screen for their child (asParent).
@@ -61,7 +65,7 @@ export function StudentDashboard({
 
   const load = useCallback(async () => {
     const supabase = getSupabase();
-    const [student, links, tests, claims, requests, targets, roadmap, docs] = await Promise.all([
+    const [student, links, tests, claims, requests, targets, roadmap, docs, videos] = await Promise.all([
       supabase.from("student_profiles").select("*").eq("user_id", studentId).single(),
       supabase.from("guardian_links").select("parent_id").eq("student_id", studentId),
       supabase.from("student_test_scores").select("*").eq("student_id", studentId).order("taken_on"),
@@ -74,6 +78,7 @@ export function StudentDashboard({
       supabase.from("student_target_colleges").select("*").eq("student_id", studentId).order("created_at"),
       supabase.from("student_roadmap_steps").select("step").eq("student_id", studentId),
       supabase.from("student_documents").select("*").eq("student_id", studentId).order("created_at"),
+      supabase.from("student_videos").select("*").eq("student_id", studentId).order("created_at"),
     ]);
     if (student.error) {
       setError(student.error.message);
@@ -92,6 +97,7 @@ export function StudentDashboard({
       targets: (targets.data ?? []) as TargetCollege[],
       roadmap: (roadmap.data ?? []).map((row) => row.step as string),
       docs: (docs.data ?? []) as StudentDocument[],
+      videos: (videos.data ?? []) as StudentVideo[],
     });
   }, [studentId]);
 
@@ -115,6 +121,7 @@ export function StudentDashboard({
     targets: data.targets,
     claims: data.claims,
     docs: data.docs,
+    videos: data.videos,
   };
 
   switch (view) {
@@ -130,7 +137,9 @@ export function StudentDashboard({
     case "golf":
       return (
         <>
+          <ResumeStatsPanel lang={lang} studentId={studentId} />
           <GolfForm lang={lang} student={student} onSaved={load} />
+          <Videos lang={lang} studentId={studentId} videos={data.videos} onChange={load} />
           <Results lang={lang} studentId={studentId} claims={data.claims} requests={data.requests} onChange={load} />
         </>
       );
@@ -142,6 +151,8 @@ export function StudentDashboard({
           <Documents lang={lang} studentId={studentId} docs={data.docs} onChange={load} />
         </>
       );
+    case "resume":
+      return <StudentResume lang={lang} studentId={studentId} viewer={asParent ? "parent" : "student"} />;
     case "settings":
       return (
         <>
@@ -551,7 +562,6 @@ function GolfForm({ lang, student, onSaved }: FormProps) {
       wagr_rank: num("wagr_rank"),
       home_course: text("home_course"),
       ranking_url: text("ranking_url"),
-      video_url: text("video_url"),
       coach_name: text("coach_name"),
       coach_contact: text("coach_contact"),
     });
@@ -588,9 +598,6 @@ function GolfForm({ lang, student, onSaved }: FormProps) {
           </Field>
           <Field label={s.rankingUrl}>
             <Input name="ranking_url" type="url" defaultValue={student.ranking_url ?? ""} />
-          </Field>
-          <Field label={s.video}>
-            <Input name="video_url" type="url" defaultValue={student.video_url ?? ""} />
           </Field>
           <Field label={s.coachName}>
             <Input name="coach_name" defaultValue={student.coach_name ?? ""} />
