@@ -96,7 +96,7 @@ def match_school(team, schools):
                "Loyola Greyhounds": "loyola-maryland", "St. John's Red Storm": "st-johns", "UTEP Miners": "utep",
                "Omaha Mavericks": "omaha", "Southern Jaguars": "southern", "California Golden Bears": "california",
                "Saint Mary's Gaels": "saint-marys", "Penn Quakers": "penn", "Seattle Redhawks": "seattle-u"}
-    if prefix in special:
+    if prefix in special and any(x["slug"] == special[prefix] for x in schools):
         slug = special[prefix]
         short = next(x["short_name"] for x in schools if x["slug"] == slug)
         nick = prefix[len(short) + 1:] if prefix.startswith(short + " ") else prefix.split(" ", 1)[1]
@@ -106,7 +106,7 @@ def match_school(team, schools):
         for n in [s["short_name"], *s["aliases"], s["name_en"]]:
             if prefix.startswith(n + " ") and (best is None or len(n) > len(best[1])):
                 best = (s["slug"], n)
-    if not best:
+    if not best or prefix in special:
         return None, None
     nick = prefix[len(best[1]) + 1:]
     if prefix == "Providence Argonauts" or nick.split()[0] in {"State", "Western", "City", "Panhandle", "Aiken", "Wesleyan", "Southern", "Monterey",
@@ -137,6 +137,8 @@ def golfer(title):
 def main():
     schools = division.schools()
     genders = {s["slug"]: s["genders"] for s in schools}
+    others = [x for d in ("d1", "d2", "d3") if d != division.DIV and os.path.exists(division.schools_path(d))
+              for x in division.schools(d)]
     rows, unmatched, members = [], [], []
     nick_path = os.path.join(OUT, "nicknames.json")
     nicknames = json.load(open(nick_path, encoding="utf-8")) if os.path.exists(nick_path) else {}
@@ -147,6 +149,9 @@ def main():
                 continue  # a gender-neutral team category can sit in both trees
             done.add(team)
             slug, nick = match_school(team, schools)
+            other, other_nick = match_school(team, others) if others else (None, None)
+            if slug and other and len(other_nick) <= len(nick):
+                continue  # another division's school fits as well or better ("Washington and Lee" vs "Washington")
             if not slug or ("men's" in team and gender not in genders[slug]):
                 unmatched.append(team)
                 continue

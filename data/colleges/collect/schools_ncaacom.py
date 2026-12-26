@@ -22,12 +22,51 @@ from urllib.parse import urlsplit
 import discover
 import fetch
 import names
+import parse
 from schools import ALIASES, slugify
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = "https://www.ncaa.com/schools-index/{}"
 PAGE = "https://www.ncaa.com/schools/{}"
+RECENT = "2025-26"  # oldest roster season that still counts as a current team
 DIVISIONS = {"d2": "Division II", "d3": "Division III"}
+
+
+# Names rankings (GCAA polls) use for D2/D3 schools, when they differ from the short name.
+ALIASES_D23 = {
+    "Georgia Southwestern State": ["Georgia Southwestern"], "Missouri-St. Louis": ["UMSL"], "South Carolina Aiken": ["USCA"],
+    "Wisconsin-Eau Claire": ["UW-Eau Claire"], "Wisconsin-Stout": ["UW-Stout"], "Wisconsin-La Crosse": ["UW-La Crosse"],
+    "Wisconsin-Oshkosh": ["UW-Oshkosh"], "Wisconsin-Whitewater": ["UW-Whitewater"], "Wisconsin-Stevens Point": ["UW-Stevens Point"],
+    "Wisconsin-River Falls": ["UW-River Falls"], "Wisconsin-Platteville": ["UW-Platteville"], "Wisconsin-Superior": ["UW-Superior"],
+    "Claremont-Mudd-Scripps Colleges": ["Claremont-Mudd-Scripps", "CMS"], "Mary Hardin-Baylor": ["UMHB"],
+    "Washington and Lee": ["W&L"], "Texas A&M University-Kingsville": ["Texas A&M-Kingsville"],
+}
+SHORT_D23 = {"New York University": "NYU", "Massachusetts Institute of Technology": "MIT",
+             "Rochester Institute of Technology": "RIT", "Worcester Polytechnic Institute": "WPI",
+             "California Institute of Technology": "Caltech", "Rensselaer Polytechnic Institute": "RPI"}
+ABBREV = [(r"\bUniv\.?$", "University"), (r"\bUniv\.", "University"), (r"\bCol\.", "College"), (r"\bInst\.", "Institute")]
+
+
+def full_name(name):
+    for rx, full in ABBREV:
+        name = re.sub(rx, full, name)
+    return name.strip()
+
+
+def short_name(name):
+    """'Adrian College' → 'Adrian', 'Anderson University (SC)' → 'Anderson (SC)', 'College of Wooster' → 'Wooster'."""
+    if name in names.SHORT:
+        return names.SHORT[name]
+    if name in SHORT_D23:
+        return SHORT_D23[name]
+    m = re.match(r"^(.*?)\s*(\([^)]*\))?$", name)
+    base, qual = m.group(1), m.group(2)
+    m = re.match(r"^California State University[,-]? ?(.+)$", base)
+    if m:
+        base = "Cal State " + m.group(1)
+    base = re.sub(r"^(The )?(University|College) of (the )?", "", base)
+    base = re.sub(r",? (University|College|Colleges)$", "", base)
+    return f"{base} {qual}" if qual else base
 
 
 def text(s):
@@ -103,13 +142,35 @@ def golf_genders(athletics_url):
             except fetch.Blocked:
                 s2, h2 = None, ""
             title = (re.search(r"<title>(.*?)</title>", h2 or "", re.S | re.I) or [None, ""])[1].lower() if s2 == 200 else ""
-            if "women" in title:
+            body = (h2 or "").lower().replace("&#39;", "'").replace("\u0027", "'") if s2 == 200 else ""
+            women = len(re.findall(r"women'?s golf", body))
+            men = len(re.findall(r"(?<!wo)men'?s golf", body))
+            if "women" in title or (women and not men):
                 found["female"] = single[0]
-            elif "men" in title:
+            elif "men" in title or (men and not women):
                 found["male"] = single[0]
             else:
-                found["unknown"] = single[0]
+                found["unknown"] = single[0]  # left out; listed in schools-<division>-checked.json
+    if not found:
+        # Many sites build their menu in the browser, so the home page has no golf link: try the usual
+        # team URLs. A team counts only if its roster page lists players for this season or last
+        # (old pages of dropped teams often stay up).
+        for g in ("male", "female"):
+            url = discover.probe_paths(f"https://{urlsplit(final).netloc}", g, single=(g == "male"))
+            if url and current_roster(url, g):
+                found[g] = url
+        if found.get("male") and found.get("male") == found.get("female"):
+            del found["female"]
     return [g for g in ("male", "female") if g in found], found, status
+
+
+def current_roster(golf_url, gender):
+    try:
+        _, status, html = fetch.get(golf_url.rstrip("/") + "/roster")
+    except fetch.Blocked:
+        return False
+    r = parse.parse_roster(html, gender) if status == 200 else None
+    return bool(r and r["players"] and (r.get("season") or "") >= RECENT)
 
 
 def main():
@@ -129,21 +190,30 @@ def main():
             for s in json.load(open(path, encoding="utf-8")):
                 d1[s["slug"]] = s
     checked, rows = [], []
+    taken = {n.lower() for x in d1.values() for n in (x["short_name"], x["name_en"])}
     with cf.ThreadPoolExecutor(int(os.environ.get("ATHNI_WORKERS", "8"))) as ex:
         items = sorted(mine.items())
         for (ncaa_slug, p), (genders, golf, home) in zip(items, ex.map(lambda kv: golf_genders(kv[1]["athletics_url"]), items)):
-            name = p["official"] or p["name"]
-            short = names.short(name) if p["short"] == name else p["short"]
+            name = full_name(p["name"] or p["official"])
+            short = short_name(name)
             checked.append({"ncaa_slug": ncaa_slug, "name_en": name, "short_name": short, "athletics_url": p.get("athletics_url"),
                             "home_status": home, "golf": golf, "ncaa_status": p["status"]})
+            # Some D2/D3 schools play golf in D1 (Augusta, Francis Marion): those teams are in the D1 list already.
+            same = next((x for x in d1.values() if x["name_en"].lower() == name.lower()), None)
+            if same:
+                genders = [g for g in genders if g not in same["genders"]]
             if not genders:
                 continue
+            if short.lower() in taken:
+                short = names.short(name)  # "Georgia College", not "Georgia"
+                if short.lower() in taken:
+                    short = f"{short} ({p['state']})"  # "Charleston (WV)"
             slug = slugify(short)
             if slug in d1:
                 slug = f"{slug}-{(p['state'] or division).lower()}"
             rows.append({
                 "ncaa_slug": ncaa_slug, "slug": slug, "name_en": name, "short_name": short,
-                "aliases": sorted(set(ALIASES.get(short, [])) | ({p["short"]} - {short})),
+                "aliases": sorted(set(ALIASES.get(short, [])) | set(ALIASES_D23.get(short, [])) | ({p["short"]} - {short})),
                 "conference": p["conference"], "city": p["city"], "state": p["state"], "nickname": p["nickname"],
                 "website_url": None, "athletics_url": p["athletics_url"], "genders": genders,
                 "golf_urls": golf, "sources": [p["ncaa_url"]],
