@@ -1,0 +1,52 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2020-05-boys",
+  "name": "2021年度（第71回）北海道アマチュアゴルフ選手権予選競技【日胆・午前】",
+  "name_en": "2021 Hokkaido Amateur Golf Championship Qualifier (Hidaka-Iburi), played 2020",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2020,
+  "start_date": "2020-09-20",
+  "end_date": "2020-09-20",
+  "venue": "北海道ゴルフ倶楽部",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 6879,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2020/amamy5a",
+  "result_pdf_urls": [],
+  "field_size_total": 54
+ },
+ "results": [
+  {
+   "rank": "46",
+   "player_name": "髙橋 巨基",
+   "school": "駒澤大学附属苫小牧高等学校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    97
+   ],
+   "total": 97,
+   "to_par": 25,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2021'); qualifier was played in 2020",
+   "source header: 61名 (欠場7名); field_size_total = starters (54)"
+  ]
+ }
+}

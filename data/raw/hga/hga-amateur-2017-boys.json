@@ -1,0 +1,140 @@
+{
+ "tournament": {
+  "id": "hga-amateur-2017-boys",
+  "name": "2017年度（第67回）北海道アマチュアゴルフ選手権決勝競技",
+  "name_en": null,
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2017,
+  "start_date": "2017-06-10",
+  "end_date": "2017-06-13",
+  "venue": "早来カントリー倶楽部（北）",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 7200,
+  "round_holes": [
+   18,
+   18,
+   18,
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2017/amamk01",
+  "result_pdf_urls": [],
+  "field_size_total": 163
+ },
+ "results": [
+  {
+   "rank": "5",
+   "player_name": "鳥海 颯汰",
+   "school": "音更高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    79,
+    73,
+    73,
+    76
+   ],
+   "total": 301,
+   "to_par": 13,
+   "note": "listed affiliation 帯広国際ＣＣ; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "9",
+   "player_name": "国枝 太一",
+   "school": "IMG ACADEMY",
+   "school_prefecture": null,
+   "grade": null,
+   "amateur": true,
+   "rounds": [
+    74,
+    74,
+    81,
+    76
+   ],
+   "total": 305,
+   "to_par": 17,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school from same-school-year HGA junior 15-17 record matched by exact name; grade not known"
+  },
+  {
+   "rank": "17",
+   "player_name": "小村 優太",
+   "school": "札幌龍谷学園高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    79,
+    81,
+    71,
+    81
+   ],
+   "total": 312,
+   "to_par": 24,
+   "note": "listed affiliation 真駒内ＣＣ; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "26",
+   "player_name": "朴 相大",
+   "school": "札幌日本大学高校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    80,
+    79,
+    83,
+    77
+   ],
+   "total": 319,
+   "to_par": 31,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "42",
+   "player_name": "小林 鼓",
+   "school": "山の手高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    86,
+    80,
+    84,
+    77
+   ],
+   "total": 327,
+   "to_par": 39,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "cut",
+   "player_name": "井上 魁斗",
+   "school": "長沼高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    87,
+    84
+   ],
+   "total": 171,
+   "to_par": 27,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source header: 168名 (欠場5名); field_size_total = starters (163)"
+  ]
+ }
+}

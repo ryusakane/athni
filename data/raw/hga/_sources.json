@@ -1,0 +1,16 @@
+[
+ {"name": "北海道ゴルフ連盟 (HGA) 競技成績 (compe.hga.gr.jp)", "url": "https://compe.hga.gr.jp/hga/kyogi/result/", "organizer_type": "regional_golf_association", "region": "hokkaido",
+  "publishes": "HTML result tables: 北海道ジュニア 15-17 男女 (j15mk01/j15wk01; school + grade ①②③ from 2019), 北海道アマ決勝 (amamk01), 女子アマ (amawk01), 北海道オープン (opnmk01), アマ予選 (amamy01-08; 2020 amamy1a-8a). Adult events show club affiliation, not school.",
+  "years_available": "2016-2026 (2020 events except the qualifiers were cancelled)",
+  "robots_ok": true,
+  "terms_note": "compe.hga.gr.jp/robots.txt is 404 (no restriction). www.hga.gr.jp robots.txt disallows only /wp-admin/; footer ©Hokkaido Golf Assosiation, no terms-of-use page found. The results host returns 403 to overseas/cloud IPs, so pages were read in a normal browser on the owner's Mac in Japan (2026-12-26). No access control was bypassed.",
+  "collected": true,
+  "how": "Junior 15-17: every row kept. Adult events: only rows whose exact name matches a Hokkaido HS player of the same gender who was in high school that school year (window from HGA junior grade or graduation_year in our data). See each file's quality.issues and row notes.",
+  "accessed": "2026-12-26"},
+ {"name": "北海道高等学校ゴルフ連盟 (kogoren.ciao.jp)", "url": "https://kogoren.ciao.jp/", "organizer_type": "prefectural_hs_federation", "region": "hokkaido",
+  "publishes": "北海道高校選手権・春季・新人戦 results", "robots_ok": false,
+  "terms_note": "robots.txt: Disallow: / for all agents. Not fetched. Data-provision request to the federation drafted instead.",
+  "collected": false},
+ {"name": "北海道新聞 (hokkaido-np.co.jp)", "url": "https://www.hokkaido-np.co.jp/", "organizer_type": "newspaper", "region": "hokkaido",
+  "robots_ok": false, "terms_note": "robots.txt disallows ClaudeBot and other AI crawlers. Not used.", "collected": false}
+]

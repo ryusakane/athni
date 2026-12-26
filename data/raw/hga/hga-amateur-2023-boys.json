@@ -1,0 +1,108 @@
+{
+ "tournament": {
+  "id": "hga-amateur-2023-boys",
+  "name": "2023年度（第73回）北海道アマチュアゴルフ選手権決勝競技",
+  "name_en": null,
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2023,
+  "start_date": "2023-05-30",
+  "end_date": "2023-06-02",
+  "venue": "北海道ブルックスカントリークラブ",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 7237,
+  "round_holes": [
+   18,
+   18,
+   18,
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2023/amamk01",
+  "result_pdf_urls": [],
+  "field_size_total": 99
+ },
+ "results": [
+  {
+   "rank": "7",
+   "player_name": "ゴヴォロヴスキー 大河",
+   "school": "北海道札幌南高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    77,
+    80,
+    74,
+    75
+   ],
+   "total": 306,
+   "to_par": 18,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "9",
+   "player_name": "塩原 琉之介",
+   "school": "札幌光星高等学校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    75,
+    78,
+    77,
+    82
+   ],
+   "total": 312,
+   "to_par": 24,
+   "note": "listed affiliation ｼｪｲｸｽﾋﾟｱCC; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "13",
+   "player_name": "ゴヴォロヴスキー 遼河",
+   "school": "札幌光星高等学校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    81,
+    79,
+    80,
+    75
+   ],
+   "total": 315,
+   "to_par": 27,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "14",
+   "player_name": "田邊 武士",
+   "school": "青森山田高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    88,
+    81,
+    75,
+    73
+   ],
+   "total": 317,
+   "to_par": 29,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source header: 107名 (欠場8名); field_size_total = starters (99)"
+  ]
+ }
+}
