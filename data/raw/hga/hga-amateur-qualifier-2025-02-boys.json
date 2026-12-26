@@ -1,0 +1,94 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2025-02-boys",
+  "name": "2026年度（第76回）北海道アマチュアゴルフ選手権予選競技【道央2】 兼 （第80回）国民スポーツ大会ゴルフ競技（成年男子）第1次予選会",
+  "name_en": "2026 Hokkaido Amateur Golf Championship Qualifier (Central 2), played 2025",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2025,
+  "start_date": "2025-09-05",
+  "end_date": "2025-09-05",
+  "venue": "ハッピーバレーゴルフクラブ札幌（伊達山・金沢）",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 71,
+  "yardage": 6578,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2025/amamy02",
+  "result_pdf_urls": [],
+  "field_size_total": 136
+ },
+ "results": [
+  {
+   "rank": "1",
+   "player_name": "王 軒霖",
+   "school": "北海道インターナショナルスクール",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    69
+   ],
+   "total": 69,
+   "to_par": -2,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "5",
+   "player_name": "安念 慶壱",
+   "school": "札幌白陵高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    73
+   ],
+   "total": 73,
+   "to_par": 2,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "30",
+   "player_name": "栃崎 陽斗",
+   "school": "札幌光星高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    81
+   ],
+   "total": 81,
+   "to_par": 10,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "106",
+   "player_name": "田上 大智",
+   "school": "札幌光星高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    90
+   ],
+   "total": 90,
+   "to_par": 19,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2026'); qualifier was played in 2025",
+   "source header: 146名 (欠場10名); field_size_total = starters (136)"
+  ]
+ }
+}

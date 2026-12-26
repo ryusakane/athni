@@ -1,0 +1,80 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2017-01-boys",
+  "name": "2017年度（第67回）北海道アマチュアゴルフ選手権予選競技【道央1（西→東）・午前】",
+  "name_en": "2017 Hokkaido Amateur Golf Championship Qualifier (Central 1 West-East), played 2017",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2017,
+  "start_date": "2017-05-28",
+  "end_date": "2017-05-28",
+  "venue": "クラークカントリークラブ(西→東)",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 6949,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2017/amamy01",
+  "result_pdf_urls": [],
+  "field_size_total": 41
+ },
+ "results": [
+  {
+   "rank": "1",
+   "player_name": "国枝 太一",
+   "school": "IMG ACADEMY",
+   "school_prefecture": null,
+   "grade": null,
+   "amateur": true,
+   "rounds": [
+    73
+   ],
+   "total": 73,
+   "to_par": 1,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school from same-school-year HGA junior 15-17 record matched by exact name; grade not known"
+  },
+  {
+   "rank": "2",
+   "player_name": "井上 魁斗",
+   "school": "長沼高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    74
+   ],
+   "total": 74,
+   "to_par": 2,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "13",
+   "player_name": "室井 晴人",
+   "school": "札幌光星高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    84
+   ],
+   "total": 84,
+   "to_par": 12,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2017'); qualifier was played in 2017",
+   "source header: 42名 (欠場1名); field_size_total = starters (41)"
+  ]
+ }
+}

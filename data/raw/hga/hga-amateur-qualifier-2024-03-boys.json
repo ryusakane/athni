@@ -1,0 +1,66 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2024-03-boys",
+  "name": "2025年度（第75回）北海道アマチュアゴルフ選手権予選競技【日胆】 兼 （第79回）国民スポーツ大会ゴルフ競技（成年男子）第1次予選会",
+  "name_en": "2025 Hokkaido Amateur Golf Championship Qualifier (Hidaka-Iburi), played 2024",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2024,
+  "start_date": "2024-09-18",
+  "end_date": "2024-09-18",
+  "venue": "御前水ゴルフ倶楽部",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 6945,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2024/amamy03",
+  "result_pdf_urls": [],
+  "field_size_total": 60
+ },
+ "results": [
+  {
+   "rank": "7",
+   "player_name": "太田 琉斐",
+   "school": "駒澤大学附属苫小牧高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    76
+   ],
+   "total": 76,
+   "to_par": 4,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "54",
+   "player_name": "大川 颯斗",
+   "school": "駒澤大学附属苫小牧高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    90
+   ],
+   "total": 90,
+   "to_par": 18,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2025'); qualifier was played in 2024",
+   "source header: 64名 (欠場4名); field_size_total = starters (60)"
+  ]
+ }
+}

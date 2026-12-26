@@ -1,0 +1,52 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2026-06-boys",
+  "name": "2027年度（第77回）北海道アマチュアゴルフ選手権予選競技【道北】",
+  "name_en": "2027 Hokkaido Amateur Golf Championship Qualifier (North), played 2026",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2026,
+  "start_date": "2026-10-04",
+  "end_date": "2026-10-04",
+  "venue": "旭川大雪山カントリークラブ（東）",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 6855,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2026/amamy06",
+  "result_pdf_urls": [],
+  "field_size_total": 53
+ },
+ "results": [
+  {
+   "rank": "36",
+   "player_name": "橋本 凰秀",
+   "school": "札幌光星高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    86
+   ],
+   "total": 86,
+   "to_par": 14,
+   "note": "listed affiliation 旭川たかすGC; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2027'); qualifier was played in 2026",
+   "source header: 56名 (欠場3名); field_size_total = starters (53)"
+  ]
+ }
+}

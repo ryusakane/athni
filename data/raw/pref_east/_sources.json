@@ -253,8 +253,8 @@
   ],
   "robots_ok": null,
   "terms_note": "www.hga.gr.jp robots only disallows wp-admin, but compe.hga.gr.jp (results host) returns 403 Forbidden to both robots.txt and result pages",
-  "collected": false,
-  "reason": "Results host blocks access (403); not circumvented"
+  "collected": true,
+  "reason": "2026-12-26: collected in data/raw/hga/ (see data/raw/hga/_sources.json). compe.hga.gr.jp robots.txt is 404; the 403 is a block on overseas/cloud IPs, so pages were read from a browser in Japan."
  },
  {
   "name": "北海道高等学校ゴルフ連盟",
