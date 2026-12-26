@@ -30,6 +30,8 @@ export type StepDef = {
   key: StepKey;
   phase: PhaseKey;
   // Months before the August the student starts college: the "by" date shown next to the step.
+  // Also in the DB for roadmap reminder emails (private.roadmap_steps / roadmap_done in
+  // 0020_messages_notifications.sql): change both.
   monthsBefore: number;
 };
 

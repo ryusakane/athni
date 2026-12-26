@@ -8,6 +8,7 @@ import { getAccountDictionary } from "@/i18n/account";
 import { getSupabase } from "@/lib/supabase/client";
 import { CoachDashboard } from "./coach-dashboard";
 import { IdentityStep } from "./identity-match";
+import { InboxLinks } from "./notifications";
 import { ParentDashboard } from "./parent-dashboard";
 import { StudentResume } from "./resume";
 import { Shell } from "./signup-form";
@@ -110,6 +111,8 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
         </button>
       </div>
       <div className="mt-8 space-y-6">
+        {/* Messages with coaches and notifications (0020_messages_notifications.sql). */}
+        {profile.role !== "admin" && <InboxLinks lang={lang} />}
         {profile.role === "student" && (
           <IdentityStep lang={lang} studentId={profile.id}>
             <StudentDashboard lang={lang} studentId={profile.id} asParent={false} view="home" />

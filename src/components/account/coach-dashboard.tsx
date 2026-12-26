@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import type { Locale } from "@/i18n/config";
 import { getAccountDictionary } from "@/i18n/account";
+import { getMessagesDictionary } from "@/i18n/messages";
 import { getSupabase } from "@/lib/supabase/client";
 import type { CoachProfile, StudentProfile, TeamInvite } from "@/lib/supabase/account-types";
 import { accountHref } from "./views";
@@ -26,6 +27,7 @@ type Data = {
 export function CoachDashboard({ lang, coachId }: { lang: Locale; coachId: string }) {
   const t = getAccountDictionary(lang);
   const c = t.coach;
+  const m = getMessagesDictionary(lang);
   const [data, setData] = useState<Data | null>(null);
   const [status, setStatus] = useState<{ tone: "error" | "success"; text: string } | null>(null);
 
@@ -154,6 +156,12 @@ export function CoachDashboard({ lang, coachId }: { lang: Locale; coachId: strin
                     className="mt-1 block text-xs font-medium underline"
                   >
                     {c.resume}
+                  </Link>
+                  <Link
+                    href={`/${lang}/account/messages/?to=${s.user_id}`}
+                    className="mt-1 block w-fit text-xs font-medium underline"
+                  >
+                    {m.messageStudent}
                   </Link>
                 </li>
               ))}
