@@ -20,6 +20,7 @@
 | DB・ログイン | Supabase（無料プラン、project `ynapxeymwrhtijbnijaz`） | 無料枠 |
 | CI | GitHub Actions（`npm run lint` と `npm run build`）。週1回の DB バックアップ（`.github/workflows/db-backup.yml`） | 無料 |
 | メール | Google Workspace（athtouni.com） | 契約中 |
+| 開発用スキル | Claude Code が作業に合わせて自動で読む手順書（`.claude/skills/`、Supabase・Cloudflare・Vercel・Anthropic・Stripe の公式品を取り込み。一覧は `.claude/skills/README.md`） | 0円 |
 
 - 方針: 費用はできるだけかけない。有料サービスは必要になるまで使わない。
 - Cloudflare 無料枠は 1回のデプロイで 2万ファイルまで。ページを増やすときはファイル数に注意する。
