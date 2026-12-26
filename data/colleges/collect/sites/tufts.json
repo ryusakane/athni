@@ -1,0 +1,178 @@
+{
+ "slug": "tufts",
+ "athletics_url": "https://gotuftsjumbos.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://gotuftsjumbos.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://gotuftsjumbos.com/sports/mens-golf/roster",
+   "roster_source_url": "https://gotuftsjumbos.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Achal Agnihotri",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Randolph, N.J.",
+     "country": "US",
+     "previous_school": "Randolph",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "William Ainsworth",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Woldinham, Surrey, England",
+     "country": "GB",
+     "previous_school": "Oxted School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Brooks Cahill-Sanidas",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Princeton, N.J.",
+     "country": "US",
+     "previous_school": "Princeton",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Keegan Carnell",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "San Juan Capistrano, Calif.",
+     "country": "US",
+     "previous_school": "St. Margaret's Episcopal School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Graham Ellis",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dover, Mass.",
+     "country": "US",
+     "previous_school": "Noble & Greenough School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Sebastian Huet",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Larchmont, NY",
+     "country": "US",
+     "previous_school": "Rye Country Day School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Matthew Maurice",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Las Vegas, Nev.",
+     "country": "US",
+     "previous_school": "Palo Verdo",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Nick McCabe",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Hingham, Mass.",
+     "country": "US",
+     "previous_school": "Boston College HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Eddie Molloy III",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Rye, N.Y.",
+     "country": "US",
+     "previous_school": "Rye",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "JP Noone",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Weston, Mass.",
+     "country": "US",
+     "previous_school": "Weston",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Brendan Roy",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Sterling, Mass.",
+     "country": "US",
+     "previous_school": "Worcester Academy",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Bo Schlosser",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Nashville, Tenn.",
+     "country": "US",
+     "previous_school": "Montgomery Bell Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ben Thomson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "San Francisco, Calif.",
+     "country": "US",
+     "previous_school": "St. Ignatius Prep",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jason Zawtocki",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Charlotte, N.C.",
+     "country": "US",
+     "previous_school": "Providence Day",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Stephen Doyle",
+     "title": "Head Coach",
+     "email": "stephen.doyle@tufts.edu",
+     "phone": null,
+     "source_url": "https://gotuftsjumbos.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://gotuftsjumbos.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://gotuftsjumbos.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://gotuftsjumbos.com/",
+ "requests": [
+  {
+   "url": "https://gotuftsjumbos.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://gotuftsjumbos.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gotuftsjumbos.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

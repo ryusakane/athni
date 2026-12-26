@@ -1,0 +1,192 @@
+{
+ "slug": "suny-cobleskill",
+ "athletics_url": "https://fightingtigers.cobleskill.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://fightingtigers.cobleskill.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://fightingtigers.cobleskill.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://fightingtigers.cobleskill.edu/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Liam Bonificio",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Johnstown, NY",
+     "country": "US",
+     "previous_school": "Johnstown",
+     "class_raw": null
+    },
+    {
+     "name": "Dylan Brownson",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Chittenango, NY",
+     "country": "US",
+     "previous_school": "Chittenango",
+     "class_raw": null
+    },
+    {
+     "name": "Benjamin Casola",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Oneonta, NY",
+     "country": "US",
+     "previous_school": "Oneonta",
+     "class_raw": null
+    },
+    {
+     "name": "Anthony Ciaglia",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Marlboro, NY",
+     "country": "US",
+     "previous_school": "Marlboro",
+     "class_raw": null
+    },
+    {
+     "name": "Bruno Groth",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Andover, NJ",
+     "country": "US",
+     "previous_school": "Newton",
+     "class_raw": null
+    },
+    {
+     "name": "James Longwell",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Little Falls, NY",
+     "country": "US",
+     "previous_school": "Little Falls",
+     "class_raw": null
+    },
+    {
+     "name": "Joey Olbrich",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Monroeville, NJ",
+     "country": "US",
+     "previous_school": "Woodstown",
+     "class_raw": null
+    },
+    {
+     "name": "Anthony Zysk",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Little Falls, NY",
+     "country": "US",
+     "previous_school": "Little Falls",
+     "class_raw": null
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Joshua House",
+     "title": "Interim Head Golf Coach",
+     "email": "HouseJ@cobleskill.edu",
+     "phone": null,
+     "source_url": "https://fightingtigers.cobleskill.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://fightingtigers.cobleskill.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://fightingtigers.cobleskill.edu/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://fightingtigers.cobleskill.edu/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://fightingtigers.cobleskill.edu/sports/womens-golf/roster",
+   "roster_source_url": "https://fightingtigers.cobleskill.edu/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Emilie Eritano",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Madison Heights, MI",
+     "country": "US",
+     "previous_school": "Lamphere",
+     "class_raw": null
+    },
+    {
+     "name": "Isabella Keilbach",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Great Neck, NY",
+     "country": "US",
+     "previous_school": "Great Neck South",
+     "class_raw": null
+    },
+    {
+     "name": "Madison Paddock",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Accord, NY",
+     "country": "US",
+     "previous_school": "Rondout Valley",
+     "class_raw": null
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Joshua House",
+     "title": "Interim Head Golf Coach",
+     "email": "HouseJ@cobleskill.edu",
+     "phone": null,
+     "source_url": "https://fightingtigers.cobleskill.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://fightingtigers.cobleskill.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://fightingtigers.cobleskill.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://fightingtigers.cobleskill.edu/",
+ "requests": [
+  {
+   "url": "https://fightingtigers.cobleskill.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://fightingtigers.cobleskill.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://fightingtigers.cobleskill.edu/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://fightingtigers.cobleskill.edu/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://fightingtigers.cobleskill.edu/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://fightingtigers.cobleskill.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

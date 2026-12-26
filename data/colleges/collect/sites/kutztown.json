@@ -1,0 +1,115 @@
+{
+ "slug": "kutztown",
+ "athletics_url": "https://kubears.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://kubears.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/kutztowngolf",
+   "x_url": "https://x.com/KUBearsGolf",
+   "facebook_url": "https://www.facebook.com/KUBearsGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://kubears.com/sports/womens-golf/roster",
+   "roster_source_url": "https://kubears.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Livia Andov",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Pekanbaru, Indonesia",
+     "country": "ID",
+     "previous_school": "Indonesian Creative School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Alana Cristino",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lancaster, Pa.",
+     "country": "US",
+     "previous_school": "Manheim Township",
+     "class_raw": "So."
+    },
+    {
+     "name": "Madison Gibson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Cinnaminson, N.J.",
+     "country": "US",
+     "previous_school": "Cinnaminson",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Brooke Graham",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Carlisle, Pa.",
+     "country": "US",
+     "previous_school": "Boiling Springs",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Abby McCaffrey",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Leesport, Pa.",
+     "country": "US",
+     "previous_school": "Schuylkill Valley",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Eva Moawad",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Harrisburg, Pa.",
+     "country": "US",
+     "previous_school": "Central Dauphin",
+     "class_raw": "So."
+    },
+    {
+     "name": "Brooke Prindiville",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Hawthorn Woods, Ill.",
+     "country": "US",
+     "previous_school": "Lake Zurich",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Glen McCartney",
+     "title": "Head Coach",
+     "email": "mccartne@kutztown.edu",
+     "phone": null,
+     "source_url": "https://kubears.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://kubears.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://kubears.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://kubears.com/",
+ "requests": [
+  {
+   "url": "https://kubears.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://kubears.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://kubears.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "slug": "penn-college-of-technology",
+ "athletics_url": "https://athletics.pct.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://pctwildcats.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://pctwildcats.com/sports/mens-golf/roster",
+   "roster_source_url": "https://pctwildcats.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Bryce Carey",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Logan DeRewal",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cub Dietrich",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Chase Dillman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Gilbertsville, Pa.",
+     "country": "US",
+     "previous_school": "Boyertown",
+     "class_raw": "So."
+    },
+    {
+     "name": "Dylan Gable",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Logan Gawlinski",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Kittanning, Pa.",
+     "country": "US",
+     "previous_school": "Armstrong",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Carter Girton",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ryan Hughey",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Moorestown, N.J.",
+     "country": "US",
+     "previous_school": "Bishop Eustace",
+     "class_raw": "So."
+    },
+    {
+     "name": "Brett Keenan",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Plymouth Meeting, Pa.",
+     "country": "US",
+     "previous_school": "Plymouth Whitemarsh",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Matthew Mesaris",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Pittston, Pa.",
+     "country": "US",
+     "previous_school": "Pittston",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Daniel Sbei",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Phoenixville, Pa.",
+     "country": "US",
+     "previous_school": "Owen J. Roberts",
+     "class_raw": "So."
+    },
+    {
+     "name": "Zach Smith",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Peckville, Pa.",
+     "country": "US",
+     "previous_school": "Valley View",
+     "class_raw": "So."
+    },
+    {
+     "name": "Joel Toburen",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Perkiomenville, Pa.",
+     "country": "US",
+     "previous_school": "Faith Christian Academy",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Rob Lytle",
+     "title": "Head Men's Golf Coach",
+     "email": "rjl24@pct.edu",
+     "phone": null,
+     "source_url": "https://pctwildcats.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://pctwildcats.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://pctwildcats.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://pctwildcats.com/",
+ "requests": [
+  {
+   "url": "https://pctwildcats.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://pctwildcats.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://pctwildcats.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

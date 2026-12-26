@@ -1,0 +1,166 @@
+{
+ "slug": "st-catherine",
+ "athletics_url": "https://stkatesathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://stkatesathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": "https://www.facebook.com/StKatesGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://stkatesathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://stkatesathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Raquel Ahrens",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "New Prague, Minn.",
+     "country": "US",
+     "previous_school": "New Prague",
+     "class_raw": "So.",
+     "major": "Economics and Business Administration"
+    },
+    {
+     "name": "Caylin Cantwell",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Blaine, Minn.",
+     "country": "US",
+     "previous_school": "Totino Grace",
+     "class_raw": "Jr.",
+     "major": "Exercise and Sport Science"
+    },
+    {
+     "name": "Arivia DeBoer",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Glenwood, Minn.",
+     "country": "US",
+     "previous_school": "Minnewaska",
+     "class_raw": "So."
+    },
+    {
+     "name": "Emma Dobbins",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "La Crosse, Wis.",
+     "country": "US",
+     "previous_school": "Aquinas",
+     "class_raw": "So."
+    },
+    {
+     "name": "Sydney Dodds",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Cincinnati, Ohio",
+     "country": "US",
+     "previous_school": "Anderson",
+     "class_raw": "So.",
+     "major": "Marketing"
+    },
+    {
+     "name": "Kali Hanson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lindstrom, Minn.",
+     "country": "US",
+     "previous_school": "Chisago Lakes",
+     "class_raw": "So."
+    },
+    {
+     "name": "Lexi Napuli",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Wildwood, Mo.",
+     "country": "US",
+     "previous_school": "Lafayette",
+     "class_raw": "Fy.",
+     "major": "Nursing"
+    },
+    {
+     "name": "Elle Schweim",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hutchinson, Minn.",
+     "country": "US",
+     "previous_school": "Hutchinson",
+     "class_raw": "Fy."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mary Giorgi",
+     "title": "Head Golf Coach",
+     "email": "mrgiorgi@stkate.edu",
+     "phone": "651-690-6168",
+     "source_url": "https://stkatesathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://stkatesathletics.com/staff-directory",
+      "phone": "https://stkatesathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Mark Herzog",
+     "title": "Assistant Golf Coach",
+     "email": "maherzog813@stkate.edu",
+     "phone": null,
+     "source_url": "https://stkatesathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://stkatesathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Sean Larson",
+     "title": "Assistant Golf Coach",
+     "email": "srlarson526@stkate.edu",
+     "phone": null,
+     "source_url": "https://stkatesathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://stkatesathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Emma Davies",
+     "title": "Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://stkatesathletics.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Jaycee Rhodes",
+     "title": "Assistant Golf Coach",
+     "email": "Jrhodes180@stkate.edu",
+     "phone": null,
+     "source_url": "https://stkatesathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://stkatesathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://stkatesathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://stkatesathletics.com/",
+ "requests": [
+  {
+   "url": "https://stkatesathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://stkatesathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://stkatesathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

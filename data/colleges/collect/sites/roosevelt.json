@@ -1,0 +1,132 @@
+{
+ "slug": "roosevelt",
+ "athletics_url": "https://rooseveltlakers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://rooseveltlakers.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/RULakersGolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://rooseveltlakers.com/sports/mgolf/roster",
+   "roster_source_url": "https://rooseveltlakers.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Lucas Faubert",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "New Baltimore, Mich.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Jamie Garnett",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Kuala Lampur, Malaysia",
+     "country": "MY",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Pierre Heylen",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Nantes, France",
+     "country": "FR",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Easton Holman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Scottsdale, Ariz.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Ben Jones",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Wausau, Wis.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Justin Rodriguez",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Punta Cana, Dominican Republic",
+     "country": "DO",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Marc Waller",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Marbella, Spain",
+     "country": "ES",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Matthew Webb",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Palatka, Fla.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Don Morris",
+     "title": "Head Coach",
+     "email": "dmorris19@roosevelt.edu",
+     "phone": "630-404-9874",
+     "source_url": "https://rooseveltlakers.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://rooseveltlakers.com/staff-directory",
+      "phone": "https://rooseveltlakers.com/staff-directory"
+     }
+    },
+    {
+     "name": "Pedro Huerta",
+     "title": "Graduate Assistant",
+     "email": null,
+     "phone": null,
+     "source_url": "https://rooseveltlakers.com/sports/mgolf/roster"
+    }
+   ],
+   "coaches_url": "https://rooseveltlakers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://rooseveltlakers.com/",
+ "requests": [
+  {
+   "url": "https://rooseveltlakers.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://rooseveltlakers.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://rooseveltlakers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

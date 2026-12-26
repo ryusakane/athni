@@ -1,0 +1,125 @@
+{
+ "slug": "seton-hill",
+ "athletics_url": "https://athletics.setonhill.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://athletics.setonhill.edu/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/setonhillgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.setonhill.edu/sports/womens-golf/roster",
+   "roster_source_url": "https://athletics.setonhill.edu/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Ali Boyle",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Murrysville, PA",
+     "country": "US",
+     "previous_school": "Franklin Regional",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Makayla Casario",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Jeannette, PA",
+     "country": "US",
+     "previous_school": "Penn Trafford",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Macee Magill",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Greensburg, PA",
+     "country": "US",
+     "previous_school": "Greensburg Central Catholic",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Emily Obara",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Elizabeth, PA",
+     "country": "US",
+     "previous_school": "Seton LaSalle",
+     "class_raw": "So."
+    },
+    {
+     "name": "Cella Pusateri",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "McDonald, PA",
+     "country": "US",
+     "previous_school": "South Fayette",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Sydney Scherick",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Ruffsdale, PA",
+     "country": "US",
+     "previous_school": "Yough",
+     "class_raw": "So."
+    },
+    {
+     "name": "Lillie Snow",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Freeport, PA",
+     "country": "US",
+     "previous_school": "Freeport",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Maddie Zurich",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "North Huntingdon, PA",
+     "country": "US",
+     "previous_school": "Norwin",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Sonny Bruni",
+     "title": "Head Coach",
+     "email": "sbruni@setonhill.edu",
+     "phone": "412-999-2731",
+     "source_url": "https://athletics.setonhill.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.setonhill.edu/staff-directory",
+      "phone": "https://athletics.setonhill.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://athletics.setonhill.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.setonhill.edu/splash.aspx?id=splash_17",
+ "requests": [
+  {
+   "url": "https://athletics.setonhill.edu/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.setonhill.edu/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.setonhill.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "slug": "greensboro",
+ "athletics_url": "https://greensborocollegesports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://greensborocollegesports.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://greensborocollegesports.com/sports/mens-golf/roster",
+   "roster_source_url": "https://greensborocollegesports.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Christian Beeker",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Greensboro, NC",
+     "country": "US",
+     "previous_school": "Page",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Mason Fischer",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Deland, FL",
+     "country": "US",
+     "previous_school": "NC Wesleyan",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Simon Foreman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Springfield, OH",
+     "country": "US",
+     "previous_school": "Adrian College",
+     "class_raw": "So."
+    },
+    {
+     "name": "Carson Hopping",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Galesburg, IL",
+     "country": "US",
+     "previous_school": "Black Hawk College",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Andre Marriott",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Moline, IL",
+     "country": "US",
+     "previous_school": "Black Hawk CC",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Liam Merlino",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Tampa, FL",
+     "country": "US",
+     "previous_school": "Alonso",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Chase Myers",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Greensboro, NC",
+     "country": "US",
+     "previous_school": "Averett University",
+     "class_raw": "So."
+    },
+    {
+     "name": "Lukas Newton",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "South Boston, VA",
+     "country": "US",
+     "previous_school": "Averett University",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jason Parrish",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Traverse City, MI",
+     "country": "US",
+     "previous_school": "Traverse City West",
+     "class_raw": "So."
+    },
+    {
+     "name": "Eliel Rodriguez",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Buffalo, NY",
+     "country": "US",
+     "previous_school": "Hutch Tech",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Cody Stephens",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Summerfield, NC",
+     "country": "US",
+     "previous_school": "Northern Guilford",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Matteo Tonin",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Innsbruck, Austria",
+     "country": "AT",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Harris Wilson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Isle of Palms, SC",
+     "country": "US",
+     "previous_school": "Oceanside Collegiate Academy",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Steve Johnson",
+     "title": "Head Coach | Men's Golf",
+     "email": "steven.johnson@greensboro.edu",
+     "phone": "(336) 988-5954",
+     "source_url": "https://greensborocollegesports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://greensborocollegesports.com/staff-directory",
+      "phone": "https://greensborocollegesports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Grayson Sutherland",
+     "title": "Assistant Coach | Men's Golf",
+     "email": "grayson.sutherland@greensboro.edu",
+     "phone": null,
+     "source_url": "https://greensborocollegesports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://greensborocollegesports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://greensborocollegesports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://greensborocollegesports.com/",
+ "requests": [
+  {
+   "url": "https://greensborocollegesports.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://greensborocollegesports.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://greensborocollegesports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

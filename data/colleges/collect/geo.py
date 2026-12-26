@@ -71,6 +71,10 @@ for code, names in COUNTRIES.items():
         LOOKUP[n] = code
 
 
+US_COMPACT = {re.sub(r"[\s.]", "", u) for u in US if len(re.sub(r"[\s.]", "", u)) >= 2} - {"in", "me", "or", "oh", "hi", "ok", "la", "pa", "de", "al", "ga", "co", "ma", "mo"}
+US_COMPACT |= {"fl", "mt", "vt", "nc", "nd", "sd", "wva", "mon", "ohio", "pa", "ga", "fla", "ala", "ill", "minn", "wis", "va"}
+
+
 def country(hometown):
     if not hometown:
         return None
@@ -85,8 +89,35 @@ def country(hometown):
             return LOOKUP.get(r) or LOOKUP.get(p)
         if r in US or p in US or (p + ".") in US:
             return "US"
+    # "Harvey N.D.", "Buffalo, W. Va", "Sarasota. Fla.", "Kalispell, M.T.": state at the end without a comma
+    words = re.split(r"[\s,.]+", hometown.lower().strip(" .,"))
+    for k in (2, 1):
+        tail = "".join(words[-k:]) if len(words) >= k else ""
+        if tail in US_COMPACT:
+            return "US"
     last = raw[-1] if raw else ""
     for n, code in LOOKUP.items():
         if re.search(r"\b" + re.escape(n) + r"\b", last):
             return code
     return None
+
+
+STATE_CODE = {}
+for row in US_STATES.replace("\n", "").split("|"):
+    parts = row.strip().split(" ")
+    code = parts[-1]
+    full = " ".join(p for p in parts if not (p.endswith(".") or p.isupper()))
+    for n in [full, *[p for p in parts if p.endswith(".") or p.isupper()]]:
+        STATE_CODE[n.lower().rstrip(".")] = code
+
+
+def region(hometown):
+    """US state code for US hometowns ("Scottsdale, Ariz." → "AZ"), else the country code."""
+    c = country(hometown)
+    if c != "US":
+        return c
+    for part in reversed([p.strip().lower().rstrip(".") for p in re.split(r"[,/]", hometown) if p.strip()]):
+        if part in STATE_CODE:
+            return STATE_CODE[part]
+    m = re.search(r"\s([A-Z]{2})$", hometown.strip())
+    return m.group(1) if m else None

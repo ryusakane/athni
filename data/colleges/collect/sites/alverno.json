@@ -1,0 +1,116 @@
+{
+ "slug": "alverno",
+ "athletics_url": "https://athletics.alverno.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://athletics.alverno.edu/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/alverno.golf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.alverno.edu/sports/womens-golf/roster",
+   "roster_source_url": "https://athletics.alverno.edu/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Emma Aguilera",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Waukesha, Wis.",
+     "country": "US",
+     "previous_school": "Waukesha West",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ash Eldridge",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Kenosha, Wis.",
+     "country": "US",
+     "previous_school": "Indian Trail",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Yazmin Fernandez-Chavez",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Milwaukee, Wis.",
+     "country": "US",
+     "previous_school": "Pius XI Catholic",
+     "class_raw": "So."
+    },
+    {
+     "name": "Lilly Fisher",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Chicago Heights, Ill.",
+     "country": "US",
+     "previous_school": "Bloom Township",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Michelle Hess",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Aurora, Ill.",
+     "country": "US",
+     "previous_school": "Metea Valley",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "May Wendelberger",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Wauwatosa, Wis.",
+     "country": "US",
+     "previous_school": "Wauwatosa East",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Erik Brooks",
+     "title": "Head Coach",
+     "email": "erik.brooks@alverno.edu",
+     "phone": null,
+     "source_url": "https://athletics.alverno.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.alverno.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Avery Maxwell",
+     "title": "Assistant Coach",
+     "email": "maxwelaa@alverno.edu",
+     "phone": null,
+     "source_url": "https://athletics.alverno.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.alverno.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://athletics.alverno.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.alverno.edu/",
+ "requests": [
+  {
+   "url": "https://athletics.alverno.edu/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.alverno.edu/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.alverno.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

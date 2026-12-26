@@ -1,0 +1,172 @@
+{
+ "slug": "lakeland",
+ "athletics_url": "https://lakelandmuskies.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://lakelandmuskies.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://lakelandmuskies.com/sports/mens-golf/roster",
+   "roster_source_url": "https://lakelandmuskies.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Brandon Bloechel",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Sheboygan, Wis.",
+     "country": "US",
+     "previous_school": "Sheboygan North",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Parker Braun",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Brillion, Wis.",
+     "country": "US",
+     "previous_school": "Brillion",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Kaiden Dopp",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Wild Rose, Wis.",
+     "country": "US",
+     "previous_school": "Wild Rose",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Carter Koch",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Oconto, Wis.",
+     "country": "US",
+     "previous_school": "Oconto",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ayden Long",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Oostburg, Wis.",
+     "country": "US",
+     "previous_school": "Oostburg",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "James Keck",
+     "title": "Head Men's Golf Coach",
+     "email": "keckj@lakeland.edu",
+     "phone": "ext. 2184",
+     "source_url": "https://lakelandmuskies.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://lakelandmuskies.com/staff-directory",
+      "phone": "https://lakelandmuskies.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://lakelandmuskies.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://lakelandmuskies.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://lakelandmuskies.com/sports/womens-golf/roster",
+   "roster_source_url": "https://lakelandmuskies.com/sports/womens-golf/roster",
+   "roster_season": "2025-26",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Madeline Diedrich",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "La Porte, Ind.",
+     "country": "US",
+     "previous_school": "La Porte",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Meghan MacPhee",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Marquette, Mich.",
+     "country": "US",
+     "previous_school": "Marquette",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jenna Shea",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Appleton, Wis.",
+     "country": "US",
+     "previous_school": "Kimberly",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Savannah Szalanski",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Watertown, Wis.",
+     "country": "US",
+     "previous_school": "Watertown",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "James Keck",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "keckj@lakeland.edu",
+     "phone": "ext. 2184",
+     "source_url": "https://lakelandmuskies.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://lakelandmuskies.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://lakelandmuskies.com/",
+ "requests": [
+  {
+   "url": "https://lakelandmuskies.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://lakelandmuskies.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://lakelandmuskies.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://lakelandmuskies.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://lakelandmuskies.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://lakelandmuskies.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

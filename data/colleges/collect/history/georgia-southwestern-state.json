@@ -1,0 +1,908 @@
+{
+ "slug": "georgia-southwestern-state",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://gswcanes.com/sports/mgolf",
+   "seasons": {
+    "2025-26": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2025-26",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Sam Brown",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Sofia, Bulgaria",
+       "country": "BG",
+       "previous_school": "George Mason University",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/sam-brown/3299"
+      },
+      {
+       "name": "Sacha Corlouër",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Nouméa, France",
+       "country": "FR",
+       "previous_school": "CNED",
+       "class_raw": "Fr.",
+       "profile_url": null
+      },
+      {
+       "name": "João Costa",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Carcavelos, Portugal",
+       "country": "PT",
+       "previous_school": "Asbury University",
+       "class_raw": "Sr.",
+       "profile_url": null
+      },
+      {
+       "name": "Oscar Hammar",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Varberg, Sweden",
+       "country": "SE",
+       "previous_school": "Bethany College",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/oscar-hammar/3301"
+      },
+      {
+       "name": "Elias Järn",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Habo, Sweden",
+       "country": "SE",
+       "previous_school": "Davis & Elkins College",
+       "class_raw": "Jr.",
+       "profile_url": null
+      },
+      {
+       "name": "Jordan Jones",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Auckland, New Zealand",
+       "country": "NZ",
+       "previous_school": "University of Central Arkansas",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jordan-jones/3300"
+      },
+      {
+       "name": "Stefan Rojas",
+       "class_year": "FR",
+       "redshirt": true,
+       "hometown": "Mamer, Luxembourg",
+       "country": "LU",
+       "previous_school": "James Madison University",
+       "class_raw": "R-Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/stefan-rojas/3305"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/117"
+      }
+     ]
+    },
+    "2024-25": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2024-25",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Davis Aaron",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Tuscaloosa, Ala.",
+       "country": "US",
+       "previous_school": "Huntington College",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/davis-aaron/3010"
+      },
+      {
+       "name": "Sam Brown",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Sofia, Bulgaria",
+       "country": "BG",
+       "previous_school": "George Mason University",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/sam-brown/3011"
+      },
+      {
+       "name": "João Costa",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Carcavelos, Portugal",
+       "country": "PT",
+       "previous_school": "Asbury University",
+       "class_raw": "Jr.",
+       "profile_url": null
+      },
+      {
+       "name": "Nicolas Escobar",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Guayaquil, Ecuador",
+       "country": "EC",
+       "previous_school": "Colegio Ausubel",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nicolas-escobar/3013"
+      },
+      {
+       "name": "Felipe Gomez",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Santander, Spain",
+       "country": "ES",
+       "previous_school": "Clayton State University",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/felipe-gomez/3014"
+      },
+      {
+       "name": "Oscar Hammar",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Varberg, Sweden",
+       "country": "SE",
+       "previous_school": "Bethany College",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/oscar-hammar/3015"
+      },
+      {
+       "name": "Jordan Jones",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Auckland, New Zealand",
+       "country": "NZ",
+       "previous_school": "University of Central Arkansas",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jordan-jones/3016"
+      },
+      {
+       "name": "Mateo Quiroga",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Buenos Aires, Argentina",
+       "country": "AR",
+       "previous_school": "Missouri Valley College",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/mateo-quiroga/3017"
+      },
+      {
+       "name": "Joseph Vinyard",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Gardendale, Ala.",
+       "country": "US",
+       "previous_school": "Wallace State Community College",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/joseph-vinyard/3018"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/85"
+      }
+     ]
+    },
+    "2023-24": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2023-24",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Davis Aaron",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Tuscaloosa, Ala.",
+       "country": "US",
+       "previous_school": "Huntington College",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/davis-aaron/1009"
+      },
+      {
+       "name": "João Costa",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Carcavelos, Portugal",
+       "country": "PT",
+       "previous_school": "Asbury University",
+       "class_raw": "So.",
+       "profile_url": null
+      },
+      {
+       "name": "Nicolas Escobar",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Guayaquil, Ecuador",
+       "country": "EC",
+       "previous_school": "Colegio Ausubel",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nicolas-escobar/1011"
+      },
+      {
+       "name": "Erik Fogel",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Lincoln Memorial",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/erik-fogel/1012"
+      },
+      {
+       "name": "Mateo Quiroga",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Buenos Aires, Argentina",
+       "country": "AR",
+       "previous_school": "Missouri Valley College",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/mateo-quiroga/1014"
+      },
+      {
+       "name": "Payne Sells",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Perry, Ga.",
+       "country": "US",
+       "previous_school": "Perry",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/payne-sells/1015"
+      },
+      {
+       "name": "Jack Tharrington",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Boca Raton, Fla.",
+       "country": "US",
+       "previous_school": "Johnson & Wales University",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jack-tharrington/1016"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/38"
+      }
+     ]
+    },
+    "2022-23": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2022-23",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Nicolas Escobar",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Guayaquil, Ecuador",
+       "country": "EC",
+       "previous_school": "Colegio Ausubel",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nicolas-escobar/1000"
+      },
+      {
+       "name": "Erik Fogel",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Lincoln Memorial",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/erik-fogel/1002"
+      },
+      {
+       "name": "Chase McLain",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Leesburg, Ga.",
+       "country": "US",
+       "previous_school": "Albany State University",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/chase-mclain/1004"
+      },
+      {
+       "name": "Trey Odom",
+       "class_year": "GR",
+       "redshirt": false,
+       "hometown": "Warner Robins, Ga.",
+       "country": "US",
+       "previous_school": "Savannah State",
+       "class_raw": "Gr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/trey-odom/1005"
+      },
+      {
+       "name": "Payne Sells",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Perry, Ga.",
+       "country": "US",
+       "previous_school": "Perry",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/payne-sells/1007"
+      },
+      {
+       "name": "Jack Tharrington",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Boca Raton, Fla.",
+       "country": "US",
+       "previous_school": "Johnson & Wales University",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jack-tharrington/1008"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/118"
+      }
+     ]
+    },
+    "2021-22": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2021-22",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Nicolas Escobar",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Guayaquil, Ecuador",
+       "country": "EC",
+       "previous_school": "Colegio Ausubel",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nicolas-escobar/992"
+      },
+      {
+       "name": "Simon Estrada",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Armenia, Columbia",
+       "country": null,
+       "previous_school": "GI School",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/simon-estrada/993"
+      },
+      {
+       "name": "Erik Fogel",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Lincoln Memorial",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/erik-fogel/994"
+      },
+      {
+       "name": "Saksit Jairak",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Nakhonsawan, Thailand",
+       "country": "TH",
+       "previous_school": "Dodge City CC",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/saksit-jairak/995"
+      },
+      {
+       "name": "Chase McLain",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Leesburg, Ga.",
+       "country": "US",
+       "previous_school": "Albany State University",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/chase-mclain/996"
+      },
+      {
+       "name": "Payne Sells",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Perry, Ga.",
+       "country": "US",
+       "previous_school": "Perry",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/payne-sells/997"
+      },
+      {
+       "name": "Jack Tharrington",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Boca Raton, Fla.",
+       "country": "US",
+       "previous_school": "Johnson & Wales University",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jack-tharrington/998"
+      },
+      {
+       "name": "Alex Wells",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Evans, Ga.",
+       "country": "US",
+       "previous_school": "Greenbrier",
+       "class_raw": "Rs.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/alex-wells/999"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/119"
+      }
+     ]
+    },
+    "2020-21": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2020-21",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Jaxson Daskalos",
+       "class_year": "GR",
+       "redshirt": false,
+       "hometown": "Albany, Ore.",
+       "country": "US",
+       "previous_school": "Concordia-Portland",
+       "class_raw": "Gr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jaxson-daskalos/984"
+      },
+      {
+       "name": "Nicolas Escobar",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Guayaquil, Ecuador",
+       "country": "EC",
+       "previous_school": "Colegio Ausubel",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nicolas-escobar/985"
+      },
+      {
+       "name": "Simon Estrada",
+       "class_year": "FR",
+       "redshirt": true,
+       "hometown": "Armenia, Columbia",
+       "country": null,
+       "previous_school": "GI School",
+       "class_raw": "R-Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/simon-estrada/986"
+      },
+      {
+       "name": "Erik Fogel",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Lincoln Memorial",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/erik-fogel/987"
+      },
+      {
+       "name": "Saksit Jairak",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Nakhonsawan, Thailand",
+       "country": "TH",
+       "previous_school": "Dodge City CC",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/saksit-jairak/988"
+      },
+      {
+       "name": "Chase McLain",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Leesburg, Ga.",
+       "country": "US",
+       "previous_school": "Albany State University",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/chase-mclain/989"
+      },
+      {
+       "name": "Payne Sells",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Perry, Ga.",
+       "country": "US",
+       "previous_school": "Perry",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/payne-sells/990"
+      },
+      {
+       "name": "Jack Tharrington",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Boca Raton, Fla.",
+       "country": "US",
+       "previous_school": "Johnson & Wales University",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/jack-tharrington/991"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/120"
+      }
+     ]
+    },
+    "2019-20": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2019-20",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Elias Birkeland",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Molde, Norway",
+       "country": "NO",
+       "previous_school": "Wang Toppidrett",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/elias-birkeland/978"
+      },
+      {
+       "name": "Simon Estrada",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Armenia, Columbia",
+       "country": null,
+       "previous_school": "GI School",
+       "class_raw": "Rs.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/simon-estrada/979"
+      },
+      {
+       "name": "Saksit Jairak",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Nakhonsawan, Thailand",
+       "country": "TH",
+       "previous_school": "Lagalle Chotiravi Nakhonsawan",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/saksit-jairak/980"
+      },
+      {
+       "name": "Cole Madison",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Appling, Ga.",
+       "country": "US",
+       "previous_school": "Greenbrier",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/cole-madison/981"
+      },
+      {
+       "name": "Chase McLain",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Leesburg, Ga.",
+       "country": "US",
+       "previous_school": "Lee",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/chase-mclain/982"
+      },
+      {
+       "name": "Vincent Norrman",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Fredrika Brebergymnasiet",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/vincent-norrman/983"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/121"
+      }
+     ]
+    },
+    "2018-19": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2018-19",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Tyler Barker",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Evans, Ga.",
+       "country": "US",
+       "previous_school": "Greenbrier",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/tyler-barker/971"
+      },
+      {
+       "name": "Elias Birkeland",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Molde, Norway",
+       "country": "NO",
+       "previous_school": "Wang Toppidrett",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/elias-birkeland/972"
+      },
+      {
+       "name": "Ryan Cahill",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Ascot, England",
+       "country": "GB",
+       "previous_school": "Windsor School",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/ryan-cahill/973"
+      },
+      {
+       "name": "Simon Estrada",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Armenia, Columbia",
+       "country": null,
+       "previous_school": "GI School",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/simon-estrada/974"
+      },
+      {
+       "name": "Wil Hernandez",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Thomaston, Ga.",
+       "country": "US",
+       "previous_school": "Upson-Lee",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/wil-hernandez/975"
+      },
+      {
+       "name": "Cole Madison",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Appling, Ga.",
+       "country": "US",
+       "previous_school": "Greenbrier",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/cole-madison/976"
+      },
+      {
+       "name": "Vincent Norrman",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Fredrika Brebergymnasiet",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/vincent-norrman/977"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/122"
+      }
+     ]
+    },
+    "2017-18": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2017-18",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Tyler Barker",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Evans, Ga.",
+       "country": "US",
+       "previous_school": "Greenbrier",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/tyler-barker/965"
+      },
+      {
+       "name": "Elias Birkeland",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Molde, Norway",
+       "country": "NO",
+       "previous_school": "Wang Toppidrett",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/elias-birkeland/966"
+      },
+      {
+       "name": "Ryan Cahill",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Ascot, England",
+       "country": "GB",
+       "previous_school": "Windsor School",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/ryan-cahill/967"
+      },
+      {
+       "name": "Nix Duncan",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Augusta, Ga.",
+       "country": "US",
+       "previous_school": "Aquinas",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nix-duncan/968"
+      },
+      {
+       "name": "Wil Hernandez",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Thomaston, Ga.",
+       "country": "US",
+       "previous_school": "Upson-Lee",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/wil-hernandez/969"
+      },
+      {
+       "name": "Vincent Norrman",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Fredrika Brebergymnasiet",
+       "class_raw": "So.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/vincent-norrman/970"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/123"
+      }
+     ]
+    },
+    "2016-17": {
+     "url": "https://gswcanes.com/sports/mgolf/roster/2016-17",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Ethan Chamineak",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Thomson, Ga.",
+       "country": "US",
+       "previous_school": "Thomson",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/ethan-chamineak/958"
+      },
+      {
+       "name": "Nix Duncan",
+       "class_year": "JR",
+       "redshirt": false,
+       "hometown": "Augusta, Ga.",
+       "country": "US",
+       "previous_school": "Aquinas",
+       "class_raw": "Jr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nix-duncan/959"
+      },
+      {
+       "name": "Fraser Johnston",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Port Seton, Scotland",
+       "country": "GB",
+       "previous_school": "Preston Lodge",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/fraser-johnston/960"
+      },
+      {
+       "name": "Vincent Norrman",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Stockholm, Sweden",
+       "country": "SE",
+       "previous_school": "Fredrika Brebergymnasiet",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/vincent-norrman/961"
+      },
+      {
+       "name": "Nicholas Ward",
+       "class_year": "SR",
+       "redshirt": false,
+       "hometown": "Eastbourne, England",
+       "country": "GB",
+       "previous_school": "Ratton",
+       "class_raw": "Sr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/nicholas-ward/962"
+      },
+      {
+       "name": "Alex Wells",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Evans, Ga.",
+       "country": "US",
+       "previous_school": "Greenbrier",
+       "class_raw": "Fr.",
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/alex-wells/964"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Darcy Donaldson",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://gswcanes.com/sports/mens-golf/roster/coaches/darcy-donaldson/124"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2022-23",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2021-22",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2020-21",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2019-20",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2018-19",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2017-18",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster/2016-17",
+   "status": 200
+  }
+ ]
+}

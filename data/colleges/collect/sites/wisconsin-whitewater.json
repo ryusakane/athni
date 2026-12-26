@@ -1,0 +1,178 @@
+{
+ "slug": "wisconsin-whitewater",
+ "athletics_url": "https://uwwsports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://uwwsports.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": "https://x.com/UWWwomensGolf",
+   "facebook_url": "https://www.facebook.com/UWWwomensGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://uwwsports.com/sports/womens-golf/roster",
+   "roster_source_url": "https://uwwsports.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Norah Berken",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Kaukauna, Wis.",
+     "country": "US",
+     "previous_school": "Kaukauna",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Kaylee Erickson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Eau Claire, Wis.",
+     "country": "US",
+     "previous_school": "North",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Delainey Halverson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Oregon, Wis.",
+     "country": "US",
+     "previous_school": "Oregon",
+     "class_raw": "So."
+    },
+    {
+     "name": "Megan Honn",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "LaFayette, Ind.",
+     "country": "US",
+     "previous_school": "Jefferson",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Natalie Kammer",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Fort Atkinson, Wis.",
+     "country": "US",
+     "previous_school": "Fort Atkinson",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Olivia Kernen",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Appleton, Wis.",
+     "country": "US",
+     "previous_school": "Hortonville",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Maeve Niemiec",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Menomonee Falls, Wis.",
+     "country": "US",
+     "previous_school": "Menomonee Falls",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alexa Reed",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Pewaukee, Wis.",
+     "country": "US",
+     "previous_school": "Arrowhead",
+     "class_raw": "So."
+    },
+    {
+     "name": "Breezy Roman",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Fort Atkinson, Wis.",
+     "country": "US",
+     "previous_school": "Lakeside Lutheran",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Avery Sallmann",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Dousman, Wis.",
+     "country": "US",
+     "previous_school": "Kettle Moraine",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Payton Schmidt",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Jefferson, Wis.",
+     "country": "US",
+     "previous_school": "Jefferson",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Elizabeth Vanderhei",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Mukwonago, Wis.",
+     "country": "US",
+     "previous_school": "Mukwonago",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Andrea Wieland",
+     "title": "Head Coach",
+     "email": "wielanda@uww.edu",
+     "phone": "262-472-5678",
+     "source_url": "https://uwwsports.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://uwwsports.com/staff-directory",
+      "phone": "https://uwwsports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Jeff Schmidt",
+     "title": "Assistant Coach",
+     "email": "SchmidtJJ29@uww.edu",
+     "phone": null,
+     "source_url": "https://uwwsports.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://uwwsports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Maddie O'Keefe",
+     "title": "Grad Assistant",
+     "email": null,
+     "phone": null,
+     "source_url": "https://uwwsports.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://uwwsports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://uwwsports.com/",
+ "requests": [
+  {
+   "url": "https://uwwsports.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://uwwsports.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://uwwsports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

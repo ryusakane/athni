@@ -1,0 +1,167 @@
+{
+ "slug": "guilford",
+ "athletics_url": "https://guilfordquakers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://guilfordquakers.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/gcquakergolf",
+   "x_url": "https://x.com/quakergolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://guilfordquakers.com/sports/mens-golf/roster",
+   "roster_source_url": "https://guilfordquakers.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Samanyu Bedi",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Pinehurst, N.C.",
+     "country": "US",
+     "previous_school": "Elmhurst University",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Kalani Centeno",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "North Miami Beach, Fla.",
+     "country": "US",
+     "previous_school": "Florida Virtual School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Lucas Falcone",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Palm Beach Gardens, Fla.",
+     "country": "US",
+     "previous_school": "Lynn University",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Larsen Gallimore",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Walnut Cove, N.C.",
+     "country": "US",
+     "previous_school": "South Stokes",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Braeden Gillen",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Holly Springs, N.C.",
+     "country": "US",
+     "previous_school": "Apex Friendship",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Will Gruse",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Charleston, W. Va.",
+     "country": null,
+     "previous_school": "Charleston Catholic",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Connor Lynde",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Winston-Salem, N.C.",
+     "country": "US",
+     "previous_school": "Reagan",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Gavin Peach",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "Charlotte, N.C.",
+     "country": "US",
+     "previous_school": "Charlotte Christian",
+     "class_raw": "Gr."
+    },
+    {
+     "name": "Charley Robinson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Raleigh, N.C.",
+     "country": "US",
+     "previous_school": "US Performance Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sawyer Slate",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Walnut Cove, N.C.",
+     "country": "US",
+     "previous_school": "South Stokes",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Luke Wise",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Palm Beach Gardens, Fla.",
+     "country": "US",
+     "previous_school": "The Benjamin School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Holden Yakola",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mebane, N.C.",
+     "country": "US",
+     "previous_school": "Alamance Christian School",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Ben Potter",
+     "title": "Head Men's Golf Coach",
+     "email": "bpotter@guilford.edu",
+     "phone": null,
+     "source_url": "https://guilfordquakers.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://guilfordquakers.com/staff-directory"
+     }
+    },
+    {
+     "name": "Michael Allen",
+     "title": "Volunteer Assistant Men's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://guilfordquakers.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://guilfordquakers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://guilfordquakers.com/",
+ "requests": [
+  {
+   "url": "https://guilfordquakers.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://guilfordquakers.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://guilfordquakers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

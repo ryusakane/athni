@@ -41,6 +41,8 @@ ALIASES_D23 = {
     "Claremont-Mudd-Scripps Colleges": ["Claremont-Mudd-Scripps", "CMS"], "Mary Hardin-Baylor": ["UMHB"],
     "Washington and Lee": ["W&L"], "Texas A&M University-Kingsville": ["Texas A&M-Kingsville"],
 }
+# NCAA.com links some schools to a college page instead of the athletics site.
+ATHLETICS_OVERRIDE = {"dubuque": "https://udspartans.com"}
 SHORT_D23 = {"New York University": "NYU", "Massachusetts Institute of Technology": "MIT",
              "Rochester Institute of Technology": "RIT", "Worcester Polytechnic Institute": "WPI",
              "California Institute of Technology": "Caltech", "Rensselaer Polytechnic Institute": "RPI"}
@@ -105,9 +107,9 @@ def school_page(ncaa_slug):
     city, _, state = place.rpartition(", ")
     details = dict((text(a), text(b)) for a, b in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", t, re.S))
     links = re.search(r'class="school-links"(.*?)</ul>', t, re.S)
-    web = None
+    web = ATHLETICS_OVERRIDE.get(ncaa_slug)
     for href in re.findall(r'href="([^"]+)"', links.group(1) if links else ""):
-        if not re.search(r"(twitter|x|facebook|instagram|youtube|tiktok)\.com", href):
+        if not web and not re.search(r"(twitter|x|facebook|instagram|youtube|tiktok)\.com", href):
             web = fetch.norm_url(href)
             break
     name = re.search(r'<h1 class="school-name">(.*?)</h1>', t, re.S)
@@ -132,25 +134,27 @@ def golf_genders(athletics_url):
         roots = sorted({r for r in (discover.sport_root(l, g) for l in ls if rx.search(l)) if r}, key=len)
         if roots:
             found[g] = roots[0]
-    if not found:
-        # one golf team listed as /sports/golf: the team page says whose it is
-        single = sorted({r for r in (discover.sport_root(l, "male") for l in ls
-                                      if re.search(r"/sports?/golf\b", l)) if r}, key=len)
-        if single:
-            try:
-                f2, s2, h2 = fetch.get(single[0])
-            except fetch.Blocked:
-                s2, h2 = None, ""
-            title = (re.search(r"<title>(.*?)</title>", h2 or "", re.S | re.I) or [None, ""])[1].lower() if s2 == 200 else ""
-            body = (h2 or "").lower().replace("&#39;", "'").replace("\u0027", "'") if s2 == 200 else ""
-            women = len(re.findall(r"women'?s golf", body))
-            men = len(re.findall(r"(?<!wo)men'?s golf", body))
-            if "women" in title or (women and not men):
-                found["female"] = single[0]
-            elif "men" in title or (men and not women):
+    # A team listed as plain /sports/golf: on its own it can be either; next to a women's team it is the men's.
+    single = sorted({r for r in (discover.sport_root(l, "male") for l in ls
+                                  if re.search(r"/sports?/golf\b", l)) if r}, key=len)
+    if single and "male" not in found:
+        try:
+            f2, s2, h2 = fetch.get(single[0])
+        except fetch.Blocked:
+            s2, h2 = None, ""
+        title = (re.search(r"<title>(.*?)</title>", h2 or "", re.S | re.I) or [None, ""])[1].lower() if s2 == 200 else ""
+        body = (h2 or "").lower().replace("&#39;", "'").replace("\\u0027", "'") if s2 == 200 else ""
+        women = len(re.findall(r"women'?s golf", body))
+        men = len(re.findall(r"(?<!wo)men'?s golf", body))
+        if "female" in found:
+            if s2 == 200 and "women" not in title:
                 found["male"] = single[0]
-            else:
-                found["unknown"] = single[0]  # left out; listed in schools-<division>-checked.json
+        elif "women" in title or (women and not men):
+            found["female"] = single[0]
+        elif "men" in title or (men and not women):
+            found["male"] = single[0]
+        elif s2 == 200:
+            found["unknown"] = single[0]  # left out; listed in schools-<division>-checked.json
     if not found:
         # Many sites build their menu in the browser, so the home page has no golf link: try the usual
         # team URLs. A team counts only if its roster page lists players for this season or last
@@ -173,6 +177,41 @@ def current_roster(golf_url, gender):
     return bool(r and r["players"] and (r.get("season") or "") >= RECENT)
 
 
+def school_row(ncaa_slug, p, genders, golf, taken, d1, division):
+    """The schools-<division>.json row for a school, or None when it has no golf team of its own division."""
+    name = full_name(p["name"] or p["official"])
+    short = short_name(name)
+    # Some D2/D3 schools play golf in D1 (Augusta, Francis Marion): those teams are in the D1 list already.
+    same = next((x for x in d1.values() if x["name_en"].lower() == name.lower()), None)
+    if same:
+        genders = [g for g in genders if g not in same["genders"]]
+    if not genders:
+        return None
+    if short.lower() in taken:
+        short = names.short(name)  # "Georgia College", not "Georgia"
+        if short.lower() in taken:
+            short = f"{short} ({p['state']})"  # "Charleston (WV)"
+    slug = slugify(short)
+    if slug in d1:
+        slug = f"{slug}-{(p['state'] or division).lower()}"
+    return {
+        "ncaa_slug": ncaa_slug, "slug": slug, "name_en": name, "short_name": short,
+        "aliases": sorted(set(ALIASES.get(short, [])) | set(ALIASES_D23.get(short, [])) | ({p["short"]} - {short})),
+        "conference": p["conference"], "city": p["city"], "state": p["state"], "nickname": p["nickname"],
+        "website_url": None, "athletics_url": p["athletics_url"], "genders": genders,
+        "golf_urls": golf, "sources": [p["ncaa_url"]],
+    }
+
+
+def other_divisions(division):
+    out = {}
+    for path in [os.path.join(HERE, f) for f in os.listdir(HERE) if re.match(r"schools(-d\d)?\.json$", f)]:
+        if not path.endswith(f"schools-{division}.json"):
+            for s in json.load(open(path, encoding="utf-8")):
+                out[s["slug"]] = s
+    return out
+
+
 def main():
     division = sys.argv[1]
     want = DIVISIONS[division]
@@ -184,40 +223,24 @@ def main():
             pages[slug] = dict(p, short=short, official=official)
     mine = {k: v for k, v in pages.items() if v.get("division") == want}
     print(len(mine), want, "schools", flush=True)
-    d1 = {}
-    for path in [os.path.join(HERE, f) for f in os.listdir(HERE) if re.match(r"schools(-d\d)?\.json$", f)]:
-        if not path.endswith(f"schools-{division}.json"):
-            for s in json.load(open(path, encoding="utf-8")):
-                d1[s["slug"]] = s
+    d1 = other_divisions(division)
     checked, rows = [], []
     taken = {n.lower() for x in d1.values() for n in (x["short_name"], x["name_en"])}
+    mac = {}  # schools whose athletics site refuses cloud requests, checked from ryu's Mac (mac_collect.py)
+    mac_path = os.path.join(HERE, f"schools-{division}-mac.json")
+    if os.path.exists(mac_path):
+        mac = {r["ncaa_slug"]: r for r in json.load(open(mac_path, encoding="utf-8"))}
     with cf.ThreadPoolExecutor(int(os.environ.get("ATHNI_WORKERS", "8"))) as ex:
         items = sorted(mine.items())
         for (ncaa_slug, p), (genders, golf, home) in zip(items, ex.map(lambda kv: golf_genders(kv[1]["athletics_url"]), items)):
-            name = full_name(p["name"] or p["official"])
-            short = short_name(name)
-            checked.append({"ncaa_slug": ncaa_slug, "name_en": name, "short_name": short, "athletics_url": p.get("athletics_url"),
-                            "home_status": home, "golf": golf, "ncaa_status": p["status"]})
-            # Some D2/D3 schools play golf in D1 (Augusta, Francis Marion): those teams are in the D1 list already.
-            same = next((x for x in d1.values() if x["name_en"].lower() == name.lower()), None)
-            if same:
-                genders = [g for g in genders if g not in same["genders"]]
-            if not genders:
-                continue
-            if short.lower() in taken:
-                short = names.short(name)  # "Georgia College", not "Georgia"
-                if short.lower() in taken:
-                    short = f"{short} ({p['state']})"  # "Charleston (WV)"
-            slug = slugify(short)
-            if slug in d1:
-                slug = f"{slug}-{(p['state'] or division).lower()}"
-            rows.append({
-                "ncaa_slug": ncaa_slug, "slug": slug, "name_en": name, "short_name": short,
-                "aliases": sorted(set(ALIASES.get(short, [])) | set(ALIASES_D23.get(short, [])) | ({p["short"]} - {short})),
-                "conference": p["conference"], "city": p["city"], "state": p["state"], "nickname": p["nickname"],
-                "website_url": None, "athletics_url": p["athletics_url"], "genders": genders,
-                "golf_urls": golf, "sources": [p["ncaa_url"]],
-            })
+            if home != 200 and ncaa_slug in mac:
+                genders, golf, home = mac[ncaa_slug]["genders"], mac[ncaa_slug]["golf"], "200 (from Mac)"
+            checked.append({"ncaa_slug": ncaa_slug, "name_en": full_name(p["name"] or p["official"]),
+                            "athletics_url": p.get("athletics_url"), "home_status": home, "golf": golf,
+                            "ncaa_status": p["status"], "page": p})
+            row = school_row(ncaa_slug, p, genders, golf, taken, d1, division)
+            if row:
+                rows.append(row)
     rows.sort(key=lambda s: s["slug"])
     dupes = {s["slug"] for s in rows if sum(r["slug"] == s["slug"] for r in rows) > 1}
     for s in rows:
@@ -231,7 +254,7 @@ def main():
         fh.write("\n")
     print(len(rows), want, "schools with golf;", sum("male" in s["genders"] for s in rows), "men's,",
           sum("female" in s["genders"] for s in rows), "women's;",
-          sum(1 for c in checked if c["home_status"] != 200), "athletics sites unreachable")
+          sum(1 for c in checked if not str(c["home_status"]).startswith("200")), "athletics sites unreachable")
 
 
 if __name__ == "__main__":

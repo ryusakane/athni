@@ -1,0 +1,126 @@
+{
+ "slug": "western-new-england",
+ "athletics_url": "https://wnegoldenbears.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://wnegoldenbears.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://wnegoldenbears.com/sports/mens-golf/roster",
+   "roster_source_url": "https://wnegoldenbears.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Kyle DeGroff",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Berlin, Conn.",
+     "country": "US",
+     "previous_school": "Berlin",
+     "class_raw": "Jr.",
+     "major": "Business Analytics & Information Management"
+    },
+    {
+     "name": "Aidan Devaney",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Waterbury, Conn.",
+     "country": "US",
+     "previous_school": "Holy Cross",
+     "class_raw": "So.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Rian Faiq",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Stoneham, Mass.",
+     "country": "US",
+     "previous_school": "Stoneham",
+     "class_raw": "Jr.",
+     "major": "General Business"
+    },
+    {
+     "name": "Kyle Klimas",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Newington, Conn.",
+     "country": "US",
+     "previous_school": "Newington",
+     "class_raw": "Jr.",
+     "major": "Sport Management"
+    },
+    {
+     "name": "Gavin McNally",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Coventry, Conn.",
+     "country": "US",
+     "previous_school": "Coventry",
+     "class_raw": "Fr.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Alex Noti",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Odessa, Fla.",
+     "country": "US",
+     "previous_school": "James W. Mitchell",
+     "class_raw": "Jr.",
+     "major": "Actuarial Science"
+    },
+    {
+     "name": "Timothy Spitz",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Pittsford, N.Y.",
+     "country": "US",
+     "previous_school": "Sutherland",
+     "class_raw": "Fr.",
+     "major": "Mechanical Engineering"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jim Abbott",
+     "title": "Head Coach",
+     "email": "james.abbott@wne.edu",
+     "phone": null,
+     "source_url": "https://wnegoldenbears.com/staff-directory"
+    },
+    {
+     "name": "Robert Veronesi",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://wnegoldenbears.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://wnegoldenbears.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://wnegoldenbears.com/",
+ "requests": [
+  {
+   "url": "https://wnegoldenbears.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://wnegoldenbears.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://wnegoldenbears.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

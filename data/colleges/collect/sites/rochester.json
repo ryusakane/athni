@@ -1,0 +1,139 @@
+{
+ "slug": "rochester",
+ "athletics_url": "https://uofrathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://uofrathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/rochestergolf",
+   "x_url": "https://x.com/URMENSGOLF",
+   "facebook_url": "https://www.facebook.com/University-of-Rochester-Golf-248373049866",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://uofrathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://uofrathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Arjun Aujla",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Greenbrae, CA",
+     "country": "US",
+     "previous_school": "Redwood",
+     "class_raw": "SR"
+    },
+    {
+     "name": "Galen Fowles",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Florence, MA",
+     "country": "US",
+     "previous_school": "Northampton",
+     "class_raw": "JR"
+    },
+    {
+     "name": "Harley Liu",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Surrey, British Columbia",
+     "country": "CA",
+     "previous_school": "Southridge",
+     "class_raw": "SO"
+    },
+    {
+     "name": "Anderson Palm",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Western Springs, IL",
+     "country": "US",
+     "previous_school": "Lyons Township",
+     "class_raw": "SO"
+    },
+    {
+     "name": "Ray Su",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Xiamen, China",
+     "country": "CN",
+     "previous_school": "Xiamen Haicang Experimental",
+     "class_raw": "SO"
+    },
+    {
+     "name": "Haden Wang",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Richmond Hill, Ontario",
+     "country": "CA",
+     "previous_school": "IMG Academy",
+     "class_raw": "FY"
+    },
+    {
+     "name": "Tommy Wang",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Winter Garden, FL",
+     "country": "US",
+     "previous_school": "IMG Academy",
+     "class_raw": "FY"
+    },
+    {
+     "name": "Henry Zhong",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Irving, TX",
+     "country": "US",
+     "previous_school": "Greenhill School",
+     "class_raw": "SO"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dan Wesley",
+     "title": "Golf Head Coach",
+     "email": "dwesley@sports.rochester.edu",
+     "phone": "(585) 275-7102",
+     "source_url": "https://uofrathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://uofrathletics.com/staff-directory",
+      "phone": "https://uofrathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Ben Harmon",
+     "title": "Golf Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://uofrathletics.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Matt Van Niekerk",
+     "title": "Golf Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://uofrathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://uofrathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://uofrathletics.com/",
+ "requests": [
+  {
+   "url": "https://uofrathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://uofrathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://uofrathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "slug": "colorado-school-of-mines",
+ "athletics_url": "https://csmorediggers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://minesathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/mines.golf",
+   "x_url": "https://x.com/MinesGolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://minesathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://minesathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Liam Allan",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Scottsdale, Ariz.",
+     "country": "US",
+     "previous_school": "Pinnacle",
+     "class_raw": "So.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Óli Bjarkason",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Kópavogur, Iceland",
+     "country": "IS",
+     "previous_school": "Verzlunarskóli Íslands",
+     "class_raw": "Fr.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Eric Casademont Vinyoles",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Sant Cugat del Valles, Spain",
+     "country": "ES",
+     "previous_school": "AESA Prep Academy",
+     "class_raw": "Jr.",
+     "major": "Computer Science"
+    },
+    {
+     "name": "Hunter Ellsworth",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Lakewood, Colo.",
+     "country": "US",
+     "previous_school": "Green Mountain",
+     "class_raw": "Fr.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Giacomo Gaggero",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Meadow Vista, Calif.",
+     "country": "US",
+     "previous_school": "Colfax",
+     "class_raw": "So.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Davis Kushner",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": "Cary, N.C.",
+     "country": "US",
+     "previous_school": "Cardinal Gibbons",
+     "class_raw": "R-Fr.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Enzo Martínez",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Tona, Spain",
+     "country": "ES",
+     "previous_school": "The Bolles School (Fla.)",
+     "class_raw": "So.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Devin Nguyen",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": "Huntington Beach, Calif.",
+     "country": "US",
+     "previous_school": "Huntington Beach",
+     "class_raw": "R-Fr.",
+     "major": "Business Engineering & Management Science"
+    },
+    {
+     "name": "Alexander Samuelsson",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": "The Woodlands, Texas",
+     "country": "US",
+     "previous_school": "The Woodlands",
+     "class_raw": "R-Fr.",
+     "major": "Business Engineering & Management Science"
+    },
+    {
+     "name": "Zach Shallat",
+     "class_year": "JR",
+     "redshirt": true,
+     "hometown": "Dix Hills, N.Y.",
+     "country": "US",
+     "previous_school": "Friends Academy",
+     "class_raw": "R-Jr.",
+     "major": "Mechanical Engineering"
+    },
+    {
+     "name": "Mitch Stock",
+     "class_year": "FR",
+     "redshirt": true,
+     "hometown": "Upper Arlington, Ohio",
+     "country": "US",
+     "previous_school": "Upper Arlington",
+     "class_raw": "R-Fr.",
+     "major": "Business Engineering & Management Science"
+    },
+    {
+     "name": "Charlie Tran",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Portland, Ore.",
+     "country": "US",
+     "previous_school": "Sunset",
+     "class_raw": "Sr.",
+     "major": "Mechanical Engineering"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tyler Kimble",
+     "title": "Head Coach",
+     "email": "tkimble@mines.edu",
+     "phone": "303-273-3527",
+     "source_url": "https://minesathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://minesathletics.com/staff-directory",
+      "phone": "https://minesathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Jeff Seltz",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://minesathletics.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Mike Kuzava",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://minesathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://minesathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://minesathletics.com/",
+ "requests": [
+  {
+   "url": "https://minesathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://minesathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://minesathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

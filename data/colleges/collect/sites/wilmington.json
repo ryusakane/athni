@@ -1,0 +1,183 @@
+{
+ "slug": "wilmington",
+ "athletics_url": "https://wilmingtonquakers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://wilmingtonquakers.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://wilmingtonquakers.com/sports/mens-golf/roster",
+   "roster_source_url": "https://wilmingtonquakers.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Cohen Beebe",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "St. Augustine, Fla.",
+     "country": "US",
+     "previous_school": "Beachside High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dalton Bush",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Orient, Ohio",
+     "country": "US",
+     "previous_school": "Westfall High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Isaiah Early",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Brookville, Ohio",
+     "country": "US",
+     "previous_school": "Brookville High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Nolan Hockett",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Springfield, Ohio",
+     "country": "US",
+     "previous_school": "Northwestern High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Lucas Salazar",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Xenia, Ohio",
+     "country": "US",
+     "previous_school": "Xenia High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Devon Snyder",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Wilmington, Ohio",
+     "country": "US",
+     "previous_school": "Wilmington High School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Nolan Zambori",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Martins Ferry, Ohio",
+     "country": "US",
+     "previous_school": "Martins Ferry High School",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Zach Sudinsky",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "zach.sudinsky@wilmington.edu",
+     "phone": null,
+     "source_url": "https://wilmingtonquakers.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://wilmingtonquakers.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://wilmingtonquakers.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://wilmingtonquakers.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://wilmingtonquakers.com/sports/womens-golf/roster",
+   "roster_source_url": "https://wilmingtonquakers.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Sydney Bennett",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Wilmington, Ohio",
+     "country": "US",
+     "previous_school": "Wilmington High School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Brynn Conley",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Wilmington, Ohio",
+     "country": "US",
+     "previous_school": "Wilmington High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Leighla Gruber",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "West Harrison, Ind.",
+     "country": "US",
+     "previous_school": "Franklin County High School",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Zach Sudinsky",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "zach.sudinsky@wilmington.edu",
+     "phone": null,
+     "source_url": "https://wilmingtonquakers.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://wilmingtonquakers.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://wilmingtonquakers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://wilmingtonquakers.com/",
+ "requests": [
+  {
+   "url": "https://wilmingtonquakers.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://wilmingtonquakers.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://wilmingtonquakers.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://wilmingtonquakers.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://wilmingtonquakers.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://wilmingtonquakers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

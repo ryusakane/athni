@@ -1,0 +1,124 @@
+{
+ "slug": "northwest-missouri-state",
+ "athletics_url": "https://bearcatsports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://bearcatsports.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://bearcatsports.com/sports/womens-golf/roster",
+   "roster_source_url": "https://bearcatsports.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Lexi Bartley",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Fargo, N.D.",
+     "country": "US",
+     "previous_school": "Fargo-Davies",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Lauren Briggs",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Burlington, Iowa",
+     "country": "US",
+     "previous_school": "Burlington",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Shaylee Ficken",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "O'Fallon, Ill.",
+     "country": "US",
+     "previous_school": "O'Fallon Township",
+     "class_raw": "So."
+    },
+    {
+     "name": "Wildah Jarestam",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Karlstad, Sweden",
+     "country": "SE",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Delaney Medlyn",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Cary, Ill.",
+     "country": "US",
+     "previous_school": "Cary-Grove",
+     "class_raw": "So."
+    },
+    {
+     "name": "Clara Peake",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Binscarth, Manitoba, Canada",
+     "country": "CA",
+     "previous_school": "Park West",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Beatriz Pinheiro",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Curitiba, Brazil",
+     "country": "BR",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Carleigh Reoh",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Gretna, Neb.",
+     "country": "US",
+     "previous_school": "Gretna",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Lathan Croy",
+     "title": "Head Coach",
+     "email": "lcroy@nwmissouri.edu",
+     "phone": null,
+     "source_url": "https://bearcatsports.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://bearcatsports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://bearcatsports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://bearcatsports.com/",
+ "requests": [
+  {
+   "url": "https://bearcatsports.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://bearcatsports.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://bearcatsports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

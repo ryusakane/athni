@@ -1,0 +1,134 @@
+{
+ "slug": "st-josephs-long-island",
+ "athletics_url": "https://sjliathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://sjliathletics.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://sjliathletics.com/sports/mgolf/roster",
+   "roster_source_url": "https://sjliathletics.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Gabe Presutti",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Westhampton, NY",
+     "country": "US",
+     "previous_school": "Westhampton Beach",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Alex DeLuca",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Medford, NY",
+     "country": "US",
+     "previous_school": "Patchogue-Medford",
+     "class_raw": "So."
+    },
+    {
+     "name": "Dominick Glatz",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Commack, NY",
+     "country": "US",
+     "previous_school": "Commack",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Reilly Hanley",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Ronkonkoma NY",
+     "country": "US",
+     "previous_school": "Connetquot",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dennis Lynch Jr.",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Smithtown, NY",
+     "country": "US",
+     "previous_school": "Hauppauge",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Shaun Mischler",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Stony Brook, NY",
+     "country": "US",
+     "previous_school": "Ward Melville",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jace Pesce",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Riverhead, NY",
+     "country": "US",
+     "previous_school": "Riverhead",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Charles Salerno",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Holtsville, NY",
+     "country": "US",
+     "previous_school": "Sachem East",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Chase Zere",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Ronkonkoma, NY",
+     "country": "US",
+     "previous_school": "Connetquot",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff DiMarco",
+     "title": "Head Coach",
+     "email": "jdimarco@sjny.edu",
+     "phone": "631-687-1457",
+     "source_url": "https://sjliathletics.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://sjliathletics.com/staff-directory",
+      "phone": "https://sjliathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://sjliathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://sjliathletics.com/",
+ "requests": [
+  {
+   "url": "https://sjliathletics.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://sjliathletics.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://sjliathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

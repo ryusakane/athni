@@ -1,0 +1,107 @@
+{
+ "slug": "chadron-state",
+ "athletics_url": "https://chadroneagles.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://chadroneagles.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/csc_womens_golf",
+   "x_url": "https://x.com/cscwgolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://chadroneagles.com/sports/womens-golf/roster",
+   "roster_source_url": "https://chadroneagles.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Taegan Bach",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Chadron, Neb.",
+     "country": "US",
+     "previous_school": "Chadron HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Klara Kleinig",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Leipzig, Germany",
+     "country": "DE",
+     "previous_school": "Silver Lake HS (Kan.)",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Macy Kleve",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Windsor, Colo.",
+     "country": "US",
+     "previous_school": "Windsor HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Lauren Knapp",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Rapid City, S.D.",
+     "country": "US",
+     "previous_school": "Stevens HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Maggie Teague",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Casper, Wyo.",
+     "country": "US",
+     "previous_school": "Natrona County HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Brooklyn Tychsen",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Berthoud, Colo.",
+     "country": "US",
+     "previous_school": "Berthoud HS",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dr. John Ritzen",
+     "title": "Head Golf Coach",
+     "email": "jritzen@csc.edu",
+     "phone": "308-430-5071",
+     "source_url": "https://chadroneagles.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://chadroneagles.com/staff-directory",
+      "phone": "https://chadroneagles.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://chadroneagles.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://chadroneagles.com/",
+ "requests": [
+  {
+   "url": "https://chadroneagles.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://chadroneagles.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://chadroneagles.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

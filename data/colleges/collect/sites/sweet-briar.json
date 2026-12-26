@@ -1,0 +1,106 @@
+{
+ "slug": "sweet-briar",
+ "athletics_url": "https://vixenathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://vixenathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://vixenathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://vixenathletics.com/sports/womens-golf/roster",
+   "roster_season": "2025-26",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Reiyn Hart",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bridgton, Maine",
+     "country": "US",
+     "previous_school": "Lake Region",
+     "class_raw": "So.",
+     "major": "Undeclared"
+    },
+    {
+     "name": "Kailei Minter",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Martinsville, Va.",
+     "country": "US",
+     "previous_school": "Magna Vista",
+     "class_raw": "Jr.",
+     "major": "Engineering Science"
+    },
+    {
+     "name": "Isabella Peregrine",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Liberty, Mo.",
+     "country": "US",
+     "previous_school": "Liberty",
+     "class_raw": "Jr.",
+     "major": "Engineering Science"
+    },
+    {
+     "name": "Tori Rosen",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Collegeville, Pa.",
+     "country": "US",
+     "previous_school": "Methacton",
+     "class_raw": "So.",
+     "major": "Environmental Science"
+    },
+    {
+     "name": "Kendel Wickline",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Frederick, Md.",
+     "country": "US",
+     "previous_school": "Frederick",
+     "class_raw": "Jr.",
+     "major": "Political Science"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Garnet Manley Jr.",
+     "title": "Head Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://vixenathletics.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Logan Beach",
+     "title": "Volunteer Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://vixenathletics.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://vixenathletics.com/",
+ "requests": [
+  {
+   "url": "https://vixenathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://vixenathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://vixenathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "slug": "wellesley",
+ "athletics_url": "https://wellesleyblue.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://wellesleyblue.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/wellesleygolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://wellesleyblue.com/sports/womens-golf/roster",
+   "roster_source_url": "https://wellesleyblue.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Kaurvaki Bajpai",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Chantilly, Va.",
+     "country": "US",
+     "previous_school": "Freedom",
+     "class_raw": null
+    },
+    {
+     "name": "Savannah Boyd",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Shanghai, China",
+     "country": "CN",
+     "previous_school": "Shanghai American School Pudong",
+     "class_raw": null
+    },
+    {
+     "name": "Alice Chen",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Shanghai, China",
+     "country": "CN",
+     "previous_school": "Shanghai Starriver Bilingual School",
+     "class_raw": null
+    },
+    {
+     "name": "Aileen Du",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Auckland, New Zealand",
+     "country": "NZ",
+     "previous_school": "Saint Kentigern",
+     "class_raw": null
+    },
+    {
+     "name": "Allyson Duan",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Buffalo Grove, Ill.",
+     "country": "US",
+     "previous_school": "Adlai E. Stevenson",
+     "class_raw": null
+    },
+    {
+     "name": "Caris Lee",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Los Angeles, Calif.",
+     "country": "US",
+     "previous_school": "Notre Dame",
+     "class_raw": null
+    },
+    {
+     "name": "Kate Lee",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Lake Oswego, Ore.",
+     "country": "US",
+     "previous_school": "Jesuit",
+     "class_raw": null
+    },
+    {
+     "name": "Sophia Lewis",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Ventura, Calif.",
+     "country": "US",
+     "previous_school": "Foothill Technology",
+     "class_raw": null
+    },
+    {
+     "name": "Jessica Li",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Temecula, Calif.",
+     "country": "US",
+     "previous_school": "Great Oak",
+     "class_raw": null
+    },
+    {
+     "name": "Madison Soong",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Chino Hills, Calif.",
+     "country": "US",
+     "previous_school": "Ruben S. Ayala",
+     "class_raw": null
+    },
+    {
+     "name": "Michelle Su",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Clermont, Fla.",
+     "country": "US",
+     "previous_school": "Montverde Academy",
+     "class_raw": null
+    },
+    {
+     "name": "Grace Sun",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "San Diego, Calif.",
+     "country": "US",
+     "previous_school": "The Bishop's School",
+     "class_raw": null
+    },
+    {
+     "name": "Audrey Wang",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Fremont, Calif.",
+     "country": "US",
+     "previous_school": "Mission San Jose",
+     "class_raw": null
+    },
+    {
+     "name": "Sarah Yeh",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": "Danville, Calif.",
+     "country": "US",
+     "previous_school": "Redwood Christian",
+     "class_raw": null
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jackie Beck",
+     "title": "Head Golf Coach; PERA Assistant Professor of the Practice",
+     "email": "jb117@wellesley.edu",
+     "phone": "781-283-1864",
+     "source_url": "https://wellesleyblue.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://wellesleyblue.com/staff-directory",
+      "phone": "https://wellesleyblue.com/staff-directory"
+     }
+    },
+    {
+     "name": "Mike Marchitto",
+     "title": "Assistant Golf Coach",
+     "email": "mm166@wellesley.edu",
+     "phone": null,
+     "source_url": "https://wellesleyblue.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://wellesleyblue.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://wellesleyblue.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://wellesleyblue.com/",
+ "requests": [
+  {
+   "url": "https://wellesleyblue.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://wellesleyblue.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://wellesleyblue.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

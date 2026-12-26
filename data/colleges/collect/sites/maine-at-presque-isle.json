@@ -1,0 +1,124 @@
+{
+ "slug": "maine-at-presque-isle",
+ "athletics_url": "https://owls.umpi.edu/landing/index",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://owls.umpi.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://owls.umpi.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://owls.umpi.edu/sports/mens-golf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Ethan Anderson",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Greenville, ME",
+     "country": "US",
+     "previous_school": "Greenville HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Luke Beidelman",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Caribou, ME",
+     "country": "US",
+     "previous_school": "Caribou HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Kamden Morlock",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "St. Joseph, MO",
+     "country": "US",
+     "previous_school": "Benton HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Matthew Pelletier",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Caribou, ME",
+     "country": "US",
+     "previous_school": "Caribou HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jaxson Sockbeson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Indian Island, ME",
+     "country": "US",
+     "previous_school": "John Bapst HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Lucas Tataryn",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Peterborough, ON, Canada",
+     "country": "CA",
+     "previous_school": "St. Peter's HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Avery Thibodeau",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Caribou, ME",
+     "country": "US",
+     "previous_school": "Caribou HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Daniel Wrigley",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Presque Isle, ME",
+     "country": "US",
+     "previous_school": "Presque Isle HS",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Michael Boone",
+     "title": "Head Men's Golf Coach",
+     "email": "michael.j.boone@maine.edu",
+     "phone": null,
+     "source_url": "https://owls.umpi.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://owls.umpi.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://owls.umpi.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://owls.umpi.edu/",
+ "requests": [
+  {
+   "url": "https://owls.umpi.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://owls.umpi.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://owls.umpi.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

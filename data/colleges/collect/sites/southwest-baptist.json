@@ -1,0 +1,151 @@
+{
+ "slug": "southwest-baptist",
+ "athletics_url": "https://sbubearcats.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://www.sbubearcats.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://www.sbubearcats.com/sports/golf/roster",
+   "roster_source_url": "https://www.sbubearcats.com/sports/golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Kloden Brown",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Coogee, Western Australia",
+     "country": "AU",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dominic Graff",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bixby, OK",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "JJ Grimm",
+     "class_year": "SO",
+     "redshirt": true,
+     "hometown": "Coralville, IA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "R-So."
+    },
+    {
+     "name": "William House",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Somerset, England",
+     "country": "GB",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Charlie Hoyt",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Seabrook, TX",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Logan MacLaughlin",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Springfield, MO",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jacob Methvin",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Bolivar, MO",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Aiden Page",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Blanco, TX",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Will Porter",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Monroe, LA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Asher Rust",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Walnut Grove, MO",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Blake Strong",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Olathe, KS",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Lee Manly",
+     "title": "Head Men's Golf Coach",
+     "email": "lee.manly@sbuniv.edu",
+     "phone": null,
+     "source_url": "https://www.sbubearcats.com/sports/golf/roster",
+     "field_sources": {
+      "email": "https://www.sbubearcats.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://www.sbubearcats.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.sbubearcats.com/",
+ "requests": [
+  {
+   "url": "https://www.sbubearcats.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.sbubearcats.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.sbubearcats.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

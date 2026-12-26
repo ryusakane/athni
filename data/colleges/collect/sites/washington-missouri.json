@@ -1,0 +1,134 @@
+{
+ "slug": "washington-missouri",
+ "athletics_url": "https://washubears.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://washubears.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/washugolf",
+   "x_url": "https://x.com/washuwgolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://washubears.com/sports/wgolf/roster",
+   "roster_source_url": "https://washubears.com/sports/wgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Amy Beanblossom",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Winnetka, Ill.",
+     "country": "US",
+     "previous_school": "New Trier",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Angela Chen",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Chandler, Ariz.",
+     "country": "US",
+     "previous_school": "Hamilton",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jessica Liu",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Newport Coast, Calif.",
+     "country": "US",
+     "previous_school": "St. Margaret's Episcopal School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Nicole McGuire",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Bloomingdale, Ill.",
+     "country": "US",
+     "previous_school": "Glenbard North",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Mabrie McMahan",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Austin, Texas",
+     "country": "US",
+     "previous_school": "Westlake",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Eliza Meltzer",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Paradise Valley, Ariz.",
+     "country": "US",
+     "previous_school": "Phoenix Country Day School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Reagan Robinson",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Mt. Juliet, Tenn.",
+     "country": "US",
+     "previous_school": "Father Ryan",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Saxon Skinner",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Tuscaloosa, Ala.",
+     "country": "US",
+     "previous_school": "Tuscaloosa Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jessy Young",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Atlanta, Ga.",
+     "country": "US",
+     "previous_school": "The Westminster Schools",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dave Reinhardt",
+     "title": "Head Coach",
+     "email": "dreinhardt@wustl.edu",
+     "phone": "(314) 935-8512",
+     "source_url": "https://washubears.com/sports/wgolf/roster",
+     "field_sources": {
+      "email": "https://washubears.com/staff-directory",
+      "phone": "https://washubears.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://washubears.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://washubears.com/",
+ "requests": [
+  {
+   "url": "https://washubears.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://washubears.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://washubears.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "wilkes",
+ "athletics_url": "https://gowilkesu.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://gowilkesu.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [
+    {
+     "name": "Guy Rothery",
+     "title": "Head Coach",
+     "email": "guy.rothery@wilkes.edu",
+     "phone": "570-237-2777",
+     "source_url": "https://gowilkesu.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://gowilkesu.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://gowilkesu.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://gowilkesu.com/sports/womens-golf/roster",
+   "roster_source_url": "https://gowilkesu.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Haylee Bouchard",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Sioux Lookout, ON",
+     "country": "CA",
+     "previous_school": "Sioux North",
+     "class_raw": "Sr.",
+     "major": "Nursing"
+    },
+    {
+     "name": "Heather Day",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Middletown, NY",
+     "country": "US",
+     "previous_school": "Minisink Valley",
+     "class_raw": "FY",
+     "major": "Chemistry"
+    },
+    {
+     "name": "Sydnee Macdonald",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Olyphant, PA",
+     "country": "US",
+     "previous_school": "Mid Valley",
+     "class_raw": "So.",
+     "major": "Biology"
+    },
+    {
+     "name": "Kyleen McCance",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Hanover, PA",
+     "country": "US",
+     "previous_school": "Hanover Area",
+     "class_raw": "Sr.",
+     "major": "Criminology"
+    },
+    {
+     "name": "Madison Mendrzycki",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Mountain Top, PA",
+     "country": "US",
+     "previous_school": "Crestwood",
+     "class_raw": "So.",
+     "major": "Elementary Education"
+    },
+    {
+     "name": "Audrey Milne",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "London, ON",
+     "country": "CA",
+     "previous_school": "St. Thomas Aquinas",
+     "class_raw": "Sr.",
+     "major": "Sports Management"
+    },
+    {
+     "name": "Isabella Rebar",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Eynon, Pa.",
+     "country": "US",
+     "previous_school": "Valley View",
+     "class_raw": "Jr.",
+     "major": "Criminology / Sociology"
+    },
+    {
+     "name": "Leah Skudalski",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Swoyersville, PA",
+     "country": "US",
+     "previous_school": "Scranton Prep",
+     "class_raw": "FY",
+     "major": "Pharmacy"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff Lewis",
+     "title": "Head Coach",
+     "email": "jeffrey.lewis1@wilkes.edu",
+     "phone": "570-817-5906",
+     "source_url": "https://gowilkesu.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://gowilkesu.com/staff-directory",
+      "phone": "https://gowilkesu.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://gowilkesu.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://gowilkesu.com/",
+ "requests": [
+  {
+   "url": "https://gowilkesu.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://gowilkesu.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gowilkesu.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://gowilkesu.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://gowilkesu.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gowilkesu.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

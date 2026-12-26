@@ -1,0 +1,134 @@
+{
+ "slug": "penn-state-berks",
+ "athletics_url": "https://psuberksathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://psuberksathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://psuberksathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://psuberksathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Colton Buckley",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Sinking Spring, Pa.",
+     "country": "US",
+     "previous_school": "Wilson",
+     "class_raw": "So."
+    },
+    {
+     "name": "Carter Burg",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Pottstown, Pa.",
+     "country": "US",
+     "previous_school": "Pottsgrove",
+     "class_raw": "So."
+    },
+    {
+     "name": "Thomas Clark",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Topton, Pa.",
+     "country": "US",
+     "previous_school": "Brandywine Heights",
+     "class_raw": "So."
+    },
+    {
+     "name": "Brock DeJesus",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bernville, PA",
+     "country": "US",
+     "previous_school": "Schuylkill Valley",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Trent Gerhardt",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Mechanicsville, Md.",
+     "country": "US",
+     "previous_school": "St. Mary's Ryken",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Kyle Houck",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Hamburg, Pa.",
+     "country": "US",
+     "previous_school": "Hamburg Area",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Peyton Moyer",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Barto, PA",
+     "country": "US",
+     "previous_school": "Boyertown",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Cole Stevenson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lebanon, PA",
+     "country": "US",
+     "previous_school": "Cedar Crest",
+     "class_raw": "So."
+    },
+    {
+     "name": "Michael Vind",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lafayette Hill, PA",
+     "country": "US",
+     "previous_school": "Plymouth Whitemarsh",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Rich Miller",
+     "title": "Head Coach",
+     "email": "rzm573@psu.edu",
+     "phone": "570-337-1088",
+     "source_url": "https://psuberksathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://psuberksathletics.com/staff-directory",
+      "phone": "https://psuberksathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://psuberksathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://psuberksathletics.com/",
+ "requests": [
+  {
+   "url": "https://psuberksathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://psuberksathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://psuberksathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

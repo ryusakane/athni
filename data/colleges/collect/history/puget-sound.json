@@ -1,0 +1,98 @@
+{
+ "slug": "puget-sound",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://loggerathletics.com/sports/mgolf",
+   "seasons": {}
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://loggerathletics.com/sports/wgolf",
+   "seasons": {}
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/season/2025-26",
+   "status": 404
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/season/2025",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/season/2024",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://loggerathletics.com/sports/mgolf/roster/season/2023",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/season/2025-26",
+   "status": 404
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/season/2025",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/season/2024",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://loggerathletics.com/sports/wgolf/roster/season/2023",
+   "status": 200
+  }
+ ]
+}

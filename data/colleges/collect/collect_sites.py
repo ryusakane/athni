@@ -36,12 +36,13 @@ def get(url, log):
     return final, status, text
 
 
-def find_roster_url(golf_url, log):
+def find_roster_url(golf_url, log, gender):
     final, status, text = get(golf_url, log)
     if status != 200:
         return None
+    other = discover.MEN if gender == "female" else discover.WOMEN
     for l in discover.links(text, final):
-        if re.search(r"/roster/?$", l) and "golf" in l.lower():
+        if re.search(r"/roster/?$", l) and "golf" in l.lower() and not other.search(l):
             return l
     return None
 
@@ -68,10 +69,12 @@ def collect_program(home, gender, prog, log):
     roster_url = golf.rstrip("/") + "/roster"
     final, status, text = get(roster_url, log)
     if status != 200:
-        alt = find_roster_url(golf, log)
+        alt = find_roster_url(golf, log, gender)
         if alt and alt != roster_url:
             roster_url = alt
             final, status, text = get(roster_url, log)
+    if status == 200 and final and (discover.MEN if gender == "female" else discover.WOMEN).search(final):
+        status = None  # the team's roster address led to the other team's page
     if status == 200:
         r = parse.parse_roster(text, gender)
         if r:

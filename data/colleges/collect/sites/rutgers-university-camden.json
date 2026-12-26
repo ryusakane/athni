@@ -1,0 +1,133 @@
+{
+ "slug": "rutgers-university-camden",
+ "athletics_url": "https://scarletraptors.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://scarletraptors.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://scarletraptors.com/sports/mens-golf/roster",
+   "roster_source_url": "https://scarletraptors.com/sports/mens-golf/roster",
+   "roster_season": "2025-26",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Noah Eichenbaum",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Voorhees, NJ",
+     "country": "US",
+     "previous_school": "Eastern Regional",
+     "class_raw": "Fr.",
+     "major": "Accounting"
+    },
+    {
+     "name": "Pearse Lee",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Cinnaminson, NJ",
+     "country": "US",
+     "previous_school": "Cinnaminson",
+     "class_raw": "Sr.",
+     "major": "Business Accounting"
+    },
+    {
+     "name": "Santino Leone",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cinnaminson, NJ",
+     "country": "US",
+     "previous_school": "Cinnaminson",
+     "class_raw": "Jr.",
+     "major": "Business Management"
+    },
+    {
+     "name": "Ryan Macuch",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Binghamton, NY",
+     "country": "US",
+     "previous_school": "Chenango Forks",
+     "class_raw": "Sr.",
+     "major": "Criminal Justice"
+    },
+    {
+     "name": "Nick Seaver",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mullica Hill, NJ",
+     "country": "US",
+     "previous_school": "Clearview Regional",
+     "class_raw": "Fr.",
+     "major": "Finance, Accounting"
+    },
+    {
+     "name": "Jack Sheehan",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Laurel Springs, NJ",
+     "country": "US",
+     "previous_school": "Sterling",
+     "class_raw": "So.",
+     "major": "Business"
+    },
+    {
+     "name": "Andrew Slattery",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Cherry Hill, NJ",
+     "country": "US",
+     "previous_school": "Cherry Hill East",
+     "class_raw": "So.",
+     "major": "Business"
+    },
+    {
+     "name": "Reid Walker",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Riverton, NJ",
+     "country": "US",
+     "previous_school": "Palmyra",
+     "class_raw": "Sr.",
+     "major": "Marketing"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Robert Cardea",
+     "title": "Head Coach",
+     "email": "rcardea@camden.rutgers.edu",
+     "phone": "(856) 225-2733",
+     "source_url": "https://scarletraptors.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://scarletraptors.com/staff-directory",
+      "phone": "https://scarletraptors.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://scarletraptors.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://scarletraptors.com/",
+ "requests": [
+  {
+   "url": "https://scarletraptors.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://scarletraptors.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://scarletraptors.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

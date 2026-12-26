@@ -1,0 +1,94 @@
+{
+ "slug": "adams-state",
+ "athletics_url": "https://asugrizzlies.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://asugrizzlies.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://asugrizzlies.com/sports/womens-golf/roster",
+   "roster_source_url": "https://asugrizzlies.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Kiara Gallegos",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "1st"
+    },
+    {
+     "name": "Jayla Quintana",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "1st"
+    },
+    {
+     "name": "Anastasia Sanchez",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Alamosa, Colo.",
+     "country": "US",
+     "previous_school": "Monte Vista HS",
+     "class_raw": "4th"
+    },
+    {
+     "name": "Kiera Sanchez",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Alamosa, Colo.",
+     "country": "US",
+     "previous_school": "Monte Vista HS",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Nevaeh Schmitz",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Elizabeth, Colo.",
+     "country": "US",
+     "previous_school": "Elizabeth HS",
+     "class_raw": "3rd"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jolene Carrica",
+     "title": "Head Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://asugrizzlies.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://asugrizzlies.com/",
+ "requests": [
+  {
+   "url": "https://asugrizzlies.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://asugrizzlies.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://asugrizzlies.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

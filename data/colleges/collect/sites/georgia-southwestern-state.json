@@ -1,0 +1,121 @@
+{
+ "slug": "georgia-southwestern-state",
+ "athletics_url": "https://gswcanes.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://gswcanes.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://gswcanes.com/sports/mgolf/roster",
+   "roster_source_url": "https://gswcanes.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Sam Brown",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Sofia, Bulgaria",
+     "country": "BG",
+     "previous_school": "George Mason University",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Sacha Corlouër",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Nouméa, France",
+     "country": "FR",
+     "previous_school": "CNED",
+     "class_raw": "So."
+    },
+    {
+     "name": "Luis Eboli",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mérida, Mexico",
+     "country": "MX",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Elias Järn",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Habo, Sweden",
+     "country": "SE",
+     "previous_school": "Davis & Elkins College",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Jordan Jones",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Auckland, New Zealand",
+     "country": "NZ",
+     "previous_school": "University of Central Arkansas",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Stefan Rojas",
+     "class_year": "SO",
+     "redshirt": true,
+     "hometown": "Mamer, Luxembourg",
+     "country": "LU",
+     "previous_school": "James Madison University",
+     "class_raw": "R-So."
+    },
+    {
+     "name": "Milo Thim",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Åsa, Sweden",
+     "country": "SE",
+     "previous_school": "Point Park University",
+     "class_raw": "So."
+    },
+    {
+     "name": "Juan Velásquez",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Bucaramanga, Colombia",
+     "country": "CO",
+     "previous_school": "Michigan State University",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Darcy Donaldson",
+     "title": "Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://gswcanes.com/sports/mgolf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://gswcanes.com/",
+ "requests": [
+  {
+   "url": "https://gswcanes.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gswcanes.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

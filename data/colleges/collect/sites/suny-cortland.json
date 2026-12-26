@@ -1,0 +1,133 @@
+{
+ "slug": "suny-cortland",
+ "athletics_url": "https://cortlandreddragons.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://www.cortlandreddragons.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/cortlandwgolf",
+   "x_url": "https://x.com/CortlandW_Golf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://www.cortlandreddragons.com/sports/womens-golf/roster",
+   "roster_source_url": "https://www.cortlandreddragons.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Pia Aguilar",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Santiago, Chile",
+     "country": "CL",
+     "previous_school": "Colegio Highlands",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Kara Dumas",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "Jefferson",
+     "country": null,
+     "previous_school": "Gilboa-Conesville",
+     "class_raw": "Gr."
+    },
+    {
+     "name": "Kendall Farthing",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Hallstead, PA",
+     "country": "US",
+     "previous_school": "Blue Ridge",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Gina Milazzo",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Greenwood Lake",
+     "country": null,
+     "previous_school": "Warwick Valley",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Sara Pepp",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "East Islip",
+     "country": null,
+     "previous_school": "East Islip",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Mimi Rienzo",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Stewartsville, NJ",
+     "country": "US",
+     "previous_school": "Phillipsburg",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Chloe Tice",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Syracuse",
+     "country": null,
+     "previous_school": "Cicero-North Syracuse",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Steffi Trombley",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Plattsburgh",
+     "country": null,
+     "previous_school": "Plattsburgh",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Lilyana Wehrle",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Marcy",
+     "country": null,
+     "previous_school": "Whitesboro",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kalin Merkley",
+     "title": "Head Coach",
+     "email": "kalin.merkley@cortland.edu",
+     "phone": null,
+     "source_url": "https://www.cortlandreddragons.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://www.cortlandreddragons.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://www.cortlandreddragons.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.cortlandreddragons.com/",
+ "requests": [
+  {
+   "url": "https://www.cortlandreddragons.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.cortlandreddragons.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.cortlandreddragons.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "slug": "knox",
+ "athletics_url": "https://prairiefire.knox.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://prairiefire.knox.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://prairiefire.knox.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://prairiefire.knox.edu/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Adam Dominowski",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Oak Park, Ill.",
+     "country": "US",
+     "previous_school": "Oak Park & River Forest HS",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Bryce Gillock",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Nokomis, Ill.",
+     "country": "US",
+     "previous_school": "Nokomis HS",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Sho Kuroda",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Saitama, Japan",
+     "country": "JP",
+     "previous_school": "Municipal Omiya International Secondary School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Robert Pierson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Sammamish, Wash.",
+     "country": "US",
+     "previous_school": "Skyline HS",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Trevor Torres",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bourbannais, Ill.",
+     "country": "US",
+     "previous_school": "Bishop McNamara",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Nathaniel Zug",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Grinnell, Iowa",
+     "country": "US",
+     "previous_school": "Grinnell",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Preston Roth",
+     "title": "Head Men's and Women's Golf Coach",
+     "email": "proth@knox.edu",
+     "phone": "309-341-7016",
+     "source_url": "https://prairiefire.knox.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://prairiefire.knox.edu/staff-directory",
+      "phone": "https://prairiefire.knox.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://prairiefire.knox.edu/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://prairiefire.knox.edu/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://prairiefire.knox.edu/sports/womens-golf/roster",
+   "roster_source_url": "https://prairiefire.knox.edu/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Emily Allensworth",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Alexys Davis",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Khizran Fatima",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jiya Gupta",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Delhi, India",
+     "country": "IN",
+     "previous_school": "GD Goenka",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Taylor Snyder",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Oneida, Ill.",
+     "country": "US",
+     "previous_school": "ROWVA",
+     "class_raw": "1st"
+    },
+    {
+     "name": "Ella Suchomel",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "River Forest, Ill.",
+     "country": "US",
+     "previous_school": "Oak Park & River Forest HS",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Preston Roth",
+     "title": "Head Men's and Women's Golf Coach",
+     "email": "proth@knox.edu",
+     "phone": "309-341-7016",
+     "source_url": "https://prairiefire.knox.edu/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://prairiefire.knox.edu/staff-directory",
+      "phone": "https://prairiefire.knox.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://prairiefire.knox.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://prairiefire.knox.edu/",
+ "requests": [
+  {
+   "url": "https://prairiefire.knox.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://prairiefire.knox.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://prairiefire.knox.edu/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://prairiefire.knox.edu/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://prairiefire.knox.edu/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://prairiefire.knox.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

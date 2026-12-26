@@ -1,0 +1,125 @@
+{
+ "slug": "hillsdale",
+ "athletics_url": "https://hillsdalechargers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://hillsdalechargers.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/charger_golf",
+   "x_url": "https://x.com/Chargers_Golf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://hillsdalechargers.com/sports/mgolf/roster",
+   "roster_source_url": "https://hillsdalechargers.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "John Cassiday",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Grand Rapids, MI",
+     "country": "US",
+     "previous_school": "Grand Rapids Christian",
+     "class_raw": "So."
+    },
+    {
+     "name": "Roman Dammkoehler",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "La Jolta, CA",
+     "country": "US",
+     "previous_school": "Torrey Pines",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Andrew Irvine",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Gavinton, Scotland, United Kingdom",
+     "country": "GB",
+     "previous_school": "Dunbar Grammar School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Oliver Marshall",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Naples, FL",
+     "country": "US",
+     "previous_school": "Naples",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Ryan O'Rourke",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Commerce Twp., MI",
+     "country": "US",
+     "previous_school": "Walled Lake Northern",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Jackson Piacsek",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Pewaukee, WI",
+     "country": "US",
+     "previous_school": "Waukesha North",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Parker Stalcup",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lake Orion, MI",
+     "country": "US",
+     "previous_school": "Clarkston Everest Collegiate",
+     "class_raw": "So."
+    },
+    {
+     "name": "Anthony Stouder",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Sacramento, CA",
+     "country": "US",
+     "previous_school": "Jesuit",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Luke Kelly",
+     "title": "Head Men's Golf Coach",
+     "email": "lkelly@hillsdale.edu",
+     "phone": "(517) 607-3149",
+     "source_url": "https://hillsdalechargers.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://hillsdalechargers.com/staff-directory",
+      "phone": "https://hillsdalechargers.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://hillsdalechargers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://hillsdalechargers.com/",
+ "requests": [
+  {
+   "url": "https://hillsdalechargers.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://hillsdalechargers.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://hillsdalechargers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}
