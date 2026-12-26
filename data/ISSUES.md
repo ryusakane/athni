@@ -1,5 +1,419 @@
 # 要確認事項 (build.py が自動生成)
 
+- `hga-amateur-2016-boys`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-amateur-2016-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2016-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2016-boys`: source header: 171名 (欠場6名); field_size_total = starters (165)
+- `hga-amateur-2017-boys`: コース情報未登録: 早来カントリー倶楽部（北）
+- `hga-amateur-2017-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2017-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2017-boys`: source header: 168名 (欠場5名); field_size_total = starters (163)
+- `hga-amateur-2018-boys`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `hga-amateur-2018-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2018-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2018-boys`: source header: 173名 (欠場5名); field_size_total = starters (168)
+- `hga-amateur-2019-boys`: コース情報未登録: 札幌ベイゴルフ倶楽部
+- `hga-amateur-2019-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2019-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2019-boys`: source header: 167名 (欠場2名); field_size_total = starters (165)
+- `hga-amateur-2021-boys`: コース情報未登録: GOLF5カントリー美唄コース
+- `hga-amateur-2021-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2021-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2021-boys`: source header: 154名 (欠場18名); field_size_total = starters (136)
+- `hga-amateur-2022-boys`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-amateur-2022-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2022-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2022-boys`: source header: 115名 (欠場6名); field_size_total = starters (109)
+- `hga-amateur-2023-boys`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `hga-amateur-2023-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2023-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2023-boys`: source header: 107名 (欠場8名); field_size_total = starters (99)
+- `hga-amateur-2024-boys`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-amateur-2024-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2024-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2024-boys`: source header: 145名 (欠場2名); field_size_total = starters (143)
+- `hga-amateur-2025-boys`: コース情報未登録: 恵庭カントリー倶楽部（支笏・摩周）
+- `hga-amateur-2025-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2025-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2025-boys`: source header: 172名 (欠場1名); field_size_total = starters (171)
+- `hga-amateur-2026-boys`: コース情報未登録: 小樽カントリー倶楽部（新）
+- `hga-amateur-2026-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-2026-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-2026-boys`: source header: 174名 (欠場7名); field_size_total = starters (167)
+- `hga-amateur-qualifier-2016-02-boys`: コース情報未登録: 滝のカントリークラブ（中・西）
+- `hga-amateur-qualifier-2016-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2016-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2016-02-boys`: source title names the following season ('2016'); qualifier was played in 2016
+- `hga-amateur-qualifier-2016-02-boys`: source header: 70名 (欠場1名); field_size_total = starters (69)
+- `hga-amateur-qualifier-2016-06-boys`: コース情報未登録: 大雪山カントリークラブ（東）
+- `hga-amateur-qualifier-2016-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2016-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2016-06-boys`: source title names the following season ('2016'); qualifier was played in 2016
+- `hga-amateur-qualifier-2016-06-boys`: source header: 67名 (欠場2名); field_size_total = starters (65)
+- `hga-amateur-qualifier-2016-07-boys`: コース情報未登録: 帯広カントリークラブ
+- `hga-amateur-qualifier-2016-07-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2016-07-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2016-07-boys`: source title names the following season ('2016'); qualifier was played in 2016
+- `hga-amateur-qualifier-2016-07-boys`: source header: 49名 (欠場2名); field_size_total = starters (47)
+- `hga-amateur-qualifier-2017-01-boys`: コース情報未登録: クラークカントリークラブ(西→東)
+- `hga-amateur-qualifier-2017-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2017-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2017-01-boys`: source title names the following season ('2017'); qualifier was played in 2017
+- `hga-amateur-qualifier-2017-01-boys`: source header: 42名 (欠場1名); field_size_total = starters (41)
+- `hga-amateur-qualifier-2017-04-boys`: コース情報未登録: 札幌北広島ゴルフ倶楽部（東）
+- `hga-amateur-qualifier-2017-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2017-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2017-04-boys`: source title names the following season ('2017'); qualifier was played in 2017
+- `hga-amateur-qualifier-2017-04-boys`: source header: 87名 (欠場4名); field_size_total = starters (83)
+- `hga-amateur-qualifier-2017-08-boys`: コース情報未登録: 釧路カントリークラブ（東）
+- `hga-amateur-qualifier-2017-08-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2017-08-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2017-08-boys`: source title names the following season ('2017'); qualifier was played in 2017
+- `hga-amateur-qualifier-2017-08-boys`: source header: 94名 (欠場3名); field_size_total = starters (91)
+- `hga-amateur-qualifier-2018-02-boys`: コース情報未登録: ツキサップゴルフクラブ
+- `hga-amateur-qualifier-2018-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2018-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2018-02-boys`: source title names the following season ('2018'); qualifier was played in 2018
+- `hga-amateur-qualifier-2018-02-boys`: source header: 66名 (欠場3名); field_size_total = starters (63)
+- `hga-amateur-qualifier-2018-03-boys`: コース情報未登録: シャトレーゼカントリークラブマサリカップ
+- `hga-amateur-qualifier-2018-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2018-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2018-03-boys`: source title names the following season ('2018'); qualifier was played in 2018
+- `hga-amateur-qualifier-2018-03-boys`: source header: 89名 (欠場3名); field_size_total = starters (86)
+- `hga-amateur-qualifier-2018-07-boys`: コース情報未登録: 北見カントリークラブ
+- `hga-amateur-qualifier-2018-07-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2018-07-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2018-07-boys`: source title names the following season ('2018'); qualifier was played in 2018
+- `hga-amateur-qualifier-2018-07-boys`: source header: 42名 (欠場0名); field_size_total = starters (42)
+- `hga-amateur-qualifier-2019-01-boys`: コース情報未登録: 札幌南ゴルフクラブ
+- `hga-amateur-qualifier-2019-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-01-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-01-boys`: source header: 73名 (欠場1名); field_size_total = starters (72)
+- `hga-amateur-qualifier-2019-02-boys`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-amateur-qualifier-2019-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-02-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-02-boys`: source header: 68名 (欠場1名); field_size_total = starters (67)
+- `hga-amateur-qualifier-2019-03-boys`: コース情報未登録: 新奈井江カントリークラブ
+- `hga-amateur-qualifier-2019-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-03-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-03-boys`: source header: 57名 (欠場2名); field_size_total = starters (55)
+- `hga-amateur-qualifier-2019-05-boys`: コース情報未登録: 北海道クラシックゴルフクラブ帯広
+- `hga-amateur-qualifier-2019-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2019-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2019-05-boys`: source title names the following season ('2019'); qualifier was played in 2019
+- `hga-amateur-qualifier-2019-05-boys`: source header: 73名 (欠場1名); field_size_total = starters (72)
+- `hga-amateur-qualifier-2020-04-boys`: コース情報未登録: ハッピーバレーゴルフクラブ札幌
+- `hga-amateur-qualifier-2020-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2020-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2020-04-boys`: source title names the following season ('2021'); qualifier was played in 2020
+- `hga-amateur-qualifier-2020-04-boys`: source header: 97名 (欠場6名); field_size_total = starters (91)
+- `hga-amateur-qualifier-2020-05-boys`: コース情報未登録: 北海道ゴルフ倶楽部
+- `hga-amateur-qualifier-2020-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2020-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2020-05-boys`: source title names the following season ('2021'); qualifier was played in 2020
+- `hga-amateur-qualifier-2020-05-boys`: source header: 61名 (欠場7名); field_size_total = starters (54)
+- `hga-amateur-qualifier-2020-07-boys`: コース情報未登録: フォレスト旭川カントリークラブ
+- `hga-amateur-qualifier-2020-07-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2020-07-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2020-07-boys`: source title names the following season ('2021'); qualifier was played in 2020
+- `hga-amateur-qualifier-2020-07-boys`: source header: 68名 (欠場1名); field_size_total = starters (67)
+- `hga-amateur-qualifier-2021-01-boys`: コース情報未登録: 札幌ゴルフ倶楽部（由仁）
+- `hga-amateur-qualifier-2021-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2021-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2021-01-boys`: source title names the following season ('2022'); qualifier was played in 2021
+- `hga-amateur-qualifier-2021-01-boys`: source header: 114名 (欠場5名); field_size_total = starters (109)
+- `hga-amateur-qualifier-2021-06-boys`: コース情報未登録: 旭川ゴルフ俱楽部
+- `hga-amateur-qualifier-2021-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2021-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2021-06-boys`: source title names the following season ('2022'); qualifier was played in 2021
+- `hga-amateur-qualifier-2021-06-boys`: source header: 55名 (欠場2名); field_size_total = starters (53)
+- `hga-amateur-qualifier-2022-01-boys`: コース情報未登録: エムズゴルフクラブ
+- `hga-amateur-qualifier-2022-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-01-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-01-boys`: source header: 116名 (欠場5名); field_size_total = starters (111)
+- `hga-amateur-qualifier-2022-02-boys`: コース情報未登録: 真駒内カントリークラブ（藻岩コース）
+- `hga-amateur-qualifier-2022-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-02-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-02-boys`: source header: 75名 (欠場6名); field_size_total = starters (69)
+- `hga-amateur-qualifier-2022-03-boys`: コース情報未登録: 札幌南ゴルフクラブ駒丘コース
+- `hga-amateur-qualifier-2022-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-03-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-03-boys`: source header: 66名 (欠場3名); field_size_total = starters (63)
+- `hga-amateur-qualifier-2022-04-boys`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `hga-amateur-qualifier-2022-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2022-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2022-04-boys`: source title names the following season ('2023'); qualifier was played in 2022
+- `hga-amateur-qualifier-2022-04-boys`: source header: 96名 (欠場10名); field_size_total = starters (86)
+- `hga-amateur-qualifier-2023-01-boys`: コース情報未登録: 札幌エルムカントリークラブ（東コース）
+- `hga-amateur-qualifier-2023-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-01-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-01-boys`: source header: 98名 (欠場5名); field_size_total = starters (93)
+- `hga-amateur-qualifier-2023-03-boys`: コース情報未登録: 札幌エルムカントリークラブ（東コース）
+- `hga-amateur-qualifier-2023-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-03-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-03-boys`: source header: 109名 (欠場4名); field_size_total = starters (105)
+- `hga-amateur-qualifier-2023-04-boys`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-amateur-qualifier-2023-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-04-boys`: source prints the date as '2023/09/20 - 2022/09/20'; one-day qualifier, end date set to start date
+- `hga-amateur-qualifier-2023-04-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-04-boys`: source header: 93名 (欠場5名); field_size_total = starters (88)
+- `hga-amateur-qualifier-2023-06-boys`: コース情報未登録: 旭川国際カントリークラブ
+- `hga-amateur-qualifier-2023-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2023-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2023-06-boys`: source title names the following season ('2024'); qualifier was played in 2023
+- `hga-amateur-qualifier-2023-06-boys`: source header: 38名 (欠場3名); field_size_total = starters (35)
+- `hga-amateur-qualifier-2024-01-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-amateur-qualifier-2024-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2024-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2024-01-boys`: source title names the following season ('2025'); qualifier was played in 2024
+- `hga-amateur-qualifier-2024-01-boys`: source header: 133名 (欠場6名); field_size_total = starters (127)
+- `hga-amateur-qualifier-2024-02-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-amateur-qualifier-2024-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2024-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2024-02-boys`: source title names the following season ('2025'); qualifier was played in 2024
+- `hga-amateur-qualifier-2024-02-boys`: source header: 129名 (欠場6名); field_size_total = starters (123)
+- `hga-amateur-qualifier-2024-03-boys`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-amateur-qualifier-2024-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2024-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2024-03-boys`: source title names the following season ('2025'); qualifier was played in 2024
+- `hga-amateur-qualifier-2024-03-boys`: source header: 64名 (欠場4名); field_size_total = starters (60)
+- `hga-amateur-qualifier-2025-02-boys`: コース情報未登録: ハッピーバレーゴルフクラブ札幌（伊達山・金沢）
+- `hga-amateur-qualifier-2025-02-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-02-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-02-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-02-boys`: source header: 146名 (欠場10名); field_size_total = starters (136)
+- `hga-amateur-qualifier-2025-03-boys`: コース情報未登録: 千歳空港カントリークラブ（せきれい・はくちょう）
+- `hga-amateur-qualifier-2025-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-03-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-03-boys`: source header: 102名 (欠場7名); field_size_total = starters (95)
+- `hga-amateur-qualifier-2025-04-boys`: コース情報未登録: オホーツクカントリークラブ
+- `hga-amateur-qualifier-2025-04-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-04-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-04-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-04-boys`: source header: 90名 (欠場2名); field_size_total = starters (88)
+- `hga-amateur-qualifier-2025-05-boys`: コース情報未登録: 旭川ゴルフ倶楽部
+- `hga-amateur-qualifier-2025-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2025-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2025-05-boys`: source title names the following season ('2026'); qualifier was played in 2025
+- `hga-amateur-qualifier-2025-05-boys`: source header: 58名 (欠場6名); field_size_total = starters (52)
+- `hga-amateur-qualifier-2026-01-boys`: コース情報未登録: 札幌ベイゴルフ倶楽部
+- `hga-amateur-qualifier-2026-01-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-01-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-01-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-01-boys`: source header: 72名 (欠場2名); field_size_total = starters (70)
+- `hga-amateur-qualifier-2026-03-boys`: コース情報未登録: 北海道クラシックゴルフクラブ帯広（クラシック）
+- `hga-amateur-qualifier-2026-03-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-03-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-03-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-03-boys`: source header: 82名 (欠場2名); field_size_total = starters (80)
+- `hga-amateur-qualifier-2026-05-boys`: コース情報未登録: 登別カントリー倶楽部
+- `hga-amateur-qualifier-2026-05-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-05-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-05-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-05-boys`: source header: 98名 (欠場8名); field_size_total = starters (90)
+- `hga-amateur-qualifier-2026-06-boys`: コース情報未登録: 旭川大雪山カントリークラブ（東）
+- `hga-amateur-qualifier-2026-06-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-amateur-qualifier-2026-06-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-amateur-qualifier-2026-06-boys`: source title names the following season ('2027'); qualifier was played in 2026
+- `hga-amateur-qualifier-2026-06-boys`: source header: 56名 (欠場3名); field_size_total = starters (53)
+- `hga-junior-2016-boys-15-17`: コース情報未登録: 樽前カントリークラブ（南・中）
+- `hga-junior-2016-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2016-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2016-boys-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2016-boys-15-17`: source note: 3 以上3名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2016-boys-15-17`: source header: 14名 (欠場0名); field_size_total = starters (14)
+- `hga-junior-2016-girls-15-17`: コース情報未登録: 樽前カントリークラブ（南・中）
+- `hga-junior-2016-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2016-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2016-girls-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2016-girls-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2016-girls-15-17`: source header: 12名 (欠場1名); field_size_total = starters (11)
+- `hga-junior-2017-boys-15-17`: コース情報未登録: 札幌エルムカントリークラブ（東）
+- `hga-junior-2017-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2017-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2017-boys-15-17`: source note: 2 以上２名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2017-boys-15-17`: source header: 18名 (欠場2名); field_size_total = starters (16)
+- `hga-junior-2017-girls-15-17`: コース情報未登録: 札幌エルムカントリークラブ（東）
+- `hga-junior-2017-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2017-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2017-girls-15-17`: source note: 4 以上４名が日本ジュニアゴルフ選手権出場資格取得者
+- `hga-junior-2017-girls-15-17`: source header: 11名 (欠場0名); field_size_total = starters (11)
+- `hga-junior-2018-boys-15-17`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-junior-2018-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2018-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2018-boys-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2018-boys-15-17`: source header: 27名 (欠場0名); field_size_total = starters (27)
+- `hga-junior-2018-girls-15-17`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-junior-2018-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2018-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2018-girls-15-17`: source note: 3 以上3名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2018-girls-15-17`: source header: 19名 (欠場0名); field_size_total = starters (19)
+- `hga-junior-2019-boys-15-17`: コース情報未登録: 新千歳カントリークラブ（ハマナス）
+- `hga-junior-2019-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2019-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2019-boys-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2019-boys-15-17`: source note: 4 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2019-boys-15-17`: source header: 22名 (欠場0名); field_size_total = starters (22)
+- `hga-junior-2019-girls-15-17`: コース情報未登録: 新千歳カントリークラブ（ハマナス）
+- `hga-junior-2019-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2019-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2019-girls-15-17`: source note: 3 以上3名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2019-girls-15-17`: source header: 18名 (欠場0名); field_size_total = starters (18)
+- `hga-junior-2021-boys-15-17`: コース情報未登録: エムズゴルフクラブ
+- `hga-junior-2021-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2021-boys-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2021-boys-15-17`: source header: 17名 (欠場1名); field_size_total = starters (16)
+- `hga-junior-2021-girls-15-17`: コース情報未登録: エムズゴルフクラブ
+- `hga-junior-2021-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2021-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2021-girls-15-17`: source note: 2 以上2名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2021-girls-15-17`: source header: 13名 (欠場0名); field_size_total = starters (13)
+- `hga-junior-2022-boys-15-17`: コース情報未登録: 札幌スコットヒルゴルフ倶楽部
+- `hga-junior-2022-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2022-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2022-boys-15-17`: source note: 4 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2022-boys-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2022-girls-15-17`: コース情報未登録: 札幌スコットヒルゴルフ倶楽部
+- `hga-junior-2022-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2022-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2022-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2022-girls-15-17`: source header: 15名 (欠場1名); field_size_total = starters (14)
+- `hga-junior-2023-boys-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2023-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2023-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2023-boys-15-17`: source note: 4 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2023-boys-15-17`: source header: 25名 (欠場2名); field_size_total = starters (23)
+- `hga-junior-2023-girls-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2023-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2023-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2023-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2023-girls-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2024-boys-15-17`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-junior-2024-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2024-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2024-boys-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2024-boys-15-17`: source header: 27名 (欠場0名); field_size_total = starters (27)
+- `hga-junior-2024-girls-15-17`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-junior-2024-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2024-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2024-girls-15-17`: source note: 1 プレーオフにより決定
+- `hga-junior-2024-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2024-girls-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2025-boys-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2025-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2025-boys-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2025-boys-15-17`: source note: 3 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2025-boys-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2025-girls-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2025-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2025-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2025-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2025-girls-15-17`: source header: 17名 (欠場0名); field_size_total = starters (17)
+- `hga-junior-2026-boys-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2026-boys-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2026-boys-15-17`: source note: 4 以上4名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2026-boys-15-17`: source header: 14名 (欠場1名); field_size_total = starters (13)
+- `hga-junior-2026-girls-15-17`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-junior-2026-girls-15-17`: all rows of the HGA result page kept; school as printed (高校/高等学校/高 vary); grade from the circled number after the school (printed from 2019); 2016-2018 pages print no grade
+- `hga-junior-2026-girls-15-17`: tied positions printed without T; T prefix added where the same position appears more than once
+- `hga-junior-2026-girls-15-17`: source note: 5 以上5名が日本ジュニアゴルフ選手権競技出場資格取得者
+- `hga-junior-2026-girls-15-17`: source header: 13名 (欠場1名); field_size_total = starters (12)
+- `hga-open-2016-boys`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `hga-open-2016-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2016-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2016-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2016-boys`: source header: 142名 (欠場7名); field_size_total = starters (135)
+- `hga-open-2017-boys`: コース情報未登録: 桂ゴルフ倶楽部
+- `hga-open-2017-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2017-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2017-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2017-boys`: source header: 142名 (欠場0名); field_size_total = starters (142)
+- `hga-open-2018-boys`: コース情報未登録: 桂ゴルフ倶楽部
+- `hga-open-2018-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2018-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2018-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2018-boys`: par not derivable from to-par column
+- `hga-open-2018-boys`: source header: 147名 (欠場3名); field_size_total = starters (144)
+- `hga-open-2021-boys`: コース情報未登録: エミナゴルフクラブ
+- `hga-open-2021-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2021-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2021-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2021-boys`: source header: 93名 (欠場2名); field_size_total = starters (91)
+- `hga-open-2022-boys`: コース情報未登録: 御前水ゴルフ倶楽部
+- `hga-open-2022-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2022-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2022-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2022-boys`: source header: 78名 (欠場5名); field_size_total = starters (73)
+- `hga-open-2023-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2023-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2023-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2023-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2023-boys`: source header: 93名 (欠場1名); field_size_total = starters (92)
+- `hga-open-2024-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2024-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2024-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2024-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2024-boys`: source header: 89名 (欠場5名); field_size_total = starters (84)
+- `hga-open-2025-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2025-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2025-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2025-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2025-boys`: source header: 106名 (欠場1名); field_size_total = starters (105)
+- `hga-open-2026-boys`: コース情報未登録: 札幌芙蓉カントリー倶楽部
+- `hga-open-2026-boys`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-open-2026-boys`: open event (pros and amateurs, men's field); category set to boys because every kept row is a male HS amateur
+- `hga-open-2026-boys`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-open-2026-boys`: source header: 108名 (欠場4名); field_size_total = starters (104)
+- `hga-womens-amateur-2016-girls`: コース情報未登録: ツキサップゴルフクラブ
+- `hga-womens-amateur-2016-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2016-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2016-girls`: source header: 57名 (欠場0名); field_size_total = starters (57)
+- `hga-womens-amateur-2017-girls`: コース情報未登録: 札幌南ゴルフクラブ
+- `hga-womens-amateur-2017-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2017-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2017-girls`: source header: 53名 (欠場3名); field_size_total = starters (50)
+- `hga-womens-amateur-2018-girls`: コース情報未登録: 茨戸カントリークラブ
+- `hga-womens-amateur-2018-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2018-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2018-girls`: source header: 56名 (欠場0名); field_size_total = starters (56)
+- `hga-womens-amateur-2019-girls`: コース情報未登録: シャムロックカントリー倶楽部
+- `hga-womens-amateur-2019-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2019-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2019-girls`: source header: 39名 (欠場0名); field_size_total = starters (39)
+- `hga-womens-amateur-2021-girls`: コース情報未登録: ツキサップゴルフクラブ
+- `hga-womens-amateur-2021-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2021-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2021-girls`: source header: 34名 (欠場2名); field_size_total = starters (32)
+- `hga-womens-amateur-2022-girls`: コース情報未登録: ハッピーバレーゴルフクラブ札幌（OUT/青山・IN/金沢）
+- `hga-womens-amateur-2022-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2022-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2022-girls`: source header: 38名 (欠場1名); field_size_total = starters (37)
+- `hga-womens-amateur-2023-girls`: コース情報未登録: 札幌南ゴルフクラブ駒丘コース
+- `hga-womens-amateur-2023-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2023-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2023-girls`: source header: 47名 (欠場1名); field_size_total = starters (46)
+- `hga-womens-amateur-2024-girls`: コース情報未登録: 北海道ブルックスカントリークラブ
+- `hga-womens-amateur-2024-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2024-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2024-girls`: source header: 44名 (欠場1名); field_size_total = starters (43)
+- `hga-womens-amateur-2025-girls`: コース情報未登録: ザ・ノースカントリーゴルフクラブ
+- `hga-womens-amateur-2025-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2025-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2025-girls`: source header: 38名 (欠場0名); field_size_total = starters (38)
+- `hga-womens-amateur-2026-girls`: コース情報未登録: エミナゴルフクラブ（南コース）
+- `hga-womens-amateur-2026-girls`: HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field
+- `hga-womens-amateur-2026-girls`: ties cannot be detected from the kept rows alone; positions shown as printed
+- `hga-womens-amateur-2026-girls`: source header: 42名 (欠場0名); field_size_total = starters (42)
 - `jga-japan-amateur-2016-boys`: コース情報未登録: 北海道ブルックスカントリークラブ
 - `jga-japan-amateur-2016-boys`: source page title: 2016年度(第101回)日本アマチュアゴルフ選手権競技 (jga.or.jp championship archive, fullreaderboard pages)
 - `jga-japan-amateur-2016-boys`: leaderboards publish no affiliation; school taken from round-1 pairing sheet (pairing1.html, 所属) when it names a high school, otherwise from a same-school-year record elsewhere in data/raw matched by exact name (see note)
@@ -31303,6 +31717,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_046c3ac42e64 → p_fe264a1a1460 (片岡佳央)
 - `player-dedup`: 同一人物としてまとめた: p_047177a97615 → p_05b104e9e33e (登 愛菜)
 - `player-dedup`: 同一人物としてまとめた: p_0478d952bf4e → p_e4233530308e (髙浦 維吹)
+- `player-dedup`: 同一人物としてまとめた: p_04ff6c21961c → p_41f60c78fed2 (臼田 涼音)
 - `player-dedup`: 同一人物としてまとめた: p_0503589dc096 → p_535a83c19516 (前山怜香)
 - `player-dedup`: 同一人物としてまとめた: p_057b7ec400a2 → p_3da47f36fab4 (新田 智央)
 - `player-dedup`: 同一人物としてまとめた: p_0595edb45ae5 → p_dbff81db577e (髙橋 海理)
@@ -31367,6 +31782,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_12b74261302a → p_52bde0914c4b (寺岡鈴音)
 - `player-dedup`: 同一人物としてまとめた: p_12fe9701fe98 → p_f3b01cfb91d3 (堤 俊太郎)
 - `player-dedup`: 同一人物としてまとめた: p_1358d90d9582 → p_1a2929919aee (花下苺)
+- `player-dedup`: 同一人物としてまとめた: p_135b9a8551cb → p_93cbb5e21bad (浦 理玖史)
 - `player-dedup`: 同一人物としてまとめた: p_138ea7f24bd8 → p_334fa4ecc4ed (野瀬 友晴)
 - `player-dedup`: 同一人物としてまとめた: p_13ce6e0e6ac3 → p_b0ba77d21805 (浦西 亮輔)
 - `player-dedup`: 同一人物としてまとめた: p_13de7817a334 → p_33e44e255d9a (鳥海 颯汰)
@@ -31611,6 +32027,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_35a81a4e43d8 → p_6a45ec4374cd (樽井 友哉)
 - `player-dedup`: 同一人物としてまとめた: p_35c9a174106a → p_54437e67b877 (柴﨑 香凛)
 - `player-dedup`: 同一人物としてまとめた: p_35e9e4706ef2 → p_7cfef296e6f3 (高島琉)
+- `player-dedup`: 同一人物としてまとめた: p_3634fa122480 → p_41f60c78fed2 (臼田 涼音)
 - `player-dedup`: 同一人物としてまとめた: p_3690596527f6 → p_f65f54363cc7 (小田嶋 永遠)
 - `player-dedup`: 同一人物としてまとめた: p_36a10f7affbd → p_1a1ca566aa2e (藤崎蒼太)
 - `player-dedup`: 同一人物としてまとめた: p_36f7ee1927e6 → p_161429bbf1ec (田中 貫太)
@@ -31763,12 +32180,14 @@
 - `player-dedup`: 同一人物としてまとめた: p_513438d142ee → p_2050a71707c9 (後藤周治)
 - `player-dedup`: 同一人物としてまとめた: p_51512a2a3bf8 → p_dae1f554c306 (石岡 蒼太)
 - `player-dedup`: 同一人物としてまとめた: p_516093e97086 → p_26e56481cbce (高橋 黎)
+- `player-dedup`: 同一人物としてまとめた: p_51df39c7da98 → p_1ba3bc728fbd (谷水 優太)
 - `player-dedup`: 同一人物としてまとめた: p_51fecf0a84a0 → p_dd10d90a3e8e (濵渕 裕生)
 - `player-dedup`: 同一人物としてまとめた: p_524944eecdd5 → p_96dcb8f1ac6f (木下 護元)
 - `player-dedup`: 同一人物としてまとめた: p_5293adef84f5 → p_82b6fb544fd0 (佐々木 花虹)
 - `player-dedup`: 同一人物としてまとめた: p_5298cbce19c8 → p_485fff4941d7 (石橋 怜久)
 - `player-dedup`: 同一人物としてまとめた: p_530e572198b8 → p_fa3d61c5ce66 (奥田亮太朗)
 - `player-dedup`: 同一人物としてまとめた: p_53706bdbabd1 → p_47942ced4a53 (平山 拓美)
+- `player-dedup`: 同一人物としてまとめた: p_537823b38a3f → p_6a6e8e497d02 (小里 智也)
 - `player-dedup`: 同一人物としてまとめた: p_538144c46169 → p_c2ccb53ac7f9 (厳 惟依)
 - `player-dedup`: 同一人物としてまとめた: p_538ece70c119 → p_e2a4f0be409b (相山蓮音)
 - `player-dedup`: 同一人物としてまとめた: p_53b0e9f69c08 → p_0c82bb9e32e3 (富塚玲音)
@@ -31881,6 +32300,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_65cde13ba8a7 → p_b81d0467341a (北田聖久)
 - `player-dedup`: 同一人物としてまとめた: p_65ffa705c204 → p_93e6067d0bda (矢内凜)
 - `player-dedup`: 同一人物としてまとめた: p_6604aec234f0 → p_abd8126ece8a (髙屋駿)
+- `player-dedup`: 同一人物としてまとめた: p_660c6633b36a → p_3a74abebaa0a (髙橋 明日香)
 - `player-dedup`: 同一人物としてまとめた: p_666b027714a7 → p_7775a9bc70d0 (篠﨑 夢叶)
 - `player-dedup`: 同一人物としてまとめた: p_66a8fed25be6 → p_7d7f109ca600 (光成 颯)
 - `player-dedup`: 同一人物としてまとめた: p_66c34c33bce4 → p_72c45fd400aa (井上 俊樹)
@@ -31922,6 +32342,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_6d1d4dc536f3 → p_7cb3e3a51273 (藤代 成実)
 - `player-dedup`: 同一人物としてまとめた: p_6d2174866b86 → p_8b6c3d3c1bde (平田兼慎)
 - `player-dedup`: 同一人物としてまとめた: p_6d7502b76c02 → p_1cbcdde74cc0 (黒川 逸輝)
+- `player-dedup`: 同一人物としてまとめた: p_6d7c6ea750a5 → p_b39458cdebc4 (井上 咲羅)
 - `player-dedup`: 同一人物としてまとめた: p_6d86579e83fb → p_b04f045081bd (高木 美咲)
 - `player-dedup`: 同一人物としてまとめた: p_6da3dbb33942 → p_4ee0b2f610f5 (橋口心海)
 - `player-dedup`: 同一人物としてまとめた: p_6db25c584e5f → p_c25eb2373a6f (石岡 丈)
@@ -31960,6 +32381,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_7306f22cf2b6 → p_f3be3f81aa0c (伊藤泰良)
 - `player-dedup`: 同一人物としてまとめた: p_732631280b70 → p_e6eca81e59cf (多良間伸平)
 - `player-dedup`: 同一人物としてまとめた: p_73298ff2e7b1 → p_72cfdc309bed (西山 陽斗)
+- `player-dedup`: 同一人物としてまとめた: p_73377bbad14e → p_93cbb5e21bad (浦 理玖史)
 - `player-dedup`: 同一人物としてまとめた: p_7373e2b6c49b → p_0afe9a45804e (垣 美穂)
 - `player-dedup`: 同一人物としてまとめた: p_739c1bea8e6d → p_aaf51e18dc97 (田川日々海)
 - `player-dedup`: 同一人物としてまとめた: p_73a7ae66e349 → p_8f79a160da8d (吉沢 己咲)
@@ -32037,6 +32459,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_7ce627b5ea78 → p_08985c90052f (後藤周冶)
 - `player-dedup`: 同一人物としてまとめた: p_7ceb1a1388ae → p_7ec06f6166d9 (大久保 花)
 - `player-dedup`: 同一人物としてまとめた: p_7d1ff7a5acce → p_ae5522bf1829 (井関千悟)
+- `player-dedup`: 同一人物としてまとめた: p_7d4997f341bc → p_25a08665e1a6 (ゴヴォロヴスキー 大河)
 - `player-dedup`: 同一人物としてまとめた: p_7d9049dba1f9 → p_21b1b74f370d (吉田 慎之介)
 - `player-dedup`: 同一人物としてまとめた: p_7db1ae5e1633 → p_55dd56e3ba52 (中野 麟太朗)
 - `player-dedup`: 同一人物としてまとめた: p_7dd4e60ed65d → p_b3c259f8fa45 (山中 頌)
@@ -32086,6 +32509,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_84ed3eddbf07 → p_25a08665e1a6 (ゴヴォロヴスキー 大河)
 - `player-dedup`: 同一人物としてまとめた: p_852609296b26 → p_7308aa0b9b02 (日下瑞貴)
 - `player-dedup`: 同一人物としてまとめた: p_85305bebb4da → p_7dc4e7bc94bb (南田 佳凛)
+- `player-dedup`: 同一人物としてまとめた: p_8581029ed648 → p_a48bd390e826 (田邊 武士)
 - `player-dedup`: 同一人物としてまとめた: p_8591991ab663 → p_06c95f78cd84 (岩谷 奏)
 - `player-dedup`: 同一人物としてまとめた: p_859dc45c2c52 → p_7d5856112691 (上野 陸)
 - `player-dedup`: 同一人物としてまとめた: p_85a32a9ab912 → p_53a95ee28b2a (栁川 藤次郎)
@@ -32477,6 +32901,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_bcc12933e6ca → p_49a55ecd22ca (中村 有希)
 - `player-dedup`: 同一人物としてまとめた: p_bcc912759895 → p_bd783b2a6c5d (高田将)
 - `player-dedup`: 同一人物としてまとめた: p_bcfb3c6fa6bb → p_5f2c946bbef3 (廣木 直翔)
+- `player-dedup`: 同一人物としてまとめた: p_bcfff43d17cb → p_d84e0b785652 (吉村克徳)
 - `player-dedup`: 同一人物としてまとめた: p_bd6710dc4c04 → p_2e8fa54afd4c (須江 唯加)
 - `player-dedup`: 同一人物としてまとめた: p_bd9fd61ab3f6 → p_606f11804dfe (桐生 慎太郎)
 - `player-dedup`: 同一人物としてまとめた: p_bdccad3f3015 → p_54437e67b877 (柴﨑 香凛)
@@ -32734,6 +33159,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_e293f9d44a89 → p_fede35df3828 (太田 若那)
 - `player-dedup`: 同一人物としてまとめた: p_e2c373f803e1 → p_7a681a9fe06d (森島 萌乃華)
 - `player-dedup`: 同一人物としてまとめた: p_e3023326257d → p_45dca629f80f (奥田 七菜)
+- `player-dedup`: 同一人物としてまとめた: p_e31a5cfc7b73 → p_25a08665e1a6 (ゴヴォロヴスキー 大河)
 - `player-dedup`: 同一人物としてまとめた: p_e31b7d7c7e3a → p_5b5c05a25fbf (中川聖太)
 - `player-dedup`: 同一人物としてまとめた: p_e3293dede5d1 → p_864d4d7cda15 (久常 優樹)
 - `player-dedup`: 同一人物としてまとめた: p_e33490eaaead → p_f00c8f79ef39 (荒木 清太郎)

@@ -65,8 +65,8 @@
   "years_available": null,
   "robots_ok": null,
   "terms_note": "compe.hga.gr.jp returns 403 to all requests incl. robots.txt",
-  "collected": false,
-  "reason": "results host returns 403"
+  "collected": true,
+  "reason": "2026-12-26: collected in data/raw/hga/ (see data/raw/hga/_sources.json). compe.hga.gr.jp robots.txt is 404; the 403 is a block on overseas/cloud IPs, so pages were read from a browser in Japan."
  },
  {
   "name": "東北ゴルフ連盟",

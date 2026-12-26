@@ -1,0 +1,91 @@
+{
+ "tournament": {
+  "id": "hga-amateur-2022-boys",
+  "name": "2022年度（第72回）北海道アマチュアゴルフ選手権決勝競技",
+  "name_en": null,
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2022,
+  "start_date": "2022-05-28",
+  "end_date": "2022-05-31",
+  "venue": "ザ・ノースカントリーゴルフクラブ",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 7003,
+  "round_holes": [
+   18,
+   18,
+   18,
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2022/amamk01",
+  "result_pdf_urls": [],
+  "field_size_total": 109
+ },
+ "results": [
+  {
+   "rank": "15",
+   "player_name": "ゴヴォロヴスキー 大河",
+   "school": "北海道札幌南高等学校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    76,
+    79,
+    77,
+    82
+   ],
+   "total": 314,
+   "to_par": 26,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "17",
+   "player_name": "島田 温太",
+   "school": "札幌光星高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    79,
+    76,
+    80,
+    80
+   ],
+   "total": 315,
+   "to_par": 27,
+   "note": "listed affiliation ｼｪｲｸｽﾋﾟｱCC; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "23",
+   "player_name": "塩原 琉之介",
+   "school": "札幌光星高等学校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    75,
+    79,
+    81,
+    86
+   ],
+   "total": 321,
+   "to_par": 33,
+   "note": "listed affiliation ｼｪｲｸｽﾋﾟｱCC; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source header: 115名 (欠場6名); field_size_total = starters (109)"
+  ]
+ }
+}

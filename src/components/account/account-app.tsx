@@ -8,7 +8,9 @@ import { getAccountDictionary } from "@/i18n/account";
 import { getSupabase } from "@/lib/supabase/client";
 import { CoachDashboard } from "./coach-dashboard";
 import { IdentityStep } from "./identity-match";
+import { InboxLinks } from "./notifications";
 import { ParentDashboard } from "./parent-dashboard";
+import { StudentResume } from "./resume";
 import { Shell } from "./signup-form";
 import { StudentDashboard } from "./student-dashboard";
 import { secondaryButtonClass, Notice } from "./ui";
@@ -72,13 +74,16 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
 
   if (view !== "home") {
     const studentId = profile.role === "student" ? profile.id : profile.role === "parent" ? childId : null;
+    // Coaches open one page of a student: the resume, from their list (?student=<id>).
+    const coachView = profile.role === "coach" && view === "resume" ? childId : null;
     return (
-      <div className="mx-auto max-w-3xl px-4 py-12">
-        <Link href={accountHref(lang, "home")} className="text-sm text-foreground/70 hover:underline">
+      <div className="mx-auto max-w-3xl px-4 py-12 print:max-w-none print:p-0">
+        <Link href={accountHref(lang, "home")} className="text-sm text-foreground/70 hover:underline print:hidden">
           {t.account.back}
         </Link>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight">{t.account.views[view]}</h1>
-        <div className="mt-8 space-y-6">
+        <h1 className="mt-2 text-3xl font-bold tracking-tight print:hidden">{t.account.views[view]}</h1>
+        <div className="mt-8 space-y-6 print:mt-0">
+          {coachView && <StudentResume lang={lang} studentId={coachView} viewer="coach" />}
           {studentId && (
             <StudentDashboard
               lang={lang}
@@ -106,6 +111,8 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
         </button>
       </div>
       <div className="mt-8 space-y-6">
+        {/* Messages with coaches and notifications (0020_messages_notifications.sql). */}
+        {profile.role !== "admin" && <InboxLinks lang={lang} />}
         {profile.role === "student" && (
           <IdentityStep lang={lang} studentId={profile.id}>
             <StudentDashboard lang={lang} studentId={profile.id} asParent={false} view="home" />
@@ -119,6 +126,11 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
           />
         )}
         {profile.role === "coach" && <CoachDashboard lang={lang} coachId={profile.id} />}
+        {profile.role === "admin" && (
+          <Link href={`/${lang}/admin/`} className={secondaryButtonClass}>
+            {t.account.adminLink}
+          </Link>
+        )}
       </div>
     </div>
   );

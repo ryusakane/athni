@@ -1,0 +1,164 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2020-04-boys",
+  "name": "2021年度（第71回）北海道アマチュアゴルフ選手権予選競技【道央4】",
+  "name_en": "2021 Hokkaido Amateur Golf Championship Qualifier (Central 4), played 2020",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2020,
+  "start_date": "2020-10-04",
+  "end_date": "2020-10-04",
+  "venue": "ハッピーバレーゴルフクラブ札幌",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 6658,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2020/amamy4a",
+  "result_pdf_urls": [],
+  "field_size_total": 91
+ },
+ "results": [
+  {
+   "rank": "1",
+   "player_name": "高橋 遼羽",
+   "school": "札幌光星高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    72
+   ],
+   "total": 72,
+   "to_par": 0,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "6",
+   "player_name": "浦 理玖史",
+   "school": "北海道札幌南高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    77
+   ],
+   "total": 77,
+   "to_par": 5,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "23",
+   "player_name": "木村 俊介",
+   "school": "クラーク記念国際高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    81
+   ],
+   "total": 81,
+   "to_par": 9,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "28",
+   "player_name": "齋藤 秀太",
+   "school": "小樽潮陵",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    82
+   ],
+   "total": 82,
+   "to_par": 10,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "44",
+   "player_name": "斎藤 叶夢",
+   "school": "札幌東高等学校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    84
+   ],
+   "total": 84,
+   "to_par": 12,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "62",
+   "player_name": "宮崎 鈴都",
+   "school": "札幌東高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    88
+   ],
+   "total": 88,
+   "to_par": 16,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "70",
+   "player_name": "福岡 侑希",
+   "school": "北海学園札幌高校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    90
+   ],
+   "total": 90,
+   "to_par": 18,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "79",
+   "player_name": "関 玲音",
+   "school": "立命館慶祥高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    93
+   ],
+   "total": 93,
+   "to_par": 21,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "83",
+   "player_name": "苫米地 優希",
+   "school": "札幌東高校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    94
+   ],
+   "total": 94,
+   "to_par": 22,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2021'); qualifier was played in 2020",
+   "source header: 97名 (欠場6名); field_size_total = starters (91)"
+  ]
+ }
+}

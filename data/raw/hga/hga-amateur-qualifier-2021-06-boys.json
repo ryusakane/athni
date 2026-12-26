@@ -1,0 +1,52 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2021-06-boys",
+  "name": "2022年度（第72回）北海道アマチュアゴルフ選手権予選競技【道北】",
+  "name_en": "2022 Hokkaido Amateur Golf Championship Qualifier (North), played 2021",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2021,
+  "start_date": "2021-09-12",
+  "end_date": "2021-09-12",
+  "venue": "旭川ゴルフ俱楽部",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 70,
+  "yardage": 6016,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2021/amamy06",
+  "result_pdf_urls": [],
+  "field_size_total": 53
+ },
+ "results": [
+  {
+   "rank": "6",
+   "player_name": "多田 鴻成",
+   "school": "N高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    76
+   ],
+   "total": 76,
+   "to_par": 6,
+   "note": "listed affiliation ｸﾞﾚｰﾄ旭川CC; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2022'); qualifier was played in 2021",
+   "source header: 55名 (欠場2名); field_size_total = starters (53)"
+  ]
+ }
+}

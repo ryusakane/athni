@@ -1,0 +1,134 @@
+{
+ "tournament": {
+  "id": "hga-amateur-qualifier-2021-01-boys",
+  "name": "2022年度（第72回）北海道アマチュアゴルフ選手権予選競技【道央1】",
+  "name_en": "2022 Hokkaido Amateur Golf Championship Qualifier (Central 1), played 2021",
+  "organizer": "北海道ゴルフ連盟",
+  "event_type": "amateur",
+  "season_year": 2021,
+  "start_date": "2021-09-05",
+  "end_date": "2021-09-05",
+  "venue": "札幌ゴルフ倶楽部（由仁）",
+  "venue_prefecture": "北海道",
+  "level": "prefectural",
+  "region": "hokkaido",
+  "category": "boys",
+  "format": "individual",
+  "par": 72,
+  "yardage": 7031,
+  "round_holes": [
+   18
+  ],
+  "source_url": "https://compe.hga.gr.jp/hga/kyogi/result/2021/amamy01",
+  "result_pdf_urls": [],
+  "field_size_total": 109
+ },
+ "results": [
+  {
+   "rank": "3",
+   "player_name": "ゴヴォロヴスキー 大河",
+   "school": "札幌南高等学校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    74
+   ],
+   "total": 74,
+   "to_par": 2,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "18",
+   "player_name": "田邊 武士",
+   "school": "青森山田高等学校",
+   "school_prefecture": "北海道",
+   "grade": 1,
+   "amateur": true,
+   "rounds": [
+    79
+   ],
+   "total": 79,
+   "to_par": 7,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "27",
+   "player_name": "杉村 亮輔",
+   "school": "札幌稲雲高等学校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    80
+   ],
+   "total": 80,
+   "to_par": 8,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "35",
+   "player_name": "木村 俊介",
+   "school": "クラーク記念国際高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    81
+   ],
+   "total": 81,
+   "to_par": 9,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "53",
+   "player_name": "澤井 啓杜",
+   "school": "札幌光星高等学校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [
+    84
+   ],
+   "total": 84,
+   "to_par": 12,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "66",
+   "player_name": "関 玲音",
+   "school": "立命館慶祥高等学校",
+   "school_prefecture": "北海道",
+   "grade": 3,
+   "amateur": true,
+   "rounds": [
+    85
+   ],
+   "total": 85,
+   "to_par": 13,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  },
+  {
+   "rank": "DNS",
+   "player_name": "斎藤 叶夢",
+   "school": "札幌東高等学校",
+   "school_prefecture": "北海道",
+   "grade": 2,
+   "amateur": true,
+   "rounds": [],
+   "total": null,
+   "to_par": null,
+   "note": "listed affiliation JGAｼﾞｭﾆｱ会員; school/grade from HS record matched by exact name (HGA junior 15-17 or existing data)"
+  }
+ ],
+ "quality": {
+  "complete": false,
+  "rows_expected": null,
+  "issues": [
+   "HGA prints the player's club (所属), not the school. Only rows whose exact name (spaces removed) matches a Hokkaido HS player of the same gender who was in high school in this school year are kept (from HGA junior 15-17 results with grade, or graduation_year already in our data); school and grade are taken from that record (see note). Other players omitted; rank and field_size_total are whole-field",
+   "ties cannot be detected from the kept rows alone; positions shown as printed",
+   "source title names the following season ('2022'); qualifier was played in 2021",
+   "source header: 114名 (欠場5名); field_size_total = starters (109)"
+  ]
+ }
+}
