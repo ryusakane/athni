@@ -3587,6 +3587,13 @@
 - `kyushu-kougoren-shinjin-2023-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students)
 - `kyushu-kougoren-shinjin-2023-girls`: School names in short form as printed
 - `kyushu-kougoren-shinjin-2023-girls`: Names printed with per-character spacing; family/given split kept only where the gap is unambiguous
+- `kyushu-kougoren-shinjin-2024-boys`: 使用ティー不明: kumamoto-crown-gc 6953y
+- `kyushu-kougoren-shinjin-2024-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (countback/playoff)
+- `kyushu-kougoren-shinjin-2024-boys`: School names in short form as printed (e.g. 大分 = 大分高)
+- `kyushu-kougoren-shinjin-2024-boys`: 優勝者はプレーオフにより決定 (source note)
+- `kyushu-kougoren-shinjin-2024-girls`: 使用ティー不明: kumamoto-crown-gc 6424y
+- `kyushu-kougoren-shinjin-2024-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (countback/playoff)
+- `kyushu-kougoren-shinjin-2024-girls`: School names in short form as printed (e.g. 大分 = 大分高)
 - `kyushu-kougoren-shinjin-2025-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (e.g. 1st/2nd decided by countback)
 - `kyushu-kougoren-shinjin-2025-boys`: School names in short form (e.g. 大分 = 大分高)
 - `kyushu-kougoren-shinjin-2025-boys`: No WD/DQ rows printed; field_size_total = rows
@@ -3596,6 +3603,15 @@
 - `kyushu-kougoren-shinjin-2025-girls`: Status lines (欠席/失格) on sheet: ◇高校女子の部 (競技者    名・欠席   者名・失格者       名)
 - `kyushu-kougoren-shinjin-2025-girls`: Revised result PDF (2025.10.16 改訂版) used for girls (_f_3)
 - `kyushu-kougoren-shinjin-2025-girls`: 卒業年度が一致しない: 外園 華莉南 (日章学園) 2027 vs 2028
+- `kyushu-kougoren-shinjin-2026-boys`: 使用ティー不明: kumamoto-crown-gc 6945y
+- `kyushu-kougoren-shinjin-2026-boys`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (countback/playoff)
+- `kyushu-kougoren-shinjin-2026-boys`: School names in short form as printed (e.g. 大分 = 大分高)
+- `kyushu-kougoren-shinjin-2026-boys`: Prefecture not printed on the 2026 sheet; school_prefecture filled from the same school in other Kyushu sheets
+- `kyushu-kougoren-shinjin-2026-girls`: 使用ティー不明: kumamoto-crown-gc 6406y
+- `kyushu-kougoren-shinjin-2026-girls`: Single 18-hole round (新人戦 = 1st/2nd-year students); ties T-prefixed except where the sheet gives distinct ranks for equal scores (countback/playoff)
+- `kyushu-kougoren-shinjin-2026-girls`: School names in short form as printed (e.g. 大分 = 大分高)
+- `kyushu-kougoren-shinjin-2026-girls`: Prefecture not printed on the 2026 sheet; school_prefecture filled from the same school in other Kyushu sheets
+- `kyushu-kougoren-shinjin-2026-girls`: 卒業年度が一致しない: 長峰 美桜 (日章学園) 2029 vs 2028
 - `kyushu-kougoren-spring-2016-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2017-03)
 - `kyushu-kougoren-spring-2016-boys`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2016-boys`: 卒業年度が一致しない: 小瀬良 竜大 (長崎日大) 2018 vs 2019
@@ -3612,10 +3628,83 @@
 - `kyushu-kougoren-spring-2018-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2019-03)
 - `kyushu-kougoren-spring-2018-girls`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2018-girls`: Final-day sheet dated 2019-03-13; start date from competition page (3/12-13, listed there under 平成30年3月 by typo)
+- `kyushu-kougoren-spring-2020-boys`: Sheet title 第41回九州高等学校ゴルフ選手権春季大会; the competition page lists the same event as 令和2年度 九州高等学校ゴルフ選手権大会（チャレンジゴルフ）, 2020-11-25..26 (summer event moved because of COVID-19)
+- `kyushu-kougoren-spring-2020-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2020-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2020-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2020-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6395y
+- `kyushu-kougoren-spring-2020-girls`: Sheet title 第41回九州高等学校ゴルフ選手権春季大会; the competition page lists the same event as 令和2年度 九州高等学校ゴルフ選手権大会（チャレンジゴルフ）, 2020-11-25..26 (summer event moved because of COVID-19)
+- `kyushu-kougoren-spring-2020-girls`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2020-girls`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2020-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2020-girls`: 卒業年度が一致しない: 増田 胡桃 (長崎日大) 2022 vs 2023
+- `kyushu-kougoren-spring-2021-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2021-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2021-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2021-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2021-boys`: Sheet prints a kana reading beside each name; kept in the note
+- `kyushu-kougoren-spring-2021-girls`: 使用ティー不明: usuki-cc 6174y
+- `kyushu-kougoren-spring-2021-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2021-girls`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2021-girls`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2021-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2021-girls`: Sheet prints a kana reading beside each name; kept in the note
+- `kyushu-kougoren-spring-2022-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2022-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2022-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2022-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2022-boys`: Competition page gives 2022-12-21..22, the final-day sheet is dated 2022-12-23; end_date follows the sheet
 - `kyushu-kougoren-spring-2022-girls`: 使用ティー不明: usuki-cc 6174y
 - `kyushu-kougoren-spring-2022-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event (held 2022-12)
 - `kyushu-kougoren-spring-2022-girls`: ☆/※ marks (seeds / national qualifiers) dropped from names
 - `kyushu-kougoren-spring-2022-girls`: Competition page gives 2022-12-21..22, the final-day sheet is dated 2022-12-23; end_date follows the sheet
+- `kyushu-kougoren-spring-2023-boys`: 使用ティー不明: usuki-cc 6743y
+- `kyushu-kougoren-spring-2023-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2023-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2023-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2023-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2023-girls`: 使用ティー不明: usuki-cc 6100y
+- `kyushu-kougoren-spring-2023-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2023-girls`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2023-girls`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2023-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2024-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2024-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2024-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2024-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2024-boys`: 卒業年度が一致しない: 仲村 力彪 (第一薬科大付) 2028 vs 2027
+- `kyushu-kougoren-spring-2024-girls`: 使用ティー不明: usuki-cc 6174y
+- `kyushu-kougoren-spring-2024-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2024-girls`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2024-girls`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2024-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2024-girls`: 卒業年度が一致しない: 釜賀 涼鈴 (東海大熊本星翔) 2026 vs 2027
+- `kyushu-kougoren-spring-2025-boys`: 使用ティー不明: kagoshima-kuko-36-cc 6890y
+- `kyushu-kougoren-spring-2025-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2025-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2025-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2025-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2025-boys`: 卒業年度が一致しない: 仲村 力彪 (第一薬科大付) 2028 vs 2027
+- `kyushu-kougoren-spring-2025-boys`: 卒業年度が一致しない: 有松 舜櫂 (宮崎日大) 2026 vs 2027
+- `kyushu-kougoren-spring-2025-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6456y
+- `kyushu-kougoren-spring-2025-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2025-girls`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2025-girls`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2025-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2025-girls`: 優勝はプレーオフにより決定 (sheet note)
+- `kyushu-kougoren-spring-2026-boys`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2026-boys`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2026-boys`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2026-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2026-boys`: Final round shortened to 9 holes (IN only) as printed; to_par left empty because the 9-hole par is not printed
+- `kyushu-kougoren-spring-2026-boys`: 卒業年度が一致しない: 森山 潤一 (東福岡) 2029 vs 2028
+- `kyushu-kougoren-spring-2026-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6486y
+- `kyushu-kougoren-spring-2026-girls`: 全国高等学校ゴルフ選手権春季大会予選 (spring national qualifier); season_year = school year of the event
+- `kyushu-kougoren-spring-2026-girls`: ☆/◎/※ marks (seeds / national qualifiers) dropped from names
+- `kyushu-kougoren-spring-2026-girls`: Prefecture abbreviations as printed (宮 = 宮崎 etc.); school names in short form as printed
+- `kyushu-kougoren-spring-2026-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-spring-2026-girls`: Final round shortened to 9 holes (OUT only) as printed; to_par left empty because the 9-hole par is not printed
+- `kyushu-kougoren-spring-2026-girls`: 卒業年度が一致しない: 黒津 心音 (日章学園) 2029 vs 2028
 - `kyushu-kougoren-summer-qualifier-2016-boys`: 使用ティー不明: yame-joyo-gc 6895y
 - `kyushu-kougoren-summer-qualifier-2016-boys`: 全国高等学校ゴルフ選手権大会 九州大会 (national championship regional qualifier)
 - `kyushu-kougoren-summer-qualifier-2016-boys`: Names printed with per-character spacing; family/given split inferred from the widest gap where unambiguous, otherwise joined
@@ -3644,6 +3733,62 @@
 - `kyushu-kougoren-summer-qualifier-2019-girls`: 第24回九州高等学校ゴルフ選手権大会 doubling as the national championship individual qualifier (=以上がマッチング・スコアカード方式により全国大会へ進出=)
 - `kyushu-kougoren-summer-qualifier-2019-girls`: Dates/venue/yardage from the competition page text; final-day sheet (最終日成績) used
 - `kyushu-kougoren-summer-qualifier-2019-girls`: Sheet footnote reports withdrawals (棄権1人, 欠場1人) that are not listed individually; not included
+- `kyushu-kougoren-summer-qualifier-2021-boys`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2021-boys`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2021-boys`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2021-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2021-boys`: 卒業年度が一致しない: 下園 航太 (小倉) 2022 vs 2023
+- `kyushu-kougoren-summer-qualifier-2021-boys`: 卒業年度が一致しない: 松島 生龍 (福岡第一) 2022 vs 2023
+- `kyushu-kougoren-summer-qualifier-2021-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6395y
+- `kyushu-kougoren-summer-qualifier-2021-girls`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2021-girls`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2021-girls`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2021-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2022-boys`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2022-boys`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2022-boys`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2022-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2022-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6605y
+- `kyushu-kougoren-summer-qualifier-2022-girls`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2022-girls`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2022-girls`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2022-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2023-boys`: 使用ティー不明: kagoshima-kuko-36-cc Noney
+- `kyushu-kougoren-summer-qualifier-2023-boys`: One 18-hole round as printed; ties T-prefixed
+- `kyushu-kougoren-summer-qualifier-2023-boys`: School names and prefecture abbreviations as printed (福 = 福岡 etc.)
+- `kyushu-kougoren-summer-qualifier-2023-boys`: ☆ = national championship seed (marker dropped)
+- `kyushu-kougoren-summer-qualifier-2023-girls`: 使用ティー不明: kagoshima-kuko-36-cc Noney
+- `kyushu-kougoren-summer-qualifier-2023-girls`: One 18-hole round as printed; ties T-prefixed
+- `kyushu-kougoren-summer-qualifier-2023-girls`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2023-girls`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2023-girls`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2023-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2023-girls`: Sheet footnote: 失格1名 (disqualified player not named); not included
+- `kyushu-kougoren-summer-qualifier-2024-boys`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2024-boys`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2024-boys`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2024-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2024-boys`: unnamed WD: 棄権1人
+- `kyushu-kougoren-summer-qualifier-2024-boys`: 卒業年度が一致しない: 仲村 力彪 (第一薬科大付) 2028 vs 2027
+- `kyushu-kougoren-summer-qualifier-2024-boys`: 卒業年度が一致しない: 有松 舜櫂 (宮崎日大) 2026 vs 2027
+- `kyushu-kougoren-summer-qualifier-2024-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6605y
+- `kyushu-kougoren-summer-qualifier-2024-girls`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2024-girls`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2024-girls`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2024-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2025-boys`: One 18-hole round (one-day event); ties T-prefixed
+- `kyushu-kougoren-summer-qualifier-2025-boys`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2025-boys`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2025-boys`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2025-boys`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
+- `kyushu-kougoren-summer-qualifier-2025-boys`: 卒業年度が一致しない: 仲村 力彪 (第一薬科大付) 2028 vs 2027
+- `kyushu-kougoren-summer-qualifier-2025-boys`: 卒業年度が一致しない: 有松 舜櫂 (宮崎日大) 2026 vs 2027
+- `kyushu-kougoren-summer-qualifier-2025-girls`: 使用ティー不明: kagoshima-kuko-36-cc 6605y
+- `kyushu-kougoren-summer-qualifier-2025-girls`: One 18-hole round (one-day event); ties T-prefixed
+- `kyushu-kougoren-summer-qualifier-2025-girls`: 九州高等学校ゴルフ選手権大会（チャレンジゴルフ） doubling as the national championship individual qualifier
+- `kyushu-kougoren-summer-qualifier-2025-girls`: ☆/◎ marks (seeds) dropped from names
+- `kyushu-kougoren-summer-qualifier-2025-girls`: Prefecture abbreviations as printed (福 = 福岡 etc.); school names in short form as printed
+- `kyushu-kougoren-summer-qualifier-2025-girls`: Names and schools read by eye from the image-only result sheet (no text layer for them); scores, ranks and grades' rows taken from the PDF text layer and paired in sheet order; row counts match
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: Preliminary (チャレンジゴルフ) for the 全国高等学校ゴルフ選手権大会九州大会 final (kyushu-kougoren-summer-qualifier-2016)
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: Single 18-hole round; date/venue from competition page text
 - `kyushu-kougoren-summer-qualifier-prelim-2016-boys`: Absentees (欠席) not included
@@ -3886,6 +4031,20 @@
 - `tohoku-kougoren-autumn-2024-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds. Final-day sheet lists the whole field. Ranks unique by countback/playoff as published, not T-prefixed
 - `tohoku-kougoren-autumn-2024-girls`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-autumn-2024-girls`: to_par computed from par 72 per round
+- `tohoku-kougoren-autumn-2025-boys`: 使用ティー不明: tanagura-inaka-club 7144y
+- `tohoku-kougoren-autumn-2025-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds; final-day sheet lists the whole field. Ranks as published (countback), not T-prefixed
+- `tohoku-kougoren-autumn-2025-boys`: School names in short form as printed
+- `tohoku-kougoren-autumn-2025-boys`: 優勝はプレーオフ (site news)
+- `tohoku-kougoren-autumn-2025-girls`: 使用ティー不明: tanagura-inaka-club 6352y
+- `tohoku-kougoren-autumn-2025-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds; final-day sheet lists the whole field. Ranks as published (countback), not T-prefixed
+- `tohoku-kougoren-autumn-2025-girls`: School names in short form as printed
+- `tohoku-kougoren-autumn-2025-girls`: 優勝はプレーオフ (site news)
+- `tohoku-kougoren-autumn-2026-boys`: コース情報未登録: 矢吹ゴルフ倶楽部
+- `tohoku-kougoren-autumn-2026-boys`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds; final-day sheet lists the whole field. Ranks as published (countback), not T-prefixed
+- `tohoku-kougoren-autumn-2026-boys`: School names in short form as printed
+- `tohoku-kougoren-autumn-2026-girls`: コース情報未登録: 矢吹ゴルフ倶楽部
+- `tohoku-kougoren-autumn-2026-girls`: Autumn Tohoku qualifier for the 全国高等学校ゴルフ選手権 春季大会; 2 rounds; final-day sheet lists the whole field. Ranks as published (countback), not T-prefixed
+- `tohoku-kougoren-autumn-2026-girls`: School names in short form as printed
 - `tohoku-kougoren-national-qualifier-2016-boys`: Individual qualifier for the 全国高等学校ゴルフ選手権 (summer national championship); 2 rounds. Final-day sheet lists the whole field (no cut). Ranks unique by matching scorecard (countback) as published, not T-prefixed
 - `tohoku-kougoren-national-qualifier-2016-boys`: School names published in short form as printed (e.g. 東北 = 東北高, 学法石川/学石, 八工大一, 光星); school_prefecture as printed
 - `tohoku-kougoren-national-qualifier-2016-boys`: to_par computed from par 72 per round
@@ -31432,6 +31591,7 @@
 - `jgaprof-kokutai-2021-girls`: JGA profile 主な戦歴 is as of 2026-10-04; profile year column is 年度 as shown
 - `player-dedup`: 同一人物としてまとめた: p_00276153f556 → p_12206862d1c2 (七澤 勇太)
 - `player-dedup`: 同一人物としてまとめた: p_003c01d4ea4a → p_04cda8590efc (梶原 詠斗)
+- `player-dedup`: 同一人物としてまとめた: p_0051316cf185 → p_bf4535296eef (立石惺愛)
 - `player-dedup`: 同一人物としてまとめた: p_0074dee7ed17 → p_169c4b6ea4fb (稲田 堅心)
 - `player-dedup`: 同一人物としてまとめた: p_00ca30da817f → p_23e4fc322d3f (髙栁 守吏)
 - `player-dedup`: 同一人物としてまとめた: p_00e42a68e5d8 → p_8a70ff848357 (吉﨑大樹)
@@ -31467,21 +31627,27 @@
 - `player-dedup`: 同一人物としてまとめた: p_0478d952bf4e → p_e4233530308e (髙浦 維吹)
 - `player-dedup`: 同一人物としてまとめた: p_04ff6c21961c → p_41f60c78fed2 (臼田 涼音)
 - `player-dedup`: 同一人物としてまとめた: p_0503589dc096 → p_535a83c19516 (前山怜香)
+- `player-dedup`: 同一人物としてまとめた: p_052aca173f40 → p_b3058004883c (齋藤 陽彩)
 - `player-dedup`: 同一人物としてまとめた: p_057b7ec400a2 → p_3da47f36fab4 (新田 智央)
 - `player-dedup`: 同一人物としてまとめた: p_0595edb45ae5 → p_dbff81db577e (髙橋 海理)
 - `player-dedup`: 同一人物としてまとめた: p_059d005c8cc7 → p_0f51682afdf8 (勝亦 令奈)
 - `player-dedup`: 同一人物としてまとめた: p_05c313dcf263 → p_5ef02498c491 (黒木 鉄平)
 - `player-dedup`: 同一人物としてまとめた: p_05e21f1d7837 → p_9dbc0b066d28 (神谷 優太)
 - `player-dedup`: 同一人物としてまとめた: p_068d93cc2eb5 → p_e6052ab362e4 (小林 凛太郎)
+- `player-dedup`: 同一人物としてまとめた: p_06be25b5813d → p_5a51dcb39807 (古賀 翔瑛)
+- `player-dedup`: 同一人物としてまとめた: p_06eea6de8662 → p_8dc9d46d6fe9 (下ノ堀 功太)
 - `player-dedup`: 同一人物としてまとめた: p_0774fbd1a25f → p_c9c6c664fc5a (田中 佑樹)
 - `player-dedup`: 同一人物としてまとめた: p_07b7abfc8123 → p_377de32007b6 (池田 太郎)
 - `player-dedup`: 同一人物としてまとめた: p_07f091c28de1 → p_bf9e7e099430 (板橋 永久)
 - `player-dedup`: 同一人物としてまとめた: p_086d12a91cff → p_d5a417f904e3 (外岩戸 晟士)
+- `player-dedup`: 同一人物としてまとめた: p_0874fa9ff4d1 → p_3e7ac3c875ac (名嘉 千翔)
+- `player-dedup`: 同一人物としてまとめた: p_0876bacd0e2e → p_eae873f6d1cb (入口裕大)
 - `player-dedup`: 同一人物としてまとめた: p_08775c5a5bd9 → p_5cf6898057e1 (高尾 嵐)
 - `player-dedup`: 同一人物としてまとめた: p_0880b626844d → p_66990e6d8b68 (久﨑 成)
 - `player-dedup`: 同一人物としてまとめた: p_0883fb94ab51 → p_abfb715fb223 (清水 莉理)
 - `player-dedup`: 同一人物としてまとめた: p_088963990cb2 → p_5215241fa530 (高垣玲雄)
 - `player-dedup`: 同一人物としてまとめた: p_098a1fd836e9 → p_33813489b615 (桑島 大紀)
+- `player-dedup`: 同一人物としてまとめた: p_099329e1c528 → p_6da13283154d (井上 玲菜)
 - `player-dedup`: 同一人物としてまとめた: p_099759f918f5 → p_c74642b46a6d (佐々木 俊輔)
 - `player-dedup`: 同一人物としてまとめた: p_09a53ab405d6 → p_7ef722f8c5c1 (宮本 光剛)
 - `player-dedup`: 同一人物としてまとめた: p_09d0503cc228 → p_34bb0e0c056a (與儀 夢)
@@ -31493,7 +31659,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_0a7430786a5d → p_4db02e02dfe2 (秦 悠栞)
 - `player-dedup`: 同一人物としてまとめた: p_0aa56b7a7124 → p_82fe45d98c26 (青井 姫奈)
 - `player-dedup`: 同一人物としてまとめた: p_0b07649876dc → p_3382f844996b (近藤 直杜)
-- `player-dedup`: 同一人物としてまとめた: p_0b2554551f77 → p_5c8f990ce097 (山口桃佳)
 - `player-dedup`: 同一人物としてまとめた: p_0b5d9db7de37 → p_c368472206ee (小山萌々香)
 - `player-dedup`: 同一人物としてまとめた: p_0b9e77005359 → p_6b18932c69c5 (三浦冬憂稀)
 - `player-dedup`: 同一人物としてまとめた: p_0bf3cc417ac7 → p_b2319a2ca0af (兎沢 日向)
@@ -31518,6 +31683,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_103d4af4ba49 → p_34171b6df7ec (川崎天翔)
 - `player-dedup`: 同一人物としてまとめた: p_107debcff8c2 → p_38e0531edf62 (新城 ディラン 唯人)
 - `player-dedup`: 同一人物としてまとめた: p_10e0f4a69c0f → p_e232df3fdae1 (五十嵐 凛)
+- `player-dedup`: 同一人物としてまとめた: p_10f264981746 → p_8dc9d46d6fe9 (下ノ堀 功太)
 - `player-dedup`: 同一人物としてまとめた: p_112c5b7d3303 → p_a5898c1b3aa2 (三本木智輝)
 - `player-dedup`: 同一人物としてまとめた: p_1183a27a11f8 → p_b4b38b1336e5 (重常来未)
 - `player-dedup`: 同一人物としてまとめた: p_11bf3c583c23 → p_0fb583ef5a83 (林田 遼汰)
@@ -31590,7 +31756,9 @@
 - `player-dedup`: 同一人物としてまとめた: p_1b269d2dba9c → p_7814caa51582 (田名田 嵩明)
 - `player-dedup`: 同一人物としてまとめた: p_1b2d0343a48d → p_bd591d42d952 (桜庭禄碩)
 - `player-dedup`: 同一人物としてまとめた: p_1b68f1a54a5a → p_c56a5f832f76 (寺山 晴登)
+- `player-dedup`: 同一人物としてまとめた: p_1b6d2c5904c0 → p_13059df98b28 (吉﨑 マーナ)
 - `player-dedup`: 同一人物としてまとめた: p_1b7199d3e1c0 → p_3efd9f958cb8 (桑島 雄)
+- `player-dedup`: 同一人物としてまとめた: p_1b8e0394d5a5 → p_819825802723 (守山 真央)
 - `player-dedup`: 同一人物としてまとめた: p_1bbcad0606d2 → p_cf2ea612a3e3 (中村 優海)
 - `player-dedup`: 同一人物としてまとめた: p_1bc8cf3b4c5a → p_1a89e616e08e (森山亜衣)
 - `player-dedup`: 同一人物としてまとめた: p_1bd4388ed918 → p_559c52ae448b (田中 裕真)
@@ -31621,6 +31789,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_204cecd9e43b → p_fa4ecba4b985 (湯原 光)
 - `player-dedup`: 同一人物としてまとめた: p_204d78220866 → p_90c53efcd245 (三浦 一汰)
 - `player-dedup`: 同一人物としてまとめた: p_20646530e101 → p_954c551b684d (上野 航良)
+- `player-dedup`: 同一人物としてまとめた: p_206963e559da → p_9e6f29abae9b (平仲 朱那)
 - `player-dedup`: 同一人物としてまとめた: p_206e6c1169fe → p_b0f0fb422663 (梅本 りさ)
 - `player-dedup`: 同一人物としてまとめた: p_209cee0da8a0 → p_4a09d412a884 (宮澤 美咲)
 - `player-dedup`: 同一人物としてまとめた: p_20b77833c707 → p_185625795e39 (橋本 拓真)
@@ -31668,6 +31837,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_267d3242bd24 → p_6eb4cdd11423 (高田英太郎)
 - `player-dedup`: 同一人物としてまとめた: p_267e24d73048 → p_cbe29f684a58 (西田 吏玖)
 - `player-dedup`: 同一人物としてまとめた: p_2684076e767d → p_c94561e497ec (下園 航太)
+- `player-dedup`: 同一人物としてまとめた: p_26ece41c88c8 → p_5cb66b5bef8c (本田 彩蘭)
 - `player-dedup`: 同一人物としてまとめた: p_26f86c7d23b5 → p_0b54b98752fd (吉岡 瑞葵)
 - `player-dedup`: 同一人物としてまとめた: p_27172cfb19f2 → p_ec6c97fce63b (夏伐 蓮)
 - `player-dedup`: 同一人物としてまとめた: p_27c8d0f02709 → p_c7f067d35b3f (山岡瑠生)
@@ -31696,6 +31866,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_2a45f71bb4f4 → p_53d69a1ffa6f (永田 加奈恵)
 - `player-dedup`: 同一人物としてまとめた: p_2a71437264e2 → p_5ee651e0bf43 (中村 佳音)
 - `player-dedup`: 同一人物としてまとめた: p_2a7eee620c23 → p_6166931611e2 (園田結菜)
+- `player-dedup`: 同一人物としてまとめた: p_2aae3934a834 → p_2ef9f6dbf505 (中山 湧斗)
 - `player-dedup`: 同一人物としてまとめた: p_2ad28eec0849 → p_7ff972e7012c (原口友莉亜)
 - `player-dedup`: 同一人物としてまとめた: p_2ad9cb928550 → p_d1331b627e12 (藤森 耶野)
 - `player-dedup`: 同一人物としてまとめた: p_2b1bad5bbbc3 → p_235616d84fcf (落合 凌)
@@ -31711,7 +31882,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_2c8f1194a75d → p_fd47eb80ee02 (小山田 泰雅)
 - `player-dedup`: 同一人物としてまとめた: p_2ce434808f49 → p_fc7111899a53 (眞銅 彩加)
 - `player-dedup`: 同一人物としてまとめた: p_2cec79d737f4 → p_ff2673bdeb56 (前野拳志)
-- `player-dedup`: 同一人物としてまとめた: p_2cedaa52cec0 → p_83106ac543a9 (谷口 凜音)
 - `player-dedup`: 同一人物としてまとめた: p_2d1e55558d7d → p_d2dd653817ca (三瀬舞凜)
 - `player-dedup`: 同一人物としてまとめた: p_2d3c170ae381 → p_95401cbbc359 (岡田 大樹)
 - `player-dedup`: 同一人物としてまとめた: p_2d4fe657fbcd → p_9e550adeb9d2 (陀安楓)
@@ -31724,6 +31894,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_2e5c8590b235 → p_db9edc8b632e (古川 龍之介)
 - `player-dedup`: 同一人物としてまとめた: p_2e87de2a2a07 → p_a1345285f626 (江坂実桜)
 - `player-dedup`: 同一人物としてまとめた: p_2ea677e4328c → p_d3c85a77b08f (久我 健心)
+- `player-dedup`: 同一人物としてまとめた: p_2eb47c81b55c → p_d2b481686e4a (宮原 大舞)
 - `player-dedup`: 同一人物としてまとめた: p_2eb92a47c0f3 → p_531fb5791960 (小村 優太)
 - `player-dedup`: 同一人物としてまとめた: p_2ec0d37d7047 → p_433b5d58e29e (三浦 隆治)
 - `player-dedup`: 同一人物としてまとめた: p_2eee2e66032f → p_1d3d02e31ed3 (加藤 麗奈)
@@ -31757,8 +31928,10 @@
 - `player-dedup`: 同一人物としてまとめた: p_3301230b6878 → p_412c21a68954 (市元 紳一朗)
 - `player-dedup`: 同一人物としてまとめた: p_335fa2f20782 → p_c1cf4bab57ac (菊池 諒太郎)
 - `player-dedup`: 同一人物としてまとめた: p_33709647d2a1 → p_3efd9f958cb8 (桑島 雄)
+- `player-dedup`: 同一人物としてまとめた: p_33a723798243 → p_127a2a2dbb60 (山本 健太)
 - `player-dedup`: 同一人物としてまとめた: p_33b1c85e4702 → p_5e4cd725bcd9 (後根 愛斗)
 - `player-dedup`: 同一人物としてまとめた: p_33ce6d04200b → p_fbe601e623ab (武廣 えみり)
+- `player-dedup`: 同一人物としてまとめた: p_33ce8f408a42 → p_5be9e594065d (青山 礼華)
 - `player-dedup`: 同一人物としてまとめた: p_33e8786a7b99 → p_63bfca1f28d5 (大海 諒介)
 - `player-dedup`: 同一人物としてまとめた: p_3410994c019a → p_c61571136b06 (長田 珠希)
 - `player-dedup`: 同一人物としてまとめた: p_342839282a2c → p_0a98fda6e180 (藤井 太己)
@@ -31774,11 +31947,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_3585704e5461 → p_7284913d2b44 (川﨑 燦)
 - `player-dedup`: 同一人物としてまとめた: p_359885c3213d → p_3eae74007ffd (齋藤小花)
 - `player-dedup`: 同一人物としてまとめた: p_35a81a4e43d8 → p_6a45ec4374cd (樽井 友哉)
+- `player-dedup`: 同一人物としてまとめた: p_35c4bd9ce32a → p_290519e1bae7 (小澄 柑太)
 - `player-dedup`: 同一人物としてまとめた: p_35c9a174106a → p_54437e67b877 (柴﨑 香凛)
 - `player-dedup`: 同一人物としてまとめた: p_35e9e4706ef2 → p_7cfef296e6f3 (高島琉)
 - `player-dedup`: 同一人物としてまとめた: p_3634fa122480 → p_41f60c78fed2 (臼田 涼音)
 - `player-dedup`: 同一人物としてまとめた: p_3690596527f6 → p_f65f54363cc7 (小田嶋 永遠)
 - `player-dedup`: 同一人物としてまとめた: p_36a10f7affbd → p_1a1ca566aa2e (藤崎蒼太)
+- `player-dedup`: 同一人物としてまとめた: p_36aa2e0e141b → p_75e3cb3aaf82 (畠田 瑠)
 - `player-dedup`: 同一人物としてまとめた: p_36f7ee1927e6 → p_161429bbf1ec (田中 貫太)
 - `player-dedup`: 同一人物としてまとめた: p_375618dd3277 → p_8946fda32b65 (小巻 香乃)
 - `player-dedup`: 同一人物としてまとめた: p_37685556bb2d → p_0fdae45bb306 (八木 涼風)
@@ -31809,6 +31984,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_3b3191fdbe4e → p_1c7eac3b3030 (笠原慶太)
 - `player-dedup`: 同一人物としてまとめた: p_3b58ca18ef34 → p_1e581d5023bf (成田 光希)
 - `player-dedup`: 同一人物としてまとめた: p_3b73c8c9d054 → p_59a3eb3ef2bf (子谷采)
+- `player-dedup`: 同一人物としてまとめた: p_3bb6841753e1 → p_5be9e594065d (青山 礼華)
 - `player-dedup`: 同一人物としてまとめた: p_3bcbf00023d9 → p_5a51dcb39807 (古賀 翔瑛)
 - `player-dedup`: 同一人物としてまとめた: p_3c158eccdcc1 → p_c0596d336c04 (原舞香)
 - `player-dedup`: 同一人物としてまとめた: p_3ce42d609a2b → p_0fdae45bb306 (八木 涼風)
@@ -31837,6 +32013,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_408564cb2d34 → p_fc78a3e3662a (髙木 美佑)
 - `player-dedup`: 同一人物としてまとめた: p_4097e676226e → p_fd983efe1d8a (鳥井 佑旺)
 - `player-dedup`: 同一人物としてまとめた: p_40c3a2771c07 → p_5286cf92e243 (小西瑞穂)
+- `player-dedup`: 同一人物としてまとめた: p_40dcd8fb1f53 → p_cc2bd5a026d5 (寺本 朱利)
 - `player-dedup`: 同一人物としてまとめた: p_40fd987bd6ee → p_9442de52a7a8 (蓑手 陽和)
 - `player-dedup`: 同一人物としてまとめた: p_410e132ca0f0 → p_bf43316ef7f3 (山本 瑠奈)
 - `player-dedup`: 同一人物としてまとめた: p_414120d90cbe → p_44dc112d0688 (伊藤 せあら)
@@ -31885,6 +32062,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_481eeb050fb2 → p_42e9399b5328 (小島 彼呂徒)
 - `player-dedup`: 同一人物としてまとめた: p_4842eaa9b3ea → p_e3aa15f3318a (杉山 桃香)
 - `player-dedup`: 同一人物としてまとめた: p_489bea2b7a6d → p_2e6f46827f63 (山﨑 晴稀)
+- `player-dedup`: 同一人物としてまとめた: p_48b4075ae611 → p_30a8b7fe1f46 (矢谷 彩華)
 - `player-dedup`: 同一人物としてまとめた: p_48d1db7f8570 → p_05b420aa73c6 (佐藤 あおい)
 - `player-dedup`: 同一人物としてまとめた: p_495e52695a19 → p_4770c9def8f1 (加藤勇翔)
 - `player-dedup`: 同一人物としてまとめた: p_496280c5b62c → p_3186b4c03ca5 (中島 凛)
@@ -31930,6 +32108,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_513438d142ee → p_2050a71707c9 (後藤周治)
 - `player-dedup`: 同一人物としてまとめた: p_51512a2a3bf8 → p_dae1f554c306 (石岡 蒼太)
 - `player-dedup`: 同一人物としてまとめた: p_516093e97086 → p_26e56481cbce (高橋 黎)
+- `player-dedup`: 同一人物としてまとめた: p_519694b63009 → p_260f0805c89b (上野 剣慎)
 - `player-dedup`: 同一人物としてまとめた: p_51df39c7da98 → p_1ba3bc728fbd (谷水 優太)
 - `player-dedup`: 同一人物としてまとめた: p_51fecf0a84a0 → p_dd10d90a3e8e (濵渕 裕生)
 - `player-dedup`: 同一人物としてまとめた: p_524944eecdd5 → p_96dcb8f1ac6f (木下 護元)
@@ -31956,7 +32135,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_557afcb73227 → p_c45bb4b09831 (柳谷ひよ)
 - `player-dedup`: 同一人物としてまとめた: p_5581c1c608c8 → p_192c959e1301 (小山内祐太)
 - `player-dedup`: 同一人物としてまとめた: p_5591c7362282 → p_b27070b3d8a2 (出田蒼海)
-- `player-dedup`: 同一人物としてまとめた: p_559cca7070dc → p_26ece41c88c8 (本田 彩蘭)
+- `player-dedup`: 同一人物としてまとめた: p_559cca7070dc → p_5cb66b5bef8c (本田 彩蘭)
 - `player-dedup`: 同一人物としてまとめた: p_55a735162a6e → p_53e330356c6d (鈴木 菜々美)
 - `player-dedup`: 同一人物としてまとめた: p_55db14fa91ac → p_78690f7ade07 (水野 陽稀)
 - `player-dedup`: 同一人物としてまとめた: p_5666f71b2809 → p_86e5f0a9452d (遠藤 銀河)
@@ -31988,10 +32167,12 @@
 - `player-dedup`: 同一人物としてまとめた: p_5bad5f0d866f → p_3b8c2f8315e3 (齊藤 柚稀)
 - `player-dedup`: 同一人物としてまとめた: p_5be8146bfa73 → p_84b545c87064 (鈴木 陽彩)
 - `player-dedup`: 同一人物としてまとめた: p_5be8b2bf9d5d → p_58c58c946c90 (北川 紗玖楽)
+- `player-dedup`: 同一人物としてまとめた: p_5c580c0592c1 → p_353678be2515 (永山藍生)
 - `player-dedup`: 同一人物としてまとめた: p_5c8db40878e3 → p_d6b0591ef26a (髙橋 夢人)
 - `player-dedup`: 同一人物としてまとめた: p_5cc0ad811a79 → p_bd3ab90a3c3f (宮﨑樹里)
 - `player-dedup`: 同一人物としてまとめた: p_5d19634d0b3d → p_a96952af1faa (田中 元基)
 - `player-dedup`: 同一人物としてまとめた: p_5d4c81ffd139 → p_69991f996c88 (和田流星)
+- `player-dedup`: 同一人物としてまとめた: p_5d99efbed9ad → p_04d0428840cc (鶴田 倖氷)
 - `player-dedup`: 同一人物としてまとめた: p_5dd91e35cbdf → p_531fb5791960 (小村 優太)
 - `player-dedup`: 同一人物としてまとめた: p_5de2789c07da → p_1245906cf5c8 (熊坂 和奏)
 - `player-dedup`: 同一人物としてまとめた: p_5e09dfae194d → p_202361b8f7ed (三浦 一真)
@@ -32042,6 +32223,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_64690c39ea6d → p_46c675fd6128 (小井手 音葉)
 - `player-dedup`: 同一人物としてまとめた: p_6473d11fa6e4 → p_31e4e4be99c1 (大森 妃歩)
 - `player-dedup`: 同一人物としてまとめた: p_6491958ed973 → p_916a5b67a260 (井土 裕介)
+- `player-dedup`: 同一人物としてまとめた: p_64d6f8986453 → p_37a5f1801981 (矢野 莉翔)
 - `player-dedup`: 同一人物としてまとめた: p_653c9a07edcd → p_6f68476953e4 (中川 成美)
 - `player-dedup`: 同一人物としてまとめた: p_657c54e0ce24 → p_87d2fd5e5cd9 (佐藤 心々)
 - `player-dedup`: 同一人物としてまとめた: p_6584ad5c9ebb → p_2846aca5d18b (松本 壱虎)
@@ -32071,6 +32253,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_698ab18e950b → p_8fa992662bdc (森本 来生)
 - `player-dedup`: 同一人物としてまとめた: p_69a1970bd2ef → p_d1c754ea6601 (大嶋 宝)
 - `player-dedup`: 同一人物としてまとめた: p_69d1f8688526 → p_4743be7fd44c (中野 蒼人)
+- `player-dedup`: 同一人物としてまとめた: p_69f738b939b3 → p_eb40204c85f8 (中山雄太)
 - `player-dedup`: 同一人物としてまとめた: p_6a4c9069d3b8 → p_d0d8daae76fa (田中 伸乃輔)
 - `player-dedup`: 同一人物としてまとめた: p_6a5243ffaa85 → p_8fe032456e2b (山中大輝)
 - `player-dedup`: 同一人物としてまとめた: p_6a5b67e7abf9 → p_9183b5fc4d42 (中西 悠加)
@@ -32091,6 +32274,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_6cdab70fb666 → p_3d6d81af48f4 (北條 陽雲)
 - `player-dedup`: 同一人物としてまとめた: p_6d1d4dc536f3 → p_7cb3e3a51273 (藤代 成実)
 - `player-dedup`: 同一人物としてまとめた: p_6d2174866b86 → p_8b6c3d3c1bde (平田兼慎)
+- `player-dedup`: 同一人物としてまとめた: p_6d409d14f446 → p_06e43dc8d586 (宮城柚)
 - `player-dedup`: 同一人物としてまとめた: p_6d7502b76c02 → p_1cbcdde74cc0 (黒川 逸輝)
 - `player-dedup`: 同一人物としてまとめた: p_6d7c6ea750a5 → p_b39458cdebc4 (井上 咲羅)
 - `player-dedup`: 同一人物としてまとめた: p_6d86579e83fb → p_b04f045081bd (高木 美咲)
@@ -32148,6 +32332,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_752940140502 → p_f94f03fdc1e8 (原田愛美莉)
 - `player-dedup`: 同一人物としてまとめた: p_7550f3c5a75e → p_302017f9a371 (加藤 祐紀)
 - `player-dedup`: 同一人物としてまとめた: p_7560d9802fc9 → p_0c0930bb6887 (幸田 悠華)
+- `player-dedup`: 同一人物としてまとめた: p_75828c0875d2 → p_04d0428840cc (鶴田 倖氷)
 - `player-dedup`: 同一人物としてまとめた: p_75cfbc882996 → p_7594b552364d (石本千太朗)
 - `player-dedup`: 同一人物としてまとめた: p_75f5b44424df → p_80f3fff33018 (保科 翔太)
 - `player-dedup`: 同一人物としてまとめた: p_76125a0f8686 → p_68c86bde365b (中野恵里花)
@@ -32172,6 +32357,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_7822c4cb6a08 → p_0d2e69b6e4d6 (神田 陽色)
 - `player-dedup`: 同一人物としてまとめた: p_7870049a852c → p_4fb0aed9c7a9 (山崎太喜)
 - `player-dedup`: 同一人物としてまとめた: p_788c76d07421 → p_0f71654ee7c2 (今尾暢介)
+- `player-dedup`: 同一人物としてまとめた: p_789f1360300f → p_a367f4cd2cfa (外岩戸 舞央)
 - `player-dedup`: 同一人物としてまとめた: p_78bda4dde67a → p_def2e43c79d8 (船岡 誠志郎)
 - `player-dedup`: 同一人物としてまとめた: p_78c66279da53 → p_f5c44838b234 (赤瀬 新菜)
 - `player-dedup`: 同一人物としてまとめた: p_78ce4976ca85 → p_f65f54363cc7 (小田嶋 永遠)
@@ -32216,6 +32402,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_7dd4e60ed65d → p_b3c259f8fa45 (山中 頌)
 - `player-dedup`: 同一人物としてまとめた: p_7e5fdc71095d → p_41b2860cfecb (平山 航之)
 - `player-dedup`: 同一人物としてまとめた: p_7ee04fbb8cb7 → p_0749a1232061 (池羽 陽向)
+- `player-dedup`: 同一人物としてまとめた: p_7eefd9a8a493 → p_cc2bd5a026d5 (寺本 朱利)
 - `player-dedup`: 同一人物としてまとめた: p_7ef558a6353c → p_702fcc4db484 (新城 莉李亜)
 - `player-dedup`: 同一人物としてまとめた: p_7f7c6f0a8b81 → p_13c507702aa5 (木村 太一)
 - `player-dedup`: 同一人物としてまとめた: p_7f9637b583c5 → p_a95a05fa32bc (坂倉拓未)
@@ -32233,7 +32420,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_816360eb2e2a → p_01f21fe485f4 (滝川茉凜)
 - `player-dedup`: 同一人物としてまとめた: p_817c32948d48 → p_369bc8ebab8c (松島 拓海)
 - `player-dedup`: 同一人物としてまとめた: p_819200456317 → p_3e051ceb0f7d (松尾 桃子)
-- `player-dedup`: 同一人物としてまとめた: p_819825802723 → p_1b8e0394d5a5 (守山 真央)
 - `player-dedup`: 同一人物としてまとめた: p_81acfce14c27 → p_1adb77d2ec1c (渡邊 優人)
 - `player-dedup`: 同一人物としてまとめた: p_81d91b8c6922 → p_7333cd1bf20a (原 彩心)
 - `player-dedup`: 同一人物としてまとめた: p_81dea5ecb186 → p_a963e0525e4e (横井 優星)
@@ -32242,6 +32428,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_8240002f4c03 → p_43a5aecd50c9 (石橋 澄空)
 - `player-dedup`: 同一人物としてまとめた: p_829050927de9 → p_a1e3d4f6d51e (飯田 朝陽)
 - `player-dedup`: 同一人物としてまとめた: p_82f74397a41f → p_186f55bde200 (村上晴)
+- `player-dedup`: 同一人物としてまとめた: p_83106ac543a9 → p_71119841a366 (谷口 凛音)
 - `player-dedup`: 同一人物としてまとめた: p_834c327c5b9d → p_9d34f3586442 (太田 美羽)
 - `player-dedup`: 同一人物としてまとめた: p_838048a454d6 → p_bce25459acb1 (松本 愛未)
 - `player-dedup`: 同一人物としてまとめた: p_83b65fb6227a → p_ff5bd5250f1d (祗園 美衣菜)
@@ -32266,6 +32453,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_85a32a9ab912 → p_53a95ee28b2a (栁川 藤次郎)
 - `player-dedup`: 同一人物としてまとめた: p_85ca8f833281 → p_6410ae848361 (横山 元気)
 - `player-dedup`: 同一人物としてまとめた: p_85e3716c0039 → p_8245505bdd24 (髙山 大維志)
+- `player-dedup`: 同一人物としてまとめた: p_86108359094b → p_69cc4b0a6ec4 (仲村 力彪)
 - `player-dedup`: 同一人物としてまとめた: p_8635ce9ee4b0 → p_bd591d42d952 (桜庭禄碩)
 - `player-dedup`: 同一人物としてまとめた: p_867cf6f6dddc → p_c68f8c0ec786 (廣田直人)
 - `player-dedup`: 同一人物としてまとめた: p_869a06ea1ac7 → p_852ba0a7cb09 (上村 竜太)
@@ -32283,6 +32471,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_87a8bae582fe → p_e5ac0b94fa1c (髙松寧々)
 - `player-dedup`: 同一人物としてまとめた: p_87b1183917e9 → p_a48bd390e826 (田邊 武士)
 - `player-dedup`: 同一人物としてまとめた: p_87d47e4d1657 → p_c0e2661f15f9 (浅井 晴太)
+- `player-dedup`: 同一人物としてまとめた: p_87d83b68f970 → p_087c2d86b6b8 (新垣 快加)
 - `player-dedup`: 同一人物としてまとめた: p_880413d8433a → p_606f11804dfe (桐生 慎太郎)
 - `player-dedup`: 同一人物としてまとめた: p_88099b191f80 → p_31fd79242760 (後藤 樹生)
 - `player-dedup`: 同一人物としてまとめた: p_884c65621d74 → p_61687d2e02ef (鈴木 みなみ)
@@ -32291,11 +32480,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_88b7400abab0 → p_a2ccedb48e0b (松島 生龍)
 - `player-dedup`: 同一人物としてまとめた: p_893b88a029cf → p_57ba0b858ebc (平山 心暖)
 - `player-dedup`: 同一人物としてまとめた: p_897a2022c779 → p_0ef1a206a23d (尾関 彩美悠)
+- `player-dedup`: 同一人物としてまとめた: p_899d1fded482 → p_678be7f03d3e (宮崎 大馳)
 - `player-dedup`: 同一人物としてまとめた: p_89ae66db997a → p_aec32e99f29f (布目 紅羽)
 - `player-dedup`: 同一人物としてまとめた: p_89ba2b6322d3 → p_dfc056c94359 (佐々木 しおり)
 - `player-dedup`: 同一人物としてまとめた: p_8a5be9257dfd → p_922c273cd903 (植田梨奈)
 - `player-dedup`: 同一人物としてまとめた: p_8a8f7ee0beef → p_82179e382631 (古賀 凛子)
 - `player-dedup`: 同一人物としてまとめた: p_8aa308a44473 → p_7d5856112691 (上野 陸)
+- `player-dedup`: 同一人物としてまとめた: p_8aa3ad352cc5 → p_bf4535296eef (立石惺愛)
 - `player-dedup`: 同一人物としてまとめた: p_8af47933522f → p_5215241fa530 (高垣玲雄)
 - `player-dedup`: 同一人物としてまとめた: p_8b09d6a46bae → p_c401da16c93b (金岡 璃古)
 - `player-dedup`: 同一人物としてまとめた: p_8b12151585bd → p_1f6be7789952 (野村 昂生)
@@ -32326,6 +32517,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_8e834780937d → p_1a2929919aee (花下苺)
 - `player-dedup`: 同一人物としてまとめた: p_8e924b79c89c → p_d8d0d87fdab1 (赤石愛花)
 - `player-dedup`: 同一人物としてまとめた: p_8eefc5fbd39c → p_cb2a0c0e4f40 (倉島 麻緒)
+- `player-dedup`: 同一人物としてまとめた: p_8f1c278a5402 → p_0b6d14dc286b (名嘉眞 萌衣)
 - `player-dedup`: 同一人物としてまとめた: p_8f37df2020d2 → p_7be4217f223d (中窪 凛)
 - `player-dedup`: 同一人物としてまとめた: p_8fb98bc58f53 → p_32550ee052ee (山本武蔵)
 - `player-dedup`: 同一人物としてまとめた: p_8fce08b55415 → p_a6cd6ee7fa17 (佐々木 史奈)
@@ -32336,6 +32528,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_907d8c259872 → p_9c9de2fa3270 (佐川 安奈)
 - `player-dedup`: 同一人物としてまとめた: p_908639e76474 → p_a72afb416855 (長谷川 貴優)
 - `player-dedup`: 同一人物としてまとめた: p_909e8f919893 → p_3382f844996b (近藤 直杜)
+- `player-dedup`: 同一人物としてまとめた: p_90d3799af736 → p_d369c9c229dd (豊田 ヒカル)
 - `player-dedup`: 同一人物としてまとめた: p_912bb6f0341d → p_4ee0b2f610f5 (橋口心海)
 - `player-dedup`: 同一人物としてまとめた: p_913fbb738f04 → p_a67b857e801c (濱中 翔梧)
 - `player-dedup`: 同一人物としてまとめた: p_91bf6e57f64e → p_7b58f45342bb (唐下 明徒)
@@ -32345,7 +32538,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_92370a3ad544 → p_5cd7d32ef352 (鵜飼 麻央)
 - `player-dedup`: 同一人物としてまとめた: p_923ab46edd90 → p_5200594a92be (棚橋 舜)
 - `player-dedup`: 同一人物としてまとめた: p_924643164042 → p_0833874779d8 (井澤 駿斗)
-- `player-dedup`: 同一人物としてまとめた: p_924e2e50ec86 → p_c5ed7b3d5167 (髙里 由貴子)
 - `player-dedup`: 同一人物としてまとめた: p_9264b0066ad7 → p_aee31be80680 (角田瑚々奈)
 - `player-dedup`: 同一人物としてまとめた: p_9272f2eecc0e → p_9eafbf5af593 (東恩納 昊貴)
 - `player-dedup`: 同一人物としてまとめた: p_92884eb7d62c → p_68c86bde365b (中野恵里花)
@@ -32357,6 +32549,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_92c7a4215ad9 → p_897017c904ac (大町晋太郎)
 - `player-dedup`: 同一人物としてまとめた: p_932206a3502c → p_856d6e75a11c (佐渡山 理莉)
 - `player-dedup`: 同一人物としてまとめた: p_934b95348245 → p_2dd5cc860c6e (須藤 晶)
+- `player-dedup`: 同一人物としてまとめた: p_937b478166d5 → p_95d5dae71c45 (杉本楓夏)
 - `player-dedup`: 同一人物としてまとめた: p_93b59f8078e3 → p_f154bd843950 (伯耆田晴太)
 - `player-dedup`: 同一人物としてまとめた: p_93b6f6f13e1c → p_70d88af96948 (村中良蘭)
 - `player-dedup`: 同一人物としてまとめた: p_93d9db51947e → p_4e28b18d346c (原田 大空)
@@ -32367,6 +32560,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_94d92a93a502 → p_824165357f35 (神田 ひなた)
 - `player-dedup`: 同一人物としてまとめた: p_94fc6a17112c → p_cff3cd2cbbc5 (坂本 遥)
 - `player-dedup`: 同一人物としてまとめた: p_9505547e279f → p_f539a44fd6df (木村小梅)
+- `player-dedup`: 同一人物としてまとめた: p_95080c6c5e34 → p_0e925bc3be32 (猪野花美優)
 - `player-dedup`: 同一人物としてまとめた: p_95148566ff64 → p_228908214ba8 (茂木美桜)
 - `player-dedup`: 同一人物としてまとめた: p_951646dd1b54 → p_7b248353fe8d (桒原 愛果)
 - `player-dedup`: 同一人物としてまとめた: p_954fb25e6d6f → p_0c8c0eb9c6f0 (髙田 花恋)
@@ -32396,6 +32590,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_9984c6e68804 → p_bf58f5e7b870 (倉重 実風)
 - `player-dedup`: 同一人物としてまとめた: p_99a251ece013 → p_8b2fff1a4f72 (藤田 侑)
 - `player-dedup`: 同一人物としてまとめた: p_99be5b4b3457 → p_922b1652b59a (金子 桃果)
+- `player-dedup`: 同一人物としてまとめた: p_99c95265991f → p_6653e11a6fd8 (大賀 裕花)
 - `player-dedup`: 同一人物としてまとめた: p_9a866f745721 → p_24864d33d930 (藤田 虹空)
 - `player-dedup`: 同一人物としてまとめた: p_9a8ed111a599 → p_13e9ac7b22b7 (横山 もも)
 - `player-dedup`: 同一人物としてまとめた: p_9abcd67fe191 → p_364cc408b538 (中山智晴)
@@ -32407,6 +32602,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_9b4683e9fdd7 → p_e6cff97ee795 (土屋 愁)
 - `player-dedup`: 同一人物としてまとめた: p_9b4bb71dbffe → p_ea536fb1a3fa (小島 駿斗)
 - `player-dedup`: 同一人物としてまとめた: p_9b5c3b67a7de → p_179f7ad8f9d6 (廣瀬太一)
+- `player-dedup`: 同一人物としてまとめた: p_9b72aa80d5f8 → p_52a393bf0996 (戸田 愛香)
 - `player-dedup`: 同一人物としてまとめた: p_9b73b43994d1 → p_5d272e22f963 (髙橋 美羽)
 - `player-dedup`: 同一人物としてまとめた: p_9b7d3523a43e → p_88591d7275bb (上田 涼真)
 - `player-dedup`: 同一人物としてまとめた: p_9b86b7173fe4 → p_8a235c9cd722 (髙橋 勇郎)
@@ -32441,8 +32637,10 @@
 - `player-dedup`: 同一人物としてまとめた: p_9ee00a8446af → p_0ec6af534a01 (竹ノ内 南)
 - `player-dedup`: 同一人物としてまとめた: p_9ef337563545 → p_7ac4670b5c9f (室坂彩葉)
 - `player-dedup`: 同一人物としてまとめた: p_9f278fb68e52 → p_09a0755cb7a2 (小川 うらら)
+- `player-dedup`: 同一人物としてまとめた: p_9f3bebf677c9 → p_676ea2696d5a (丸尾 海七)
 - `player-dedup`: 同一人物としてまとめた: p_9f66d8d3de54 → p_183495bb5563 (圓角育未)
 - `player-dedup`: 同一人物としてまとめた: p_9fb75cd094fa → p_69122c2e7fb2 (崎村光生)
+- `player-dedup`: 同一人物としてまとめた: p_9fce6992e275 → p_73bae3ecae08 (橋本紅葉)
 - `player-dedup`: 同一人物としてまとめた: p_a023e9e56c7a → p_2195f96601bf (高原 花奈)
 - `player-dedup`: 同一人物としてまとめた: p_a0752bd9deb3 → p_db9f276246e0 (中村 悠大)
 - `player-dedup`: 同一人物としてまとめた: p_a07634cd0204 → p_625bfb016416 (大崎 心美)
@@ -32468,7 +32666,9 @@
 - `player-dedup`: 同一人物としてまとめた: p_a2a5f9977c46 → p_3048cb46f041 (山崎 稔)
 - `player-dedup`: 同一人物としてまとめた: p_a2c246c437f8 → p_23cdf95b9a5f (山本 宏美)
 - `player-dedup`: 同一人物としてまとめた: p_a2f554bc8908 → p_0580b70d849f (華卓逸)
+- `player-dedup`: 同一人物としてまとめた: p_a317da89df3d → p_788733a3dbf6 (中津留茉凜)
 - `player-dedup`: 同一人物としてまとめた: p_a321caf2d068 → p_07b10489fb13 (大田 麗華)
+- `player-dedup`: 同一人物としてまとめた: p_a3353395f2f1 → p_55116ec6345d (梅林 結衣)
 - `player-dedup`: 同一人物としてまとめた: p_a340ed19e9f2 → p_05410e90b5ac (権貞琳)
 - `player-dedup`: 同一人物としてまとめた: p_a35798e7008d → p_56966b8b0d6e (藤山 大耀)
 - `player-dedup`: 同一人物としてまとめた: p_a35887e72e5a → p_4aca4a2a7e78 (西澤 梓)
@@ -32478,6 +32678,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_a43033b5c94a → p_ba83834e8a4c (本田 夢麗)
 - `player-dedup`: 同一人物としてまとめた: p_a445ccba5a5a → p_42d7483aee6e (岡嵜 マイヤ)
 - `player-dedup`: 同一人物としてまとめた: p_a454af563f9d → p_e7a6500df195 (平野 怜)
+- `player-dedup`: 同一人物としてまとめた: p_a45d3b2f5ad1 → p_353678be2515 (永山藍生)
 - `player-dedup`: 同一人物としてまとめた: p_a46a6ffc003b → p_3e53b7fe9ebc (牧野 光星)
 - `player-dedup`: 同一人物としてまとめた: p_a473c61ad8e5 → p_45b0ef4f276e (松本颯汰)
 - `player-dedup`: 同一人物としてまとめた: p_a477c10cbc4b → p_22b01cf1286b (有森可琳)
@@ -32486,11 +32687,13 @@
 - `player-dedup`: 同一人物としてまとめた: p_a502f5b9cc31 → p_192c959e1301 (小山内祐太)
 - `player-dedup`: 同一人物としてまとめた: p_a51d16950932 → p_0016dfbe95c3 (工藤 妙奈)
 - `player-dedup`: 同一人物としてまとめた: p_a5595f70120d → p_d63a8b21eff6 (古澤 築)
+- `player-dedup`: 同一人物としてまとめた: p_a57600258384 → p_581c8f3b78fe (末次 史弥)
 - `player-dedup`: 同一人物としてまとめた: p_a57d3a2dbb91 → p_04e0cfc57902 (中橋 隆慶)
 - `player-dedup`: 同一人物としてまとめた: p_a5ed1b6f83ba → p_11d9203c0ed9 (伊東 海太)
 - `player-dedup`: 同一人物としてまとめた: p_a65019ffb9ec → p_ab5791567b21 (松岡龍也)
 - `player-dedup`: 同一人物としてまとめた: p_a66328a5040f → p_6446ce6fa8cb (岡崎 錬)
 - `player-dedup`: 同一人物としてまとめた: p_a67b43cb564f → p_cf98ce55c7f2 (村田 幸大郎)
+- `player-dedup`: 同一人物としてまとめた: p_a6a8e101b92f → p_fe0e73229eee (寺田 慶史)
 - `player-dedup`: 同一人物としてまとめた: p_a6ae7e1dce8f → p_c2f06c142ead (髙田 圭一郎)
 - `player-dedup`: 同一人物としてまとめた: p_a6ff7da3dfe8 → p_9f9098704518 (斎藤 隼人)
 - `player-dedup`: 同一人物としてまとめた: p_a714d0740d60 → p_dac3d90334ea (平井悠登)
@@ -32549,6 +32752,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_ad542b80ef24 → p_020bfb761e0e (三宅 結菜)
 - `player-dedup`: 同一人物としてまとめた: p_ad6ee8605296 → p_094edaceed4a (髙妻 諒)
 - `player-dedup`: 同一人物としてまとめた: p_ad91467692bd → p_16fed32be9c4 (黒島 京花)
+- `player-dedup`: 同一人物としてまとめた: p_ad9ea1d88692 → p_31815f87eba2 (福崎凛々)
 - `player-dedup`: 同一人物としてまとめた: p_adb511dd6d79 → p_59af0dc907e1 (髙橋 太陽)
 - `player-dedup`: 同一人物としてまとめた: p_adc21d3d850e → p_a28a8211eb97 (関柚花)
 - `player-dedup`: 同一人物としてまとめた: p_adf14392b4c6 → p_42d96fae752e (酒井 遼也)
@@ -32560,6 +32764,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_ae89884f7a79 → p_a1637a849fe5 (石川 大翔)
 - `player-dedup`: 同一人物としてまとめた: p_aebcc83fab6e → p_0e0f98573755 (山口 紗季)
 - `player-dedup`: 同一人物としてまとめた: p_aec3ba47be40 → p_51d7f2182a99 (石田 康輝)
+- `player-dedup`: 同一人物としてまとめた: p_af0d496d5d9c → p_b6e8e5662d96 (下村丈治)
 - `player-dedup`: 同一人物としてまとめた: p_af140accb05b → p_5dbbf3dd2431 (毎熊慶治)
 - `player-dedup`: 同一人物としてまとめた: p_af42dc592abe → p_1fea4c4fb7d8 (森下雅頌)
 - `player-dedup`: 同一人物としてまとめた: p_af8a505d0f34 → p_6018094cd0c0 (沖田 雫)
@@ -32567,6 +32772,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_afba03852442 → p_42980d645b33 (高橋 桜月)
 - `player-dedup`: 同一人物としてまとめた: p_b002bdc64edb → p_45dca629f80f (奥田 七菜)
 - `player-dedup`: 同一人物としてまとめた: p_b02a1983b9e9 → p_7b5440becd54 (杉山 竜太郎)
+- `player-dedup`: 同一人物としてまとめた: p_b037808fb32f → p_70c34f6edb7f (滝深 心望)
 - `player-dedup`: 同一人物としてまとめた: p_b0657986833b → p_8f8a23c848a5 (佐野 円梨)
 - `player-dedup`: 同一人物としてまとめた: p_b08507e7cfd0 → p_080f105d55bd (山邊 里奈)
 - `player-dedup`: 同一人物としてまとめた: p_b09147192df7 → p_597f444f2100 (井上 魁斗)
@@ -32610,7 +32816,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_b6c1ea219c4e → p_3df3f93c0e6f (和田凱斗)
 - `player-dedup`: 同一人物としてまとめた: p_b6c6a80b952b → p_1bad73dc7167 (エズデンシちなさ)
 - `player-dedup`: 同一人物としてまとめた: p_b6dfe6efac61 → p_d628da0d93c6 (林 あいこ)
-- `player-dedup`: 同一人物としてまとめた: p_b6e8e5662d96 → p_af0d496d5d9c (下村 丈治)
 - `player-dedup`: 同一人物としてまとめた: p_b72a7444c72d → p_bd581c61ecea (真庭 光花)
 - `player-dedup`: 同一人物としてまとめた: p_b75452de7157 → p_7ac4670b5c9f (室坂彩葉)
 - `player-dedup`: 同一人物としてまとめた: p_b76d0ff46981 → p_a56d74fabdfd (水尻 大貴)
@@ -32642,6 +32847,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_bb9c76d76ce6 → p_d3c85a77b08f (久我 健心)
 - `player-dedup`: 同一人物としてまとめた: p_bbc13992eded → p_dfed41944edf (川嵜晃生)
 - `player-dedup`: 同一人物としてまとめた: p_bbd4e425caae → p_47234b9ed48b (真庭 咲希)
+- `player-dedup`: 同一人物としてまとめた: p_bbf2bad06bd6 → p_f4b2a27442c8 (小杉 理央奈)
 - `player-dedup`: 同一人物としてまとめた: p_bbf32462f821 → p_f17a426590bb (畑凪咲)
 - `player-dedup`: 同一人物としてまとめた: p_bc0545b8b73d → p_4770c9def8f1 (加藤勇翔)
 - `player-dedup`: 同一人物としてまとめた: p_bc3c9ae6172e → p_237bdb0e8032 (大西 菜生)
@@ -32652,6 +32858,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_bcfb3c6fa6bb → p_5f2c946bbef3 (廣木 直翔)
 - `player-dedup`: 同一人物としてまとめた: p_bcfff43d17cb → p_d84e0b785652 (吉村克徳)
 - `player-dedup`: 同一人物としてまとめた: p_bd6710dc4c04 → p_2e8fa54afd4c (須江 唯加)
+- `player-dedup`: 同一人物としてまとめた: p_bd912bb85cae → p_a6e74f960116 (楠本 心海)
 - `player-dedup`: 同一人物としてまとめた: p_bd9fd61ab3f6 → p_606f11804dfe (桐生 慎太郎)
 - `player-dedup`: 同一人物としてまとめた: p_bdccad3f3015 → p_54437e67b877 (柴﨑 香凛)
 - `player-dedup`: 同一人物としてまとめた: p_bdf175816286 → p_2ac68e1e8f7a (圓角有希)
@@ -32672,7 +32879,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_c014f613b819 → p_edce42b584d1 (高倉 瑠伊)
 - `player-dedup`: 同一人物としてまとめた: p_c0335436b0e7 → p_72f310d8db94 (長田美紀)
 - `player-dedup`: 同一人物としてまとめた: p_c047442d03e3 → p_fb0d11a190f3 (中川 陽向)
-- `player-dedup`: 同一人物としてまとめた: p_c058832dbbec → p_c94561e497ec (下園 航太)
 - `player-dedup`: 同一人物としてまとめた: p_c09d3d3e772b → p_30687829b4d4 (藤安真凛)
 - `player-dedup`: 同一人物としてまとめた: p_c09e12266f96 → p_4d27091a71d9 (町屋 朱理)
 - `player-dedup`: 同一人物としてまとめた: p_c0bff52caa92 → p_307c49914ca4 (森崎公也)
@@ -32698,7 +32904,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_c3132aea6f22 → p_93038ed06df8 (岩切 美空)
 - `player-dedup`: 同一人物としてまとめた: p_c31fe1245b25 → p_382cdf0fda9e (西村 優菜)
 - `player-dedup`: 同一人物としてまとめた: p_c3455a4e1f66 → p_43b18ddb342d (中谷桜里奈)
-- `player-dedup`: 同一人物としてまとめた: p_c35124b4cf64 → p_1b8e0394d5a5 (守山 真央)
+- `player-dedup`: 同一人物としてまとめた: p_c35124b4cf64 → p_819825802723 (守山 真央)
 - `player-dedup`: 同一人物としてまとめた: p_c39d9884d5ef → p_b46d0d7494f3 (山本大勢)
 - `player-dedup`: 同一人物としてまとめた: p_c3ea0d79d724 → p_16511adaac16 (高木 駿)
 - `player-dedup`: 同一人物としてまとめた: p_c3ed8a076780 → p_9aa48c696a56 (小野 航暉)
@@ -32712,6 +32918,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_c5451b758dd3 → p_82b6fb544fd0 (佐々木 花虹)
 - `player-dedup`: 同一人物としてまとめた: p_c553f9ffde06 → p_1a89e616e08e (森山亜衣)
 - `player-dedup`: 同一人物としてまとめた: p_c57cc5baea77 → p_b985391a9e17 (黒木 夢)
+- `player-dedup`: 同一人物としてまとめた: p_c5ed7b3d5167 → p_924e2e50ec86 (高里 由貴子)
 - `player-dedup`: 同一人物としてまとめた: p_c62ffa3f5e37 → p_b0ece714edb2 (三本木実桜)
 - `player-dedup`: 同一人物としてまとめた: p_c6411c65905d → p_df93d356d0e3 (末廣 優花)
 - `player-dedup`: 同一人物としてまとめた: p_c6a322e6ba7a → p_0744c25bdc33 (岡崎 心星)
@@ -32720,6 +32927,10 @@
 - `player-dedup`: 同一人物としてまとめた: p_c71f28b9b9bb → p_e6eca81e59cf (多良間伸平)
 - `player-dedup`: 同一人物としてまとめた: p_c72b600327dc → p_4a2f66287cd0 (伊澤丈一郎)
 - `player-dedup`: 同一人物としてまとめた: p_c78bf3719c99 → p_a371288230bd (渡 龍一)
+- `player-dedup`: 同一人物としてまとめた: p_c7d0115eadac → p_d5df3530cdce (村松 陸)
+- `player-dedup`: 同一人物としてまとめた: p_c7fc6934360c → p_ee235e5e1bc1 (山根 ミオナ)
+- `player-dedup`: 同一人物としてまとめた: p_c81951b92ba6 → p_988f769218d9 (德安 春奈)
+- `player-dedup`: 同一人物としてまとめた: p_c8298e46218b → p_428fd9fe5c1e (廣吉 優梨菜)
 - `player-dedup`: 同一人物としてまとめた: p_c82bbb7a78e0 → p_c306731ccd86 (岡田 樹花)
 - `player-dedup`: 同一人物としてまとめた: p_c88afa5c067a → p_23e76ab205d2 (坂本すみれ)
 - `player-dedup`: 同一人物としてまとめた: p_c8e0c1937ba8 → p_869382d330b5 (川野 結奈)
@@ -32796,6 +33007,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_d287cb0a19de → p_024ee46e3b66 (溝部 渉)
 - `player-dedup`: 同一人物としてまとめた: p_d30df4547e05 → p_e95587bfa3c6 (日比野 邑香)
 - `player-dedup`: 同一人物としてまとめた: p_d325fc2225aa → p_a72afb416855 (長谷川 貴優)
+- `player-dedup`: 同一人物としてまとめた: p_d332b7dd9bd3 → p_69cc4b0a6ec4 (仲村 力彪)
 - `player-dedup`: 同一人物としてまとめた: p_d35238408b9b → p_4750571d30f7 (鈴木 柊里)
 - `player-dedup`: 同一人物としてまとめた: p_d3681504602d → p_df4d3a1a0929 (笠原 瑛)
 - `player-dedup`: 同一人物としてまとめた: p_d376f1ef7f99 → p_473b8ab29cf6 (遠藤実千友)
@@ -32815,6 +33027,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_d587a3229398 → p_0f10baad5176 (片山 剛)
 - `player-dedup`: 同一人物としてまとめた: p_d58db4c89c1c → p_79b4e283eb89 (藤原 れあ)
 - `player-dedup`: 同一人物としてまとめた: p_d59f3bb83f58 → p_101b1fa6bb59 (佐藤巡)
+- `player-dedup`: 同一人物としてまとめた: p_d5aa52332559 → p_408ba23749a9 (村山 都愛)
 - `player-dedup`: 同一人物としてまとめた: p_d5dd3740bfe8 → p_382cdf0fda9e (西村 優菜)
 - `player-dedup`: 同一人物としてまとめた: p_d5f0a2c278f3 → p_9f8c3ad75ba3 (田村 萌来美)
 - `player-dedup`: 同一人物としてまとめた: p_d5f90805d44e → p_b5475602f21e (髙橋美琴)
@@ -32838,6 +33051,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_d864b32cffe1 → p_441369849e68 (大田 紗羅)
 - `player-dedup`: 同一人物としてまとめた: p_d938b2965563 → p_e79b9578e995 (小林 飛羽)
 - `player-dedup`: 同一人物としてまとめた: p_d95bdce76785 → p_cb282cb10ede (滝田 詠夢)
+- `player-dedup`: 同一人物としてまとめた: p_d961bc4efe79 → p_a1c8c9ce2d32 (濱渦 一輝)
 - `player-dedup`: 同一人物としてまとめた: p_d96ddf7ee804 → p_be556c331f8e (山田泰誠)
 - `player-dedup`: 同一人物としてまとめた: p_d9a2fb64678d → p_b0a0aa87dd7f (中西 風香)
 - `player-dedup`: 同一人物としてまとめた: p_da09b69a32c1 → p_82d53d03ac48 (福田 孔思)
@@ -32847,6 +33061,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_daa54aabca48 → p_dc3eb12e2e16 (関野 来希)
 - `player-dedup`: 同一人物としてまとめた: p_dab3c1f5dc85 → p_4a4647f971ac (河内 勝行)
 - `player-dedup`: 同一人物としてまとめた: p_db0aadb3259a → p_e1e29c4454af (久保田淑乃)
+- `player-dedup`: 同一人物としてまとめた: p_db81a542cf0d → p_30a8b7fe1f46 (矢谷 彩華)
 - `player-dedup`: 同一人物としてまとめた: p_db8dd61ad389 → p_147fed75f7b3 (福留岬)
 - `player-dedup`: 同一人物としてまとめた: p_dbb7bb464828 → p_7bdcc086c5a5 (加藤颯真)
 - `player-dedup`: 同一人物としてまとめた: p_dbc3e35e8afd → p_95401cbbc359 (岡田 大樹)
@@ -32966,7 +33181,6 @@
 - `player-dedup`: 同一人物としてまとめた: p_ea8beaa684e7 → p_eded6c0123b2 (奥 龍之介)
 - `player-dedup`: 同一人物としてまとめた: p_eac58bbe71b1 → p_f08d57deef48 (春名 彩羽)
 - `player-dedup`: 同一人物としてまとめた: p_eacec6819686 → p_a83ff99dcd16 (木村俊之介)
-- `player-dedup`: 同一人物としてまとめた: p_eae873f6d1cb → p_0876bacd0e2e (入口 裕大)
 - `player-dedup`: 同一人物としてまとめた: p_eaf076987d8a → p_2d746a97e0a3 (岡田 拓人)
 - `player-dedup`: 同一人物としてまとめた: p_eb5b5199c155 → p_f5488cafface (松浦 佑斎)
 - `player-dedup`: 同一人物としてまとめた: p_eb83f5da4c86 → p_66990e6d8b68 (久﨑 成)
@@ -32995,6 +33209,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_ef47edc60d4b → p_2ff33f3dda35 (横山 愛華)
 - `player-dedup`: 同一人物としてまとめた: p_ef766e02993d → p_d9022097c801 (竹田 弘登)
 - `player-dedup`: 同一人物としてまとめた: p_ef8444502c53 → p_4366dabb0a64 (矢島葵)
+- `player-dedup`: 同一人物としてまとめた: p_ef976bd83cb4 → p_92e875e172cf (山本 彩葉)
 - `player-dedup`: 同一人物としてまとめた: p_efa9f283a095 → p_a6cd6ee7fa17 (佐々木 史奈)
 - `player-dedup`: 同一人物としてまとめた: p_efdf80d500e0 → p_ad6a648cfe6f (竹川加寿斗)
 - `player-dedup`: 同一人物としてまとめた: p_f03a35b47492 → p_5499997b82a1 (樽本桜)
@@ -33006,6 +33221,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_f0edef0ec6bf → p_57cc9a24c4c4 (髙田 嘩琳)
 - `player-dedup`: 同一人物としてまとめた: p_f10cf85f3468 → p_6eb4cdd11423 (高田英太郎)
 - `player-dedup`: 同一人物としてまとめた: p_f13474d0e81c → p_0cdd75758a50 (髙岡 龍)
+- `player-dedup`: 同一人物としてまとめた: p_f1678a28dd98 → p_1672e75c0ad7 (石原 沙季)
 - `player-dedup`: 同一人物としてまとめた: p_f17d4b40d5a8 → p_ee1d71560492 (淺井 勇志)
 - `player-dedup`: 同一人物としてまとめた: p_f18175a7abc6 → p_dab6cf2f6a4c (峰澤 碩志)
 - `player-dedup`: 同一人物としてまとめた: p_f1872a973f06 → p_1bdfdba18316 (戸髙 玲奈)
@@ -33057,6 +33273,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_f9026f92dc9d → p_52bde0914c4b (寺岡鈴音)
 - `player-dedup`: 同一人物としてまとめた: p_f939417faab2 → p_dd126ea8f1be (江川みなみ)
 - `player-dedup`: 同一人物としてまとめた: p_f94075b88fe6 → p_7504bcec94e6 (青山 日向子)
+- `player-dedup`: 同一人物としてまとめた: p_f956955034b1 → p_676ea2696d5a (丸尾 海七)
 - `player-dedup`: 同一人物としてまとめた: p_f971438067e0 → p_c74642b46a6d (佐々木 俊輔)
 - `player-dedup`: 同一人物としてまとめた: p_f987f0358f75 → p_9d650e2aa750 (西片 太一)
 - `player-dedup`: 同一人物としてまとめた: p_f993803d6998 → p_307c49914ca4 (森崎公也)
@@ -33068,6 +33285,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_fa017349426e → p_0e67c25b081d (真鍋 和馬)
 - `player-dedup`: 同一人物としてまとめた: p_fa1016eec31a → p_a708c3ca1524 (墨谷そら)
 - `player-dedup`: 同一人物としてまとめた: p_fa1a91b13abd → p_93e6067d0bda (矢内凜)
+- `player-dedup`: 同一人物としてまとめた: p_fa5e5833e2c7 → p_c0b22e33f78b (山田 萌結)
 - `player-dedup`: 同一人物としてまとめた: p_fa617a367bc6 → p_2a033915f792 (川合 玲那)
 - `player-dedup`: 同一人物としてまとめた: p_fa6693f89f13 → p_976c23097614 (宇佐見涼)
 - `player-dedup`: 同一人物としてまとめた: p_fa7b3c481dfc → p_3aa7d572e2d5 (山下莉奈)
@@ -33088,6 +33306,7 @@
 - `player-dedup`: 同一人物としてまとめた: p_fdd71a74705f → p_58a36aa54ac7 (水野 恵介)
 - `player-dedup`: 同一人物としてまとめた: p_fe47dd4c8132 → p_6a3765da2981 (垣 優菜)
 - `player-dedup`: 同一人物としてまとめた: p_fe9ace6b1fbf → p_cb282cb10ede (滝田 詠夢)
+- `player-dedup`: 同一人物としてまとめた: p_fec3b2493654 → p_04785ae5d86f (市丸 貴翔)
 - `player-dedup`: 同一人物としてまとめた: p_fedca5a48795 → p_a8b618072719 (光部 集)
 - `player-dedup`: 同一人物としてまとめた: p_feddc152ec6e → p_110e664c77c9 (清本 貴秀)
 - `player-dedup`: 同一人物としてまとめた: p_fee6e1b74201 → p_b0f0fb422663 (梅本 りさ)
