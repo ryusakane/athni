@@ -1,0 +1,148 @@
+{
+ "slug": "rpi",
+ "athletics_url": "https://rpiathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://rpiathletics.com/sports/golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/rpigolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://rpiathletics.com/sports/golf/roster",
+   "roster_source_url": "https://rpiathletics.com/sports/golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Robert Chuang",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Cary, NC",
+     "country": "US",
+     "previous_school": "Hsinchu International School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Matt Hurchalla",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Wallingford, PA",
+     "country": "US",
+     "previous_school": "Archbishop Carroll",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Pat Kiernan",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "North Easton, MA",
+     "country": "US",
+     "previous_school": "Xaverian Brothers",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Andrew Peterson",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Pepperell, MA",
+     "country": "US",
+     "previous_school": "North Middlesex Regional",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Tom Si",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Millburn, NJ",
+     "country": "US",
+     "previous_school": "Millburn",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sujaan Singh",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Ashburn, VA",
+     "country": "US",
+     "previous_school": "Independence",
+     "class_raw": "So."
+    },
+    {
+     "name": "Nick Ventura",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Glenview, IL.",
+     "country": "US",
+     "previous_school": "Glenbrook South",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Zydon Yuan",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Sierra Canyon",
+     "country": null,
+     "previous_school": "Chatsworth, CA",
+     "class_raw": "So."
+    },
+    {
+     "name": "Tristan Zhang",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Toronto, Ontario",
+     "country": "CA",
+     "previous_school": "Phoenix",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Matt McGarvey",
+     "title": "Head Coach",
+     "email": "golf@rpi.edu",
+     "phone": "518-276-6685",
+     "source_url": "https://rpiathletics.com/sports/golf/roster",
+     "field_sources": {
+      "email": "https://rpiathletics.com/staff-directory",
+      "phone": "https://rpiathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Matt Clarke",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://rpiathletics.com/sports/golf/roster"
+    },
+    {
+     "name": "Jacob Lindsay",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://rpiathletics.com/sports/golf/roster"
+    }
+   ],
+   "coaches_url": "https://rpiathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://rpiathletics.com/",
+ "requests": [
+  {
+   "url": "https://rpiathletics.com/sports/golf",
+   "status": 200
+  },
+  {
+   "url": "https://rpiathletics.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://rpiathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

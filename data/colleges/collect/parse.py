@@ -122,6 +122,8 @@ def _txt(el, sel):
 
 
 def parse_sidearm(text, gender):
+    if "sidearm-roster-player" not in text:
+        return None  # skip building the soup (slow on big pages)
     soup = BeautifulSoup(text, "lxml")
     items = soup.select("li.sidearm-roster-player")
     if not items:
@@ -146,7 +148,9 @@ def parse_sidearm(text, gender):
             coaches.append({"name": name, "title": title, "email": email, "phone": phone})
     season = None
     sel = soup.select_one("#ddl_past_rosters option[selected], select option[selected]")
-    m = re.search(r"(20\d\d)[-–](\d\d)", clean(sel.get_text()) if sel else "") or re.search(r"(20\d\d)[-–](\d\d)\s+[^<]{0,40}Roster", text)
+    # "2026-27" or "2026-2027" (the old pattern read the latter as "2026-20")
+    m = re.search(r"(20\d\d)[-–](?:20)?(\d\d)(?!\d)", clean(sel.get_text()) if sel else "") or \
+        re.search(r"(20\d\d)[-–](?:20)?(\d\d)\s+[^<]{0,40}Roster", text)
     if m:
         season = f"{m.group(1)}-{m.group(2)}"
     return {"season": season, "players": players, "coaches": coaches, "parser": "sidearm"}
@@ -229,6 +233,18 @@ def parse_cards(text, gender):
     return {"season": None, "players": players, "coaches": [], "parser": "cards"}
 
 
+def by_gender(players, text, gender):
+    """Some schools list men and women on one golf roster page; Sidearm's JSON-LD marks each person's
+    gender ("M"/"F"). When both appear, keep only this team's players."""
+    marks = {}
+    for m in re.finditer(r'"@type":"Person"[^{}]*?(?:\{[^{}]*\}[^{}]*?)?"name":"([^"]+)","gender":"([MF])"', text):
+        marks[re.sub(r"[^a-z]", "", m.group(1).lower())] = m.group(2)
+    if len(set(marks.values())) < 2:
+        return players
+    want = "F" if gender == "female" else "M"
+    return [p for p in players if marks.get(re.sub(r"[^a-z]", "", p["name"].lower()), want) == want]
+
+
 def parse_roster(text, gender, season=None):
     """season ("2016-17") keeps a WMT page to that season's roster instead of the newest one."""
     found = []
@@ -238,6 +254,9 @@ def parse_roster(text, gender, season=None):
         except Exception as e:  # keep going with the next parser
             r = None
         if r and r["players"]:
+            r["players"] = by_gender(r["players"], text, gender)
+            if not r["players"]:
+                continue
             if not r["coaches"]:
                 # players from cards, coaches from a staff table on the same page
                 r["coaches"] = next((x["coaches"] for x in found if x["coaches"]), [])
@@ -262,6 +281,10 @@ def parse_staff_directory(text, gender):
             cells = tr.find_all(["td", "th"])
             texts = [clean(c.get_text(" ", strip=True)) or "" for c in cells]
             mail = next((a["href"][7:].split("?")[0].strip() for a in tr.select('a[href^="mailto:"]')), None)
+            if not mail:
+                # Sidearm writes the shown address with a small script (firstHalf + "@" + secondHalf)
+                m = re.search(r'firstHalf\s*=\s*"([^"@\s]+)"[^<]*?secondHalf\s*=\s*"([^"@\s]+)"', str(tr))
+                mail = f"{m.group(1)}@{m.group(2)}" if m else None
             if (len(cells) == 1 or tr.get("class") and any("category" in c or "header" in c for c in tr.get("class"))) and not mail:
                 section = texts[0] if texts else None
                 continue

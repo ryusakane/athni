@@ -1,0 +1,212 @@
+{
+ "slug": "point-park",
+ "athletics_url": "https://pointparksports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://pointparksports.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/pointparkgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://pointparksports.com/sports/mgolf/roster",
+   "roster_source_url": "https://pointparksports.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Elie Ben Natan",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Paris, France",
+     "country": "FR",
+     "previous_school": "Diagonale",
+     "class_raw": "So."
+    },
+    {
+     "name": "Jack Dickinson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Blackpool, England",
+     "country": "GB",
+     "previous_school": "Bluefield State University",
+     "class_raw": "So."
+    },
+    {
+     "name": "Joe Duttine",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Pittsburgh, Pa.",
+     "country": "US",
+     "previous_school": "CCAC",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Cameron Huff",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Newton Falls, Ohio",
+     "country": "US",
+     "previous_school": "Newton Falls",
+     "class_raw": "So."
+    },
+    {
+     "name": "Dharit Iemkanitchat",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Nonthaburi, Thailand",
+     "country": "TH",
+     "previous_school": "Eastern Arizona",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Kaiden Kohler",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bristolville, Ohio",
+     "country": "US",
+     "previous_school": "Bristol",
+     "class_raw": "So."
+    },
+    {
+     "name": "Tegan Rucks",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Fairview, Pa.",
+     "country": "US",
+     "previous_school": "Fairview High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Joshua Topper",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bedford, Pa.",
+     "country": "US",
+     "previous_school": "Bedford",
+     "class_raw": "So."
+    },
+    {
+     "name": "Alex Zinz",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Franklin, Pa.",
+     "country": "US",
+     "previous_school": "Rocky Grove",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tom Pakulski",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://pointparksports.com/sports/mgolf/roster"
+    },
+    {
+     "name": "Hayden Plewe",
+     "title": "Assistant Men's and Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://pointparksports.com/sports/mgolf/roster"
+    }
+   ],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://pointparksports.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/pointparkgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://pointparksports.com/sports/wgolf/roster",
+   "roster_source_url": "https://pointparksports.com/sports/wgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Sophia Barkoot",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Ruby Molloy",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Manchester, United Kingdom",
+     "country": "GB",
+     "previous_school": "Garrett College",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Gabi Wait",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Oxford, Mich.",
+     "country": "US",
+     "previous_school": "Oxford",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tom Pakulski",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "tom.pakulski@pointpark.edu",
+     "phone": null,
+     "source_url": "https://pointparksports.com/sports/wgolf/roster",
+     "field_sources": {
+      "email": "https://pointparksports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Hayden Plewe",
+     "title": "Assistant Men's and Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://pointparksports.com/sports/wgolf/roster"
+    }
+   ],
+   "coaches_url": "https://pointparksports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://pointparksports.com/",
+ "requests": [
+  {
+   "url": "https://pointparksports.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://pointparksports.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://pointparksports.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://pointparksports.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://pointparksports.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://pointparksports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

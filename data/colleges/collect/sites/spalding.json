@@ -1,0 +1,204 @@
+{
+ "slug": "spalding",
+ "athletics_url": "https://spaldingathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://spaldingathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://spaldingathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://spaldingathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Ashton Barton",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Happy Valley, Ore.",
+     "country": "US",
+     "previous_school": "Nelson",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ashton Bass",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "New Albany, Ind.",
+     "country": "US",
+     "previous_school": "Floyd Central",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Cole Bricking",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Alexandria, Ky.",
+     "country": "US",
+     "previous_school": "Bishop Brossart",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jaiden Carillo",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Santa Fe, Nm.",
+     "country": "US",
+     "previous_school": "Santa Fe",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jontae Johnson",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Owensboro, Ky.",
+     "country": "US",
+     "previous_school": "Owensboro",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "JJ Morgan",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dayton, Ohio",
+     "country": "US",
+     "previous_school": "Northmont",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Ben Seidel",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "North Rhine-Westphalia, Germany",
+     "country": "DE",
+     "previous_school": "Landrat-Lucas",
+     "class_raw": "So."
+    },
+    {
+     "name": "Augustus Vega",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Springfield, Mo.",
+     "country": "US",
+     "previous_school": "Glendale",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff Nelson",
+     "title": "Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://spaldingathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://spaldingathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": "https://x.com/SpaldingMWGolf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://spaldingathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://spaldingathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Erin Eggar",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Brandenburg, Ky.",
+     "country": "US",
+     "previous_school": "Meade County",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Tatum Riddiough",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Franklin, Ohio.",
+     "country": "US",
+     "previous_school": "Franklin",
+     "class_raw": "So."
+    },
+    {
+     "name": "Makenna Roush",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Maysville, Ky.",
+     "country": "US",
+     "previous_school": "Saint Patrick",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Emma Young",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Tell City, Ind.",
+     "country": "US",
+     "previous_school": "Castle",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Taylor Young",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Newburgh, Ind.",
+     "country": "US",
+     "previous_school": "Castle",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff Nelson",
+     "title": "Head Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://spaldingathletics.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://spaldingathletics.com/",
+ "requests": [
+  {
+   "url": "https://spaldingathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://spaldingathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://spaldingathletics.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://spaldingathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://spaldingathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://spaldingathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

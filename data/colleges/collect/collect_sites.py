@@ -5,7 +5,7 @@ For every school in schools.json: golf page URL, golf-team social accounts, curr
 (name, class year, hometown, previous school) and coaching staff (title, email, phone as published),
 plus the athletics staff directory to fill in emails/phones. Writes sites/<slug>.json.
 
-Run: python3 data/colleges/collect/collect_sites.py [slug ...]   (no args = all schools)
+Run: [ATHNI_DIVISION=d2] python3 data/colleges/collect/collect_sites.py [slug ...]   (no args = all schools of the division)
 Env: ATHNI_WORKERS (parallel hosts, default 8), ATHNI_HOST_DELAY (seconds between requests per host).
 """
 import concurrent.futures as cf
@@ -17,6 +17,7 @@ import sys
 from urllib.parse import urljoin, urlsplit
 
 import discover
+import division
 import fetch
 import parse
 
@@ -35,12 +36,13 @@ def get(url, log):
     return final, status, text
 
 
-def find_roster_url(golf_url, log):
+def find_roster_url(golf_url, log, gender):
     final, status, text = get(golf_url, log)
     if status != 200:
         return None
+    other = discover.MEN if gender == "female" else discover.WOMEN
     for l in discover.links(text, final):
-        if re.search(r"/roster/?$", l) and "golf" in l.lower():
+        if re.search(r"/roster/?$", l) and "golf" in l.lower() and not other.search(l):
             return l
     return None
 
@@ -67,10 +69,12 @@ def collect_program(home, gender, prog, log):
     roster_url = golf.rstrip("/") + "/roster"
     final, status, text = get(roster_url, log)
     if status != 200:
-        alt = find_roster_url(golf, log)
+        alt = find_roster_url(golf, log, gender)
         if alt and alt != roster_url:
             roster_url = alt
             final, status, text = get(roster_url, log)
+    if status == 200 and final and (discover.MEN if gender == "female" else discover.WOMEN).search(final):
+        status = None  # the team's roster address led to the other team's page
     if status == 200:
         r = parse.parse_roster(text, gender)
         if r:
@@ -115,8 +119,7 @@ def collect(school):
 
 
 def main():
-    with open(os.path.join(HERE, "schools.json"), encoding="utf-8") as fh:
-        schools = json.load(fh)
+    schools = division.schools()
     if len(sys.argv) > 1:
         schools = [s for s in schools if s["slug"] in sys.argv[1:]]
     with cf.ThreadPoolExecutor(int(os.environ.get("ATHNI_WORKERS", "8"))) as ex:

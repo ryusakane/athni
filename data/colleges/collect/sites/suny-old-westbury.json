@@ -1,0 +1,112 @@
+{
+ "slug": "suny-old-westbury",
+ "athletics_url": "https://oldwestburypanthers.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://www.oldwestburypanthers.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://www.oldwestburypanthers.com/sports/mens-golf/roster",
+   "roster_source_url": "https://www.oldwestburypanthers.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "James Ackermann",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Wantagh, N.Y.",
+     "country": "US",
+     "previous_school": "Wantagh",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Vikram Anand",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Jake Berenger",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Chris Chimbo",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "East Hampton, N.Y.",
+     "country": "US",
+     "previous_school": "East Hampton",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Louis Pizzileo",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Wantagh, NY",
+     "country": "US",
+     "previous_school": "IMG",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Marius Wassend",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Aamont, Norway",
+     "country": "NO",
+     "previous_school": "Buskerud Videregaaende Skole",
+     "class_raw": "So."
+    },
+    {
+     "name": "Bryan Yanes",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Oyster Bay, N.Y.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Open Position",
+     "title": "Head Coach",
+     "email": "walshle@oldwestbury.edu",
+     "phone": null,
+     "source_url": "https://www.oldwestburypanthers.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://www.oldwestburypanthers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.oldwestburypanthers.com/",
+ "requests": [
+  {
+   "url": "https://www.oldwestburypanthers.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.oldwestburypanthers.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.oldwestburypanthers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

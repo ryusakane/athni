@@ -1,0 +1,175 @@
+{
+ "slug": "north-central-mn",
+ "athletics_url": "https://ncurams.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://ncurams.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/ncumgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ncurams.com/sports/mens-golf/roster",
+   "roster_source_url": "https://ncurams.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Chauncey Bowens",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Dylan Degnan",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Deforest",
+     "country": null,
+     "previous_school": "Deforest Area HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Sterling Krick",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Tucker, Georgia",
+     "country": "US",
+     "previous_school": "Lakeside HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Jackson Springer",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Austin, TX",
+     "country": "US",
+     "previous_school": "Cedar Park HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ashton Stansfield",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Cloquet, MN",
+     "country": "US",
+     "previous_school": "Cloquet High School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Joe Stanton",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Inver Grove Heights, MN",
+     "country": "US",
+     "previous_school": "Simley High School",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Isaac Wright",
+     "title": "Head Coach",
+     "email": "ijwright@northcentral.edu",
+     "phone": "(715) 602-2746",
+     "source_url": "https://ncurams.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://ncurams.com/staff-directory",
+      "phone": "https://ncurams.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://ncurams.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://ncurams.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/ncu_wgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ncurams.com/sports/womens-golf/roster",
+   "roster_source_url": "https://ncurams.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Carissa Peterson",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Rs."
+    },
+    {
+     "name": "Kaitlyn Robin",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Rs."
+    },
+    {
+     "name": "Amaya Sanders",
+     "class_year": null,
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Rs."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Greg Curtis",
+     "title": "Head Coach",
+     "email": "gpcurtis@northcentral.edu",
+     "phone": null,
+     "source_url": "https://ncurams.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://ncurams.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://ncurams.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://ncurams.com/",
+ "requests": [
+  {
+   "url": "https://ncurams.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ncurams.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ncurams.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://ncurams.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ncurams.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ncurams.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

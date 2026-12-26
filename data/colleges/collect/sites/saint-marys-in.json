@@ -1,0 +1,151 @@
+{
+ "slug": "saint-marys-in",
+ "athletics_url": "https://saintmarys.edu/athletics",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "http://belles.saintmarys.edu/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/belles_golf",
+   "x_url": "https://x.com/BellesGolf",
+   "facebook_url": "https://www.facebook.com/GoBellesGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "http://belles.saintmarys.edu/sports/wgolf/roster",
+   "roster_source_url": "http://belles.saintmarys.edu/sports/wgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Stella Bernhardt",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Ada, Mich.",
+     "country": "US",
+     "previous_school": "Eastern",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Margaret Deimel",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Grand Rapids, Mich.",
+     "country": "US",
+     "previous_school": "Grand Rapids Catholic Central",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Colleen Hand",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Royal Oak, Mich.",
+     "country": "US",
+     "previous_school": "Marian",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Peyton Kauzlick",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Noblesville, Ind.",
+     "country": "US",
+     "previous_school": "Noblesville",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ella Notaro",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Crystal Lake, Ill.",
+     "country": "US",
+     "previous_school": "Marian Central Catholic",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Nina Notaro",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Crystal Lake, Ill.",
+     "country": "US",
+     "previous_school": "Marian Central Catholic",
+     "class_raw": "So."
+    },
+    {
+     "name": "Kate Plessinger",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Columbus, Ohio",
+     "country": "US",
+     "previous_school": "Upper Arlington",
+     "class_raw": "So."
+    },
+    {
+     "name": "Katharine Swain",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "South Bend, Ind.",
+     "country": "US",
+     "previous_school": "John Adams",
+     "class_raw": "So."
+    },
+    {
+     "name": "KJ Walters",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Kalamazoo, Mich.",
+     "country": "US",
+     "previous_school": "Hackett Catholic",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kristin Holt",
+     "title": "Head Golf Coach",
+     "email": "kholt@saintmarys.edu",
+     "phone": "(574) 284-4817",
+     "source_url": "http://belles.saintmarys.edu/sports/wgolf/roster",
+     "field_sources": {
+      "email": "https://belles.saintmarys.edu/staff-directory",
+      "phone": "https://belles.saintmarys.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Susan Holt",
+     "title": "Volunteer Assistant Coach",
+     "email": "sholt@saintmarys.edu",
+     "phone": null,
+     "source_url": "http://belles.saintmarys.edu/sports/wgolf/roster",
+     "field_sources": {
+      "email": "https://belles.saintmarys.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Tim Holt",
+     "title": "Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "http://belles.saintmarys.edu/sports/wgolf/roster"
+    }
+   ],
+   "coaches_url": "https://belles.saintmarys.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "http://belles.saintmarys.edu",
+ "requests": [
+  {
+   "url": "http://belles.saintmarys.edu/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "http://belles.saintmarys.edu/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://belles.saintmarys.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

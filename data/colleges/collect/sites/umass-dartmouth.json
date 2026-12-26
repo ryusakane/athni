@@ -1,0 +1,39 @@
+{
+ "slug": "umass-dartmouth",
+ "athletics_url": "https://corsairathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://corsairathletics.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://corsairathletics.com/",
+ "requests": [
+  {
+   "url": "https://corsairathletics.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://corsairathletics.com/sports/mgolf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://corsairathletics.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://corsairathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

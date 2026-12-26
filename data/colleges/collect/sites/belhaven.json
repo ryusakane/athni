@@ -1,0 +1,169 @@
+{
+ "slug": "belhaven",
+ "athletics_url": "https://blazers.belhaven.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://blazers.belhaven.edu/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/bublazersgolf",
+   "x_url": "https://x.com/BelhavenGolf_",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://blazers.belhaven.edu/sports/mgolf/roster",
+   "roster_source_url": "https://blazers.belhaven.edu/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Herman Amundsen",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Oslo, Norway",
+     "country": "NO",
+     "previous_school": "Stabekk Videregående Skole",
+     "class_raw": "FR"
+    },
+    {
+     "name": "Blake Broussard",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "New Orleans, La.",
+     "country": "US",
+     "previous_school": "Holy Cross School",
+     "class_raw": "SO"
+    },
+    {
+     "name": "Josiah Bunch",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "New Orleans, La.",
+     "country": "US",
+     "previous_school": "St. Augustine High School",
+     "class_raw": "FR"
+    },
+    {
+     "name": "Parker Church",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Covington, La.",
+     "country": "US",
+     "previous_school": "St. Paul's High School",
+     "class_raw": "FR"
+    },
+    {
+     "name": "Schaefer Doane",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Noblesville, Ind.",
+     "country": "US",
+     "previous_school": "Noblesville High School",
+     "class_raw": "JR"
+    },
+    {
+     "name": "Nolan Garcia",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Floresville, Texas",
+     "country": "US",
+     "previous_school": "Floresville High School",
+     "class_raw": "FR"
+    },
+    {
+     "name": "Drew Groscost",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Olive Branch, Miss.",
+     "country": "US",
+     "previous_school": "Lewisburg High School",
+     "class_raw": "JR"
+    },
+    {
+     "name": "Carter Hughes",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Lafayette, La.",
+     "country": "US",
+     "previous_school": "St. Thomas More High School",
+     "class_raw": "FR"
+    },
+    {
+     "name": "John McIntosh",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Bernice, La.",
+     "country": "US",
+     "previous_school": "Union Christian Academy",
+     "class_raw": "JR"
+    },
+    {
+     "name": "Chris Pentecost",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bulverde, Texas",
+     "country": "US",
+     "previous_school": "Smithson Valley High School",
+     "class_raw": "SR"
+    },
+    {
+     "name": "Jordyn Raymond",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Downers Grove, Ill.",
+     "country": "US",
+     "previous_school": "Downers Grove North High School",
+     "class_raw": "SR"
+    },
+    {
+     "name": "Levi Turner",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Pleasanton, Texas",
+     "country": "US",
+     "previous_school": "Pleasanton High School",
+     "class_raw": "JR"
+    },
+    {
+     "name": "Whitt Welch",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Union, Miss.",
+     "country": "US",
+     "previous_school": "Leake Academy",
+     "class_raw": "JR"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Joseph Dendy",
+     "title": "Head Men's Golf Coach",
+     "email": "jdendy@belhaven.edu",
+     "phone": null,
+     "source_url": "https://blazers.belhaven.edu/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://blazers.belhaven.edu/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://blazers.belhaven.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://blazers.belhaven.edu/",
+ "requests": [
+  {
+   "url": "https://blazers.belhaven.edu/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://blazers.belhaven.edu/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://blazers.belhaven.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

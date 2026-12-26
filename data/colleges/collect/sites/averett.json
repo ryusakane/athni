@@ -1,0 +1,140 @@
+{
+ "slug": "averett",
+ "athletics_url": "https://averettcougars.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://averettcougars.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/augolfteam",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://averettcougars.com/sports/mens-golf/roster",
+   "roster_source_url": "https://averettcougars.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Benjamin Afzelius",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Gothenburg, Sweden",
+     "country": "SE",
+     "previous_school": "Katrinelundsgymnasiet",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Lucas Milliken",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Portland, Maine",
+     "country": "US",
+     "previous_school": "Ursinus College",
+     "class_raw": "So."
+    },
+    {
+     "name": "Nicolas Santoso",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Jakarta, Indonesia",
+     "country": "ID",
+     "previous_school": "Heritage Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Carter St. Clair",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Riner, Va.",
+     "country": "US",
+     "previous_school": "Auburn High School",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeremy Gamba",
+     "title": "Director of Golf",
+     "email": "jgamba@averett.edu",
+     "phone": "434-791-7208",
+     "source_url": "https://averettcougars.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://averettcougars.com/staff-directory",
+      "phone": "https://averettcougars.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://averettcougars.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://averettcougars.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/au_womensgolf_team",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://averettcougars.com/sports/womens-golf/roster",
+   "roster_source_url": "https://averettcougars.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Meredith Pegram",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Reidsville, N.C.",
+     "country": "US",
+     "previous_school": "Rockingham County High School",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeremy Gamba",
+     "title": "Director of Golf",
+     "email": "jgamba@averett.edu",
+     "phone": "434-791-7208",
+     "source_url": "https://averettcougars.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://averettcougars.com/staff-directory",
+      "phone": "https://averettcougars.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://averettcougars.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://averettcougars.com/",
+ "requests": [
+  {
+   "url": "https://averettcougars.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://averettcougars.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://averettcougars.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://averettcougars.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://averettcougars.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://averettcougars.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

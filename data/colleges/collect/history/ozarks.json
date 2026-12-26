@@ -1,0 +1,375 @@
+{
+ "slug": "ozarks",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://uofoathletics.com/sports/mens-golf",
+   "seasons": {
+    "2025-26": {
+     "url": "https://uofoathletics.com/sports/mens-golf/roster/2025-26",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Matthew Friemel",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Subiaco, Arkansas",
+       "country": "US",
+       "previous_school": "Subiaco Academy",
+       "class_raw": null,
+       "major": "Media Studies",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/matthew-friemel/4889"
+      },
+      {
+       "name": "Nathan Briggs",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Fort Worth , Texas",
+       "country": "US",
+       "previous_school": "Burleson Centennial HS",
+       "class_raw": null,
+       "major": "Business Management",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/nathan-briggs/4886"
+      },
+      {
+       "name": "Colby Feezell",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Charlotte, North Carolina",
+       "country": "US",
+       "previous_school": null,
+       "class_raw": null,
+       "major": "Communications",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/colby-feezell/4888"
+      },
+      {
+       "name": "Matteo Grassi",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "St. Louis, Missouri",
+       "country": "US",
+       "previous_school": null,
+       "class_raw": null,
+       "major": "Health Science",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/matteo-grassi/4890"
+      }
+     ],
+     "coaches": []
+    }
+   }
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://uofoathletics.com/sports/womens-golf",
+   "seasons": {
+    "2025-26": {
+     "url": "https://uofoathletics.com/sports/womens-golf/roster/2025-26",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Estefanía Bautisa Lopez",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Managua, Nicaragua",
+       "country": "NI",
+       "previous_school": "Teresiano School",
+       "class_raw": null,
+       "major": "Media Studies & Political Science Major",
+       "profile_url": null
+      },
+      {
+       "name": "Destinee Hampton",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Oark, Ark.",
+       "country": "US",
+       "previous_school": "Oark HS",
+       "class_raw": null,
+       "major": "Communication Studies",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/destinee-hampton/4873"
+      },
+      {
+       "name": "Jalissa Hollingsworth",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Freeport, Bahamas",
+       "country": "BS",
+       "previous_school": null,
+       "class_raw": null,
+       "major": "Communication & Management Studies",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/jalissa-hollingsworth/4872"
+      },
+      {
+       "name": "Starnie Leas",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Springdale, Arkansas",
+       "country": "US",
+       "previous_school": "Springdale HS",
+       "class_raw": null,
+       "profile_url": "https://uofoathletics.com/sports/general/roster/starnie-leas/4891"
+      },
+      {
+       "name": "Kinsley Mckeever",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "Perryville, Arkansas",
+       "country": "US",
+       "previous_school": "Bigelow HS",
+       "class_raw": null,
+       "major": "Communications",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/kinsley-mckeever/4887"
+      },
+      {
+       "name": "Daneilla Ugarte",
+       "class_year": null,
+       "redshirt": false,
+       "hometown": "San Jose, Costa Rica",
+       "country": "CR",
+       "previous_school": "ULACIT",
+       "class_raw": null,
+       "major": "Communications & Management",
+       "profile_url": "https://uofoathletics.com/sports/general/roster/daneilla-ugarte/4885"
+      }
+     ],
+     "coaches": []
+    }
+   }
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2024",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2023",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2022-23",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2022-23",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2022",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2021-22",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2021-22",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2021",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2020-21",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2020-21",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2020",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2019-20",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2019-20",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2019",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2018-19",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2018-19",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2018",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2017-18",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2017-18",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2017",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/2016-17",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2016-17",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/mens-golf/roster/season/2016",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2024",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2023",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2022-23",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2022-23",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2022",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2021-22",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2021-22",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2021",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2020-21",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2020-21",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2020",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2019-20",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2019-20",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2019",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2018-19",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2018-19",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2018",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2017-18",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2017-18",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2017",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/2016-17",
+   "status": 200
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2016-17",
+   "status": 404
+  },
+  {
+   "url": "https://uofoathletics.com/sports/womens-golf/roster/season/2016",
+   "status": 200
+  }
+ ]
+}

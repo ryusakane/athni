@@ -1,0 +1,142 @@
+{
+ "slug": "asbury",
+ "athletics_url": "https://asburyeagles.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://asburyeagles.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/asbury_golf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://asburyeagles.com/sports/mens-golf/roster",
+   "roster_source_url": "https://asburyeagles.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Julian Alonso",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Fort Myers, Fla.",
+     "country": "US",
+     "previous_school": "Fort Myers High School",
+     "class_raw": "Sr.",
+     "major": "Sport Management"
+    },
+    {
+     "name": "Titus Boyd",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Danville, Ky.",
+     "country": "US",
+     "previous_school": "College of the Ozarks",
+     "class_raw": "So.",
+     "major": "Finance"
+    },
+    {
+     "name": "Dawson Case",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lawrenceburg, Ky.",
+     "country": "US",
+     "previous_school": "Anderson County High School",
+     "class_raw": "So.",
+     "major": "Accounting"
+    },
+    {
+     "name": "Gehrig Galvin",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Elizabethtown, Ky.",
+     "country": "US",
+     "previous_school": "Elizabethtown High School",
+     "class_raw": "So.",
+     "major": "Actuarial Mathematics"
+    },
+    {
+     "name": "Grayson Head",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Hendersonville, Tenn.",
+     "country": "US",
+     "previous_school": "Merrol Hyde Magnet School",
+     "class_raw": "Sr.",
+     "major": "Accounting"
+    },
+    {
+     "name": "Andrew Kimbro",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Benton, Ky.",
+     "country": "US",
+     "previous_school": "Marshall County High School",
+     "class_raw": "Fr.",
+     "major": "Finance"
+    },
+    {
+     "name": "Brady Patterson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bowling Green, Ky.",
+     "country": "US",
+     "previous_school": "South Warren High School",
+     "class_raw": "So.",
+     "major": "Finance"
+    },
+    {
+     "name": "Jackson Raby",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cincinnati, Ohio",
+     "country": "US",
+     "previous_school": "Cincinnati Christian High School",
+     "class_raw": "Jr.",
+     "major": "Accounting"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Joe Crouse",
+     "title": "Head Coach",
+     "email": "joe.crouse@asbury.edu",
+     "phone": null,
+     "source_url": "https://asburyeagles.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://asburyeagles.com/staff-directory"
+     }
+    },
+    {
+     "name": "Garrett Sturges",
+     "title": "Assistant Coach",
+     "email": "garrett.sturges@asbury.edu",
+     "phone": null,
+     "source_url": "https://asburyeagles.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://asburyeagles.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://asburyeagles.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://asburyeagles.com/",
+ "requests": [
+  {
+   "url": "https://asburyeagles.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://asburyeagles.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://asburyeagles.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "slug": "hilbert",
+ "athletics_url": "https://hilberthawks.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://hilberthawks.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://hilberthawks.com/sports/mens-golf/roster",
+   "roster_source_url": "https://hilberthawks.com/sports/mens-golf/roster",
+   "roster_season": "2020-21",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Joe Madden",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Cheektowaga, NY",
+     "country": "US",
+     "previous_school": "Maryvale",
+     "class_raw": "So."
+    },
+    {
+     "name": "Josh Magda",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Cheektowaga, NY",
+     "country": "US",
+     "previous_school": "Maryvale",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Sammy Platt",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Arcade, NY",
+     "country": "US",
+     "previous_school": "Pioneer",
+     "class_raw": "So."
+    },
+    {
+     "name": "Alex Rumfola",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "East Aurora, NY",
+     "country": "US",
+     "previous_school": "East Aurora",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Josh Warthling",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Tonawanda, NY",
+     "country": "US",
+     "previous_school": "Tonawanda",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jim Hesch",
+     "title": "Head Coach, Men's and Women's Golf",
+     "email": null,
+     "phone": null,
+     "source_url": "https://hilberthawks.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Brian Cavanaugh",
+     "title": "Volunteer Assistant Men's and Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://hilberthawks.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://hilberthawks.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://hilberthawks.com/sports/wgolf/roster",
+   "roster_source_url": "https://hilberthawks.com/sports/wgolf/roster",
+   "roster_season": null,
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Victoria Battaglia",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Brampton, ON, Canada",
+     "country": "CA",
+     "previous_school": "St. Thomas Aquinas",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Madison Esmond",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Akron, NY",
+     "country": "US",
+     "previous_school": "Kenmore East | Fredonia State",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Rachel Kumiega",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Blasdell, NY",
+     "country": "US",
+     "previous_school": "Frontier",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jim Hesch",
+     "title": "Head Coach, Men's and Women's Golf",
+     "email": "jhesch@hilbert.edu",
+     "phone": null,
+     "source_url": "https://hilberthawks.com/sports/wgolf/roster",
+     "field_sources": {
+      "email": "https://hilberthawks.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://hilberthawks.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://hilberthawks.com/",
+ "requests": [
+  {
+   "url": "https://hilberthawks.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://hilberthawks.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://hilberthawks.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://hilberthawks.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://hilberthawks.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://hilberthawks.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

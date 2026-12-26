@@ -1,0 +1,133 @@
+{
+ "slug": "pratt-institute",
+ "athletics_url": "https://goprattgo.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://goprattgo.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://goprattgo.com/sports/mens-golf/roster",
+   "roster_source_url": "https://goprattgo.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Griffin Benkovszky",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Ashland, Va.",
+     "country": "US",
+     "previous_school": "Patrick Henry",
+     "class_raw": "Sr.",
+     "major": "Construction Management"
+    },
+    {
+     "name": "Anirudh Bharath",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Gurgaon, India",
+     "country": "IN",
+     "previous_school": "Shri Ram School Aravali",
+     "class_raw": "Jr.",
+     "major": "Digital Arts"
+    },
+    {
+     "name": "Byron Campos",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Miramar, Fla.",
+     "country": "US",
+     "previous_school": "Everglades",
+     "class_raw": "Sr.",
+     "major": "Graphic Design"
+    },
+    {
+     "name": "Dylan Costa",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Cresskill, N.J.",
+     "country": "US",
+     "previous_school": "Cresskill",
+     "class_raw": "Sr.",
+     "major": "Construction Management"
+    },
+    {
+     "name": "Emma Gaspari",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "Naperville, Ill.",
+     "country": "US",
+     "previous_school": "Naperville North",
+     "class_raw": "5th",
+     "major": "Architecture"
+    },
+    {
+     "name": "Jack Hanan",
+     "class_year": "GR",
+     "redshirt": false,
+     "hometown": "Brooklyn, N.Y.",
+     "country": "US",
+     "previous_school": "Yeshivah of Flatbush",
+     "class_raw": "5th",
+     "major": "Architecture"
+    },
+    {
+     "name": "Gauthama Thiruvengadam",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Chennai, India",
+     "country": "IN",
+     "previous_school": "American International School of Chennai",
+     "class_raw": "Jr.",
+     "major": "Film/Video"
+    },
+    {
+     "name": "Lawton Tucker-Ortega",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Denver, Colo.",
+     "country": "US",
+     "previous_school": "Denver East",
+     "class_raw": "So.",
+     "major": "Construction Management"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kentaro Ikegami",
+     "title": "Head Coach",
+     "email": "kikega10@pratt.edu",
+     "phone": "718-687-5268",
+     "source_url": "https://goprattgo.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://goprattgo.com/staff-directory",
+      "phone": "https://goprattgo.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://goprattgo.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://goprattgo.com/",
+ "requests": [
+  {
+   "url": "https://goprattgo.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://goprattgo.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://goprattgo.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

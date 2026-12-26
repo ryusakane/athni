@@ -4,7 +4,8 @@ from urllib.parse import urljoin, urlsplit
 
 import fetch
 
-MEN = re.compile(r"(mens-golf|/mgolf|m-golf|mens/golf|men-s-golf|path=mgolf)", re.I)
+# (?<!wo): "womens-golf" contains "mens-golf"; without it a women's link counted as the men's team
+MEN = re.compile(r"((?<!wo)mens-golf|/mgolf|(?<![a-z])m-golf|(?<!wo)mens/golf|(?<!wo)men-s-golf|path=mgolf)", re.I)
 WOMEN = re.compile(r"(womens-golf|/wgolf|w-golf|womens/golf|women-s-golf|path=wgolf)", re.I)
 SOCIAL = {
     "instagram_url": re.compile(r"instagram\.com/([A-Za-z0-9_.]+)", re.I),

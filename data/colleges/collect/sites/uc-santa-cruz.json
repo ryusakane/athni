@@ -1,0 +1,153 @@
+{
+ "slug": "uc-santa-cruz",
+ "athletics_url": "https://goslugs.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://goslugs.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://goslugs.com/sports/womens-golf/roster",
+   "roster_source_url": "https://goslugs.com/sports/womens-golf/roster",
+   "roster_season": null,
+   "parser": "table",
+   "roster": [
+    {
+     "name": "Shelly Areepitak",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Austin, TX",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Alyssa Castellanos",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lancaster, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jocelyn Choi",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Honolulu, HI",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fy."
+    },
+    {
+     "name": "Olivia Lew",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Fresno, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Maya London",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Oceano, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Elana McGrew",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Scotts Valley, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Angeleia Ortiz",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Chino, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fy."
+    },
+    {
+     "name": "Samantha Shaw",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Long Beach, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Lauren Silva",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Glendora, CA",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Adeline Truong",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Reno, NV",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Paulette Pera",
+     "title": "Head Coach",
+     "email": "ppera@ucsc.edu",
+     "phone": "408-332-8819",
+     "source_url": "https://goslugs.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Isaac Weintraub",
+     "title": "Assistant Coach",
+     "email": "iweintra@ucsc.edu",
+     "phone": null,
+     "source_url": "https://goslugs.com/sports/womens-golf/roster"
+    },
+    {
+     "name": "Thomas Pera",
+     "title": "Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://goslugs.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://goslugs.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://goslugs.com/",
+ "requests": [
+  {
+   "url": "https://goslugs.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://goslugs.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://goslugs.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

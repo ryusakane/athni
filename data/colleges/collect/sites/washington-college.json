@@ -1,0 +1,199 @@
+{
+ "slug": "washington-college",
+ "athletics_url": "https://washingtoncollegesports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://washcollsports.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://washcollsports.com/sports/mens-golf/roster",
+   "roster_source_url": "https://washcollsports.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Cade Byer",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Salisbury, Md.",
+     "country": "US",
+     "previous_school": "Parkside",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "LJ Crichton",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Upper Marlboro, Md.",
+     "country": "US",
+     "previous_school": "Largo",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Chase Haas",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bellmawr, N.J.",
+     "country": "US",
+     "previous_school": "Camden Catholic",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Teddy Howard",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Chevy Chase, Md.",
+     "country": "US",
+     "previous_school": "Our Lady of Good Counsel",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "R.P. Johnson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Ridgely, Md.",
+     "country": "US",
+     "previous_school": "Gunston School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Charlie Miller",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Cockeysville, Md.",
+     "country": "US",
+     "previous_school": "Boys' Latin",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Mason Myatt",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Westminster, Md.",
+     "country": "US",
+     "previous_school": "Westminster",
+     "class_raw": "So."
+    },
+    {
+     "name": "Xander Nicholson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Hanover, Md.",
+     "country": "US",
+     "previous_school": "George Washington University Online",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ryan Schuh",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Far Hills, N.J.",
+     "country": "US",
+     "previous_school": "Bernards / The Winchendon School (Prep)",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Johnathan Stumpff",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "California, Md.",
+     "country": "US",
+     "previous_school": "Leonardtown",
+     "class_raw": "So."
+    },
+    {
+     "name": "Matt Young",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Bel Air, Md.",
+     "country": "US",
+     "previous_school": "Bel Air",
+     "class_raw": "Sr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dan Philippon",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "dphilippon2@washcoll.edu",
+     "phone": "401-741-6445",
+     "source_url": "https://washcollsports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://washcollsports.com/staff-directory",
+      "phone": "https://washcollsports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://washcollsports.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://washcollsports.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://washcollsports.com/sports/womens-golf/roster",
+   "roster_source_url": "https://washcollsports.com/sports/womens-golf/roster",
+   "roster_season": null,
+   "parser": "table",
+   "roster": [],
+   "coaches": [
+    {
+     "name": "Heidi Pearce",
+     "title": "Head Coach",
+     "email": "hpearce2@washcoll.edu",
+     "phone": null,
+     "source_url": "https://washcollsports.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://washcollsports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Kiho Kim",
+     "title": "Volunteer Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://washcollsports.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://washcollsports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://washcollsports.com/",
+ "requests": [
+  {
+   "url": "https://washcollsports.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://washcollsports.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://washcollsports.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://washcollsports.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://washcollsports.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://washcollsports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

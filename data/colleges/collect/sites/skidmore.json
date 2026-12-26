@@ -1,0 +1,176 @@
+{
+ "slug": "skidmore",
+ "athletics_url": "https://skidmoreathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://skidmoreathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/skidmore_golf",
+   "x_url": null,
+   "facebook_url": "https://www.facebook.com/SkidmoreGolf",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://skidmoreathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://skidmoreathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Rudraksha Banerjee",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Kolkata, India",
+     "country": "IN",
+     "previous_school": "La Martiniere for Boys, Kolkata",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Chris Berry",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "North Hampton, NH",
+     "country": "US",
+     "previous_school": "Winnacunnet",
+     "class_raw": "So."
+    },
+    {
+     "name": "Eric Carter",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Sharon, MA",
+     "country": "US",
+     "previous_school": "Sharon",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Jaden Cheng",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Manhasset, NY",
+     "country": "US",
+     "previous_school": "Manhasset",
+     "class_raw": "So."
+    },
+    {
+     "name": "Tate Esler",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Westfield, NJ",
+     "country": "US",
+     "previous_school": "Westfield",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Sam Frain",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Sydney, Australia",
+     "country": "AU",
+     "previous_school": "Cranbrook School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cooper Guerriere",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Shelburne, VT",
+     "country": "US",
+     "previous_school": "Champlain Valley Union",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Johnny Hwang",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Falmouth, ME",
+     "country": "US",
+     "previous_school": "Falmouth",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Campbell Jenkins",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "New Hartford, NY",
+     "country": "US",
+     "previous_school": "New Hartford",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Patrick McLaughlin",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dalton, MA",
+     "country": "US",
+     "previous_school": "Wahconah Regional",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Derek Thomas",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "South Glastonbury, CT",
+     "country": "US",
+     "previous_school": "Glastonbury",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tom Oppedisano",
+     "title": "Head Men's Golf Coach",
+     "email": "toppedis@skidmore.edu",
+     "phone": "(518) 881-5525",
+     "source_url": "https://skidmoreathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://skidmoreathletics.com/staff-directory",
+      "phone": "https://skidmoreathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Scott Berliner",
+     "title": "Assistant Golf Coach",
+     "email": "sberline@skidmore.edu",
+     "phone": null,
+     "source_url": "https://skidmoreathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://skidmoreathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Anders Mattson",
+     "title": "Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://skidmoreathletics.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "AJ Cavotta",
+     "title": "Volunteer Assistant Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://skidmoreathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://skidmoreathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://skidmoreathletics.com/",
+ "requests": [
+  {
+   "url": "https://skidmoreathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://skidmoreathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://skidmoreathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

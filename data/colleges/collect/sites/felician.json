@@ -1,0 +1,121 @@
+{
+ "slug": "felician",
+ "athletics_url": "https://felicianathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://felicianuathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/feliciangolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://felicianuathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://felicianuathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Joel Bracegirdle",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Manchester, England",
+     "country": "GB",
+     "previous_school": "Sotogrande International School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Kelan Dhanani",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Calgary, Alberta, Canada",
+     "country": "CA",
+     "previous_school": "Edge School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Carlos Ferreira",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Granada, Spain",
+     "country": "ES",
+     "previous_school": "Almunecar",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Isaac Puerto Rodriguez",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": "IES Costa Teguise",
+     "class_raw": "So."
+    },
+    {
+     "name": "Matias Pusnik",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Playa de Santiago, Santa Cruz de Tenerife, Spain",
+     "country": "ES",
+     "previous_school": "IES San Sebastian de La Gomera",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Alvaro Rogado Tobio",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Madrid, Spain",
+     "country": "ES",
+     "previous_school": "Liceo Sorolla",
+     "class_raw": "So."
+    },
+    {
+     "name": "Joaquin Roig",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Pergamino, Buenos Aires, Argentina",
+     "country": "AR",
+     "previous_school": "Colegio San Jose",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Axel Strand",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Oslo, Norway",
+     "country": "NO",
+     "previous_school": "Kongshavn VGS",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Ben \"JR\" DiNallo",
+     "title": "Head Coach",
+     "email": "DiNalloB@felician.edu",
+     "phone": "201-355-1479",
+     "source_url": "https://felicianuathletics.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://felicianuathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://felicianuathletics.com/splash.aspx?id=splash_10",
+ "requests": [
+  {
+   "url": "https://felicianuathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://felicianuathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://felicianuathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

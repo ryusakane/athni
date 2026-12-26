@@ -1,0 +1,126 @@
+{
+ "slug": "unc-pembroke",
+ "athletics_url": "https://uncpbraves.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://uncpbraves.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/uncpembrokegolf",
+   "x_url": "https://x.com/UNCP_Golf",
+   "facebook_url": "https://www.facebook.com/UNC-Pembroke-Golf-89596462769",
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://uncpbraves.com/sports/womens-golf/roster",
+   "roster_source_url": "https://uncpbraves.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Catherine DeSiena",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Oakridge, N.C.",
+     "country": "US",
+     "previous_school": "Northwest Guilford",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Maya Fitzgerald",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Grand Rapids, Mich.",
+     "country": "US",
+     "previous_school": "Forest Hills Central",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Melissa Guerra Landa",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Caracas, Venezuela",
+     "country": "VE",
+     "previous_school": "Colegio Claret",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Logan Howington",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Lumberton, N.C.",
+     "country": "US",
+     "previous_school": "Early College",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Marta Ortega",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Mallorca, Spain",
+     "country": "ES",
+     "previous_school": "Ies Porto Cristo",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Ella Reed",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Winston-Salem, N.C.",
+     "country": "US",
+     "previous_school": "Ronald W. Reagan HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Ella Woo",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Toronto, Canada",
+     "country": "CA",
+     "previous_school": "Richview Collegiate Institute",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Hannah Luckett",
+     "title": "Head Coach",
+     "email": "hannah.luckett@uncp.edu",
+     "phone": "775-4113",
+     "source_url": "https://uncpbraves.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://uncpbraves.com/staff-directory",
+      "phone": "https://uncpbraves.com/staff-directory"
+     }
+    },
+    {
+     "name": "Reagan Padilla",
+     "title": "Graduate Assistant Coach",
+     "email": "rp0068@bravemail.uncp.edu",
+     "phone": null,
+     "source_url": "https://uncpbraves.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://uncpbraves.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://uncpbraves.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://uncpbraves.com/",
+ "requests": [
+  {
+   "url": "https://uncpbraves.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://uncpbraves.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://uncpbraves.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

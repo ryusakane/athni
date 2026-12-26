@@ -10,8 +10,8 @@ Also records the team nickname found in the category name.
 Uses only /wiki/ pages (category listings and ?action=raw), which Wikipedia's robots.txt allows.
 Category listings longer than 200 members are only read up to their first page.
 
-Writes alumni/d1.json and alumni/nicknames.json.
-Run: python3 data/colleges/collect/alumni.py
+Writes alumni/<division>.json and adds to alumni/nicknames.json.
+Run: [ATHNI_DIVISION=d2] python3 data/colleges/collect/alumni.py
 """
 import concurrent.futures as cf
 import json
@@ -19,6 +19,7 @@ import os
 import re
 from urllib.parse import quote, unquote
 
+import division
 import fetch
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -95,7 +96,7 @@ def match_school(team, schools):
                "Loyola Greyhounds": "loyola-maryland", "St. John's Red Storm": "st-johns", "UTEP Miners": "utep",
                "Omaha Mavericks": "omaha", "Southern Jaguars": "southern", "California Golden Bears": "california",
                "Saint Mary's Gaels": "saint-marys", "Penn Quakers": "penn", "Seattle Redhawks": "seattle-u"}
-    if prefix in special:
+    if prefix in special and any(x["slug"] == special[prefix] for x in schools):
         slug = special[prefix]
         short = next(x["short_name"] for x in schools if x["slug"] == slug)
         nick = prefix[len(short) + 1:] if prefix.startswith(short + " ") else prefix.split(" ", 1)[1]
@@ -105,7 +106,7 @@ def match_school(team, schools):
         for n in [s["short_name"], *s["aliases"], s["name_en"]]:
             if prefix.startswith(n + " ") and (best is None or len(n) > len(best[1])):
                 best = (s["slug"], n)
-    if not best:
+    if not best or prefix in special:
         return None, None
     nick = prefix[len(best[1]) + 1:]
     if prefix == "Providence Argonauts" or nick.split()[0] in {"State", "Western", "City", "Panhandle", "Aiken", "Wesleyan", "Southern", "Monterey",
@@ -134,10 +135,13 @@ def golfer(title):
 
 
 def main():
-    with open(os.path.join(HERE, "schools.json"), encoding="utf-8") as fh:
-        schools = json.load(fh)
+    schools = division.schools()
     genders = {s["slug"]: s["genders"] for s in schools}
-    rows, nicknames, unmatched, members = [], {}, [], []
+    others = [x for d in ("d1", "d2", "d3") if d != division.DIV and os.path.exists(division.schools_path(d))
+              for x in division.schools(d)]
+    rows, unmatched, members = [], [], []
+    nick_path = os.path.join(OUT, "nicknames.json")
+    nicknames = json.load(open(nick_path, encoding="utf-8")) if os.path.exists(nick_path) else {}
     done = set()
     for gender in ("male", "female"):
         for team in team_categories(gender):
@@ -145,6 +149,9 @@ def main():
                 continue  # a gender-neutral team category can sit in both trees
             done.add(team)
             slug, nick = match_school(team, schools)
+            other, other_nick = match_school(team, others) if others else (None, None)
+            if slug and other and len(other_nick) <= len(nick):
+                continue  # another division's school fits as well or better ("Washington and Lee" vs "Washington")
             if not slug or ("men's" in team and gender not in genders[slug]):
                 unmatched.append(team)
                 continue
@@ -171,10 +178,10 @@ def main():
                      "team_category": wiki_url("Category:" + team)})
     rows.sort(key=lambda r: (r["slug"], r["gender"], r["name"]))
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, "d1.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT, division.DIV + ".json"), "w", encoding="utf-8") as fh:
         json.dump(rows, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
-    with open(os.path.join(OUT, "nicknames.json"), "w", encoding="utf-8") as fh:
+    with open(nick_path, "w", encoding="utf-8") as fh:
         json.dump(dict(sorted(nicknames.items())), fh, ensure_ascii=False, indent=1)
         fh.write("\n")
     print(len(rows), "pro alumni;", len(nicknames), "nicknames; unmatched teams:", unmatched)

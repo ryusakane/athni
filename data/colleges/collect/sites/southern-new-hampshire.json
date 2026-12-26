@@ -1,0 +1,125 @@
+{
+ "slug": "southern-new-hampshire",
+ "athletics_url": "https://snhupenmen.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://snhupenmen.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/snhugolf",
+   "x_url": "https://x.com/snhu_golf",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://snhupenmen.com/sports/mgolf/roster",
+   "roster_source_url": "https://snhupenmen.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Charlie Blake",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Saratoga Springs, N.Y.",
+     "country": "US",
+     "previous_school": "Saint Anselm",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Drew Cameron",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Londonderry, N.H.",
+     "country": "US",
+     "previous_school": "Londonderry",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Mitchell Cormier",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Walpole, N.H.",
+     "country": "US",
+     "previous_school": "Fall Mountain",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Sam Maurice",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Auburn, N.H.",
+     "country": "US",
+     "previous_school": "Trinity",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Stephen Ramos",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Danville, N.H.",
+     "country": "US",
+     "previous_school": "Timberlane Regional",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Gavin Richardson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Concord, N.H.",
+     "country": "US",
+     "previous_school": "Concord",
+     "class_raw": "So."
+    },
+    {
+     "name": "Andrew Surprenant",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Boscawen, N.H.",
+     "country": "US",
+     "previous_school": "Merrimack Valley",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Matt Arvanitis",
+     "title": "Head Men's Golf Coach",
+     "email": "m.arvanitis@snhu.edu",
+     "phone": null,
+     "source_url": "https://snhupenmen.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://snhupenmen.com/staff-directory"
+     }
+    },
+    {
+     "name": "Travis Scheyd",
+     "title": "Assistant Men's Golf Coach",
+     "email": "t.scheyd@snhu.edu",
+     "phone": null,
+     "source_url": "https://snhupenmen.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://snhupenmen.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://snhupenmen.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://snhupenmen.com/",
+ "requests": [
+  {
+   "url": "https://snhupenmen.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://snhupenmen.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://snhupenmen.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

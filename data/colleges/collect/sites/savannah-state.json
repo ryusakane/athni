@@ -1,0 +1,203 @@
+{
+ "slug": "savannah-state",
+ "athletics_url": "https://ssuathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://ssuathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ssuathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://ssuathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Quentin Brooks",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Savannah, Ga.",
+     "country": "US",
+     "previous_school": "Bethesda Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Nicholas Flowers",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Jacksonville, Fla.",
+     "country": "US",
+     "previous_school": "Paxon School for the Advanced Studies",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Gauge Tailor-Simmons",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Ridgewood, N. C.",
+     "country": null,
+     "previous_school": "East Columbus HS",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Lavelle Teague, Jr.",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "San Diego, Calif.",
+     "country": "US",
+     "previous_school": "Canyon Hills HS",
+     "class_raw": "So."
+    },
+    {
+     "name": "Justin Woods",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "San Diego, Calif.",
+     "country": "US",
+     "previous_school": "La Jolla HS",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kelly Allen",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://ssuathletics.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Joe Moore",
+     "title": "Men's Golf Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://ssuathletics.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://ssuathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://ssuathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://ssuathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Jerina Hill",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Greensboro, N.C.",
+     "country": "US",
+     "previous_school": "Ben L. Smith HS",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Corynn Rodney",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dacula, Ga.",
+     "country": "US",
+     "previous_school": "Archer HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Ziporah Ward",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Atlanta, Ga.",
+     "country": "US",
+     "previous_school": "North Atlanta HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Morgan Wilkerson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Jacksonville, Fla.",
+     "country": "US",
+     "previous_school": "Riverside HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jenna Wilson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Jacksonville, Fla.",
+     "country": "US",
+     "previous_school": "First Coast HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Zell Wilson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Chicago, Ill.",
+     "country": "US",
+     "previous_school": "Hyde Park HS",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kelly Allen",
+     "title": "Head Men's & Women's Golf Coach",
+     "email": "allenk@savannahstate.edu",
+     "phone": null,
+     "source_url": "https://ssuathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://ssuathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Miracle Goolsby",
+     "title": "Women's Golf Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://ssuathletics.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://ssuathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://ssuathletics.com/",
+ "requests": [
+  {
+   "url": "https://ssuathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ssuathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ssuathletics.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://ssuathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://ssuathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://ssuathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

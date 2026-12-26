@@ -1,0 +1,133 @@
+{
+ "slug": "franciscan-university-of-steubenville",
+ "athletics_url": "https://franciscanathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "female",
+   "golf_url": "https://franciscanathletics.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://franciscanathletics.com/sports/womens-golf/roster",
+   "roster_source_url": "https://franciscanathletics.com/sports/womens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Katie Black",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Beaver Falls, Pa.",
+     "country": "US",
+     "previous_school": "Blackhawk",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Catherine Ehresman",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Mason, Mich.",
+     "country": "US",
+     "previous_school": "Mason",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Sarah Kish",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Akron, Ohio",
+     "country": "US",
+     "previous_school": "Manchester",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Leah LaMothe",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "North Sutton, N.H.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Chloe Puhl",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "North Lima, Ohio",
+     "country": "US",
+     "previous_school": "South Range",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Laura Rodriguez",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Boynton Beach, Fla.",
+     "country": "US",
+     "previous_school": "St. John Paul II Academy",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Natalie Smith",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Syracuse, N.Y.",
+     "country": "US",
+     "previous_school": "Kolbe Academy",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Madeline Holecek",
+     "title": "Head Women's Golf Coach",
+     "email": "mholecek@franciscan.edu",
+     "phone": null,
+     "source_url": "https://franciscanathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://franciscanathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Bill DiPiero",
+     "title": "Assistant Women's Golf Coach",
+     "email": "bdipiero@franciscan.edu",
+     "phone": "(740) 632-1103",
+     "source_url": "https://franciscanathletics.com/sports/womens-golf/roster",
+     "field_sources": {
+      "email": "https://franciscanathletics.com/staff-directory",
+      "phone": "https://franciscanathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Br. Steven Philip Callon T.O.R.",
+     "title": "Athletic Chaplain",
+     "email": null,
+     "phone": null,
+     "source_url": "https://franciscanathletics.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://franciscanathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://franciscanathletics.com/",
+ "requests": [
+  {
+   "url": "https://franciscanathletics.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://franciscanathletics.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://franciscanathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

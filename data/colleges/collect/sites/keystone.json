@@ -1,0 +1,144 @@
+{
+ "slug": "keystone",
+ "athletics_url": "https://gokcgiants.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://www.gokcgiants.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://www.gokcgiants.com/sports/mens-golf/roster",
+   "roster_source_url": "https://www.gokcgiants.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Josh Brown",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Phillipsburg, NJ",
+     "country": "US",
+     "previous_school": "Bethlehem Catholic",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "John Gorel Jr.",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Carbondale, PA",
+     "country": "US",
+     "previous_school": "Carbondale Area",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Judah Graumann",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Mesa, AZ",
+     "country": "US",
+     "previous_school": "Red Mountain",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Brandon Kalinoski",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Factoryville, PA",
+     "country": "US",
+     "previous_school": "Lackawanna Trail",
+     "class_raw": "So."
+    },
+    {
+     "name": "Chris Kane",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Scranton, PA",
+     "country": "US",
+     "previous_school": "Abington Heights",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Chris Ogden",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Scranton, PA",
+     "country": "US",
+     "previous_school": "West Scranton",
+     "class_raw": "So."
+    },
+    {
+     "name": "Riley Rovinsky",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Scranton, PA",
+     "country": "US",
+     "previous_school": "Lakeland Jr. Sr.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Talin Vitzkovitch",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Scranton, PA",
+     "country": "US",
+     "previous_school": "Lakeland Jr. Sr.",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Nick Williams",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dallas, PA",
+     "country": "US",
+     "previous_school": "Dallas",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Justin Stern",
+     "title": "Head Men's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://www.gokcgiants.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Ryan Potuck",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://www.gokcgiants.com/sports/mens-golf/roster"
+    },
+    {
+     "name": "Tom Yoniski",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://www.gokcgiants.com/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.gokcgiants.com/",
+ "requests": [
+  {
+   "url": "https://www.gokcgiants.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.gokcgiants.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://www.gokcgiants.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

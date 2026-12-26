@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write ranking tables to data/colleges/rankings/.
 
-- GCAA (Bushnell/Golfweek) Division I men's coaches poll, top 25, from gcaa.coach
+- GCAA (Bushnell/Golfweek) Division I, II and III men's coaches polls, from gcaa.coach
 - NCAA Division I championship final team standings (men and women), from the Wikipedia
   article for that year's championship (CC BY-SA 4.0)
 
@@ -25,7 +25,7 @@ MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "
 
 
 def save(table):
-    name = f"{table['slug']}-{'men' if table['gender'] == 'male' else 'women'}-d1-{table['as_of']}.json"
+    name = f"{table['slug']}-{'men' if table['gender'] == 'male' else 'women'}-{table['division'].lower()}-{table['as_of']}.json"
     del table["slug"]
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
@@ -34,25 +34,25 @@ def save(table):
     print(name, len(table["entries"]))
 
 
-def gcaa_men():
-    url = "https://gcaa.coach/coaches-poll/division-i"
+def gcaa_men(div="I"):
+    url = f"https://gcaa.coach/coaches-poll/division-{div.lower()}"
     _, status, text = fetch.get(url, refresh=True)
     assert status == 200, status
     body = html.unescape(re.sub(r"<[^>]+>", "|", re.sub(r"<(script|style).*?</\1>", "", text, flags=re.S)))
     body = " | ".join(c for c in (re.sub(r"\s+", " ", c).strip() for c in body.split("|")) if c) + " |"
-    title = re.search(r"(20\d\d-\d\d) Bushnell/Golfweek DI Coaches.{1,2}Poll - (\w+) (\d+)", body)
+    title = re.search(rf"(20\d\d-\d\d) Bushnell/Golfweek D{div} Coaches.{{1,2}}Poll - (\w+) (\d+)", body)
     season, month, day = title.groups()
     year = int(season[:4]) + (1 if MONTHS[month] < 8 else 0)
     start = body.find("PREVIOUS", title.end())
     end = body.find("Dropped Out", start)
-    rows = re.findall(r"\| (\d+) \| ([^|(]+?)(?:(?: \|)? \((\d+)\))? \| (\d+) \| (\d+|RV|NR) (?=\|)", body[start:end])
+    rows = re.findall(r"\| T?-?(\d+) \| ([^|]+?)(?:(?: \|)? \((\d+)\))? \| (\d+) \| (?:T-)?(\d+|RV|NR) (?=\|)", body[start:end])
     entries = [{"rank": int(r), "team": t.strip(), "points": int(p), "first_place_votes": int(v) if v else 0,
                 "previous": int(pr) if pr.isdigit() else pr} for r, t, v, p, pr in rows]
-    assert len(entries) == 25, entries
+    assert len(entries) >= 25, entries
     rv = re.search(r"Receiving Votes \(Points\): \| (.*?)\.? \|", body)
     save({"slug": "gcaa", "source": "GCAA Coaches Poll", "as_of": f"{year}-{MONTHS[month]:02d}-{int(day):02d}",
-          "source_url": url, "division": "D1", "gender": "male",
-          "note": f"Bushnell/Golfweek Division I Coaches' Poll ({season}). Receiving votes: {rv.group(1) if rv else ''}",
+          "source_url": url, "division": f"D{len(div)}", "gender": "male",
+          "note": f"Bushnell/Golfweek Division {div} Coaches' Poll ({season}). Receiving votes: {rv.group(1) if rv else ''}",
           "reuse_status": "unknown", "entries": entries})
 
 
@@ -118,6 +118,7 @@ def championship(year, gender):
 
 if __name__ == "__main__":
     year = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
-    gcaa_men()
+    for div in ("I", "II", "III"):
+        gcaa_men(div)
     for g in ("male", "female"):
         championship(year, g)

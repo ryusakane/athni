@@ -1,0 +1,53 @@
+{
+ "slug": "albany-state",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://asugoldenrams.com/sports/golf",
+   "seasons": {}
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/season/2025-26",
+   "status": 404
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/season/2025",
+   "status": 200
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/season/2024-25",
+   "status": 404
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/season/2024",
+   "status": 200
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/season/2023-24",
+   "status": 404
+  },
+  {
+   "url": "https://asugoldenrams.com/sports/golf/roster/season/2023",
+   "status": 200
+  }
+ ]
+}

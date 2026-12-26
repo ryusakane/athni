@@ -1,0 +1,196 @@
+{
+ "slug": "berea",
+ "athletics_url": "https://bereaathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://bereaathletics.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/bereacollegemensgolf",
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://bereaathletics.com/sports/mgolf/roster",
+   "roster_source_url": "https://bereaathletics.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Dominique Anthony",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bowling Green, KY",
+     "country": "US",
+     "previous_school": "Warren Central",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Spencer Blackwell",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Las Vegas, NV",
+     "country": "US",
+     "previous_school": "Sierra Vista High School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Connor Elswick",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Honaker, VA",
+     "country": "US",
+     "previous_school": "Council High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "John Esten Harris",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Berea, KY",
+     "country": "US",
+     "previous_school": "Madison Southern",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Zachary Haselwood",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Berea, KY",
+     "country": "US",
+     "previous_school": "Madison Southern",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Stephen Hensley",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Johnson City, TN",
+     "country": "US",
+     "previous_school": "Science Hill",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Dylan Howard",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Lexington, KY",
+     "country": "US",
+     "previous_school": "Bryan Station",
+     "class_raw": "So."
+    },
+    {
+     "name": "Braden Hudson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Berea, Kentucky",
+     "country": "US",
+     "previous_school": "Madison Southern High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Zach Hudson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Berea, KY",
+     "country": "US",
+     "previous_school": "Madison Southern High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Isaiah Newby",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Berea, KY",
+     "country": "US",
+     "previous_school": "Madison Southern",
+     "class_raw": "So."
+    },
+    {
+     "name": "Juan Pablo-Pabey",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Dorado, Puerto Rico",
+     "country": "PR",
+     "previous_school": "Carlos Beltran Baseball Academy",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Benjamin Parsons",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Brooksville, KY",
+     "country": "US",
+     "previous_school": "Bracken County High School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Ezra Smith",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Dayton. Ohio",
+     "country": null,
+     "previous_school": "Oakwood High School",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Braxton Snyder",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Berea, KY",
+     "country": "US",
+     "previous_school": "Madison Southern",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Austin Newton",
+     "title": "Head Coach",
+     "email": "newtonj2@berea.edu",
+     "phone": "859-985-3482",
+     "source_url": "https://bereaathletics.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://bereaathletics.com/staff-directory",
+      "phone": "https://bereaathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Todd Harris",
+     "title": "Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://bereaathletics.com/sports/mgolf/roster"
+    },
+    {
+     "name": "Charlie Brubeck",
+     "title": "Assistant Coach",
+     "email": "brubeckc@berea.edu",
+     "phone": null,
+     "source_url": "https://bereaathletics.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://bereaathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://bereaathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://bereaathletics.com/",
+ "requests": [
+  {
+   "url": "https://bereaathletics.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://bereaathletics.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://bereaathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

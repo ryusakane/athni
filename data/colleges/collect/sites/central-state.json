@@ -1,0 +1,142 @@
+{
+ "slug": "central-state",
+ "athletics_url": "https://maraudersports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://maraudersports.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://maraudersports.com/sports/mgolf/roster",
+   "roster_source_url": "https://maraudersports.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Issac Brown",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Huber Heights, OH",
+     "country": "US",
+     "previous_school": "Wayne High School",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Christian Collins",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Westerville, OH",
+     "country": "US",
+     "previous_school": "Westerville North",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Angelino Cooper",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Nassau, Bahamas",
+     "country": "BS",
+     "previous_school": "Bahamas Global Academy",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Joshua Fiery",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Huber Heights, Ohio",
+     "country": "US",
+     "previous_school": "Bethel High School",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Michael Halleg",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Huber Heights, Ohio",
+     "country": "US",
+     "previous_school": "Bethel High School",
+     "class_raw": "2nd"
+    },
+    {
+     "name": "Tadese Keyworth",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Windsor, Colorado",
+     "country": "US",
+     "previous_school": "Windsor High School",
+     "class_raw": "2nd"
+    }
+   ],
+   "coaches": [],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://maraudersports.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://maraudersports.com/sports/wgolf/roster",
+   "roster_source_url": "https://maraudersports.com/sports/wgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Tamia Lee",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cleveland, OH",
+     "country": "US",
+     "previous_school": "Campus International High School",
+     "class_raw": "3rd"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "William Ware",
+     "title": "Head Men's and Women's Golf Coach",
+     "email": "wware@centralstate.edu",
+     "phone": "937-376-6165",
+     "source_url": "https://maraudersports.com/staff-directory"
+    }
+   ],
+   "coaches_url": "https://maraudersports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://maraudersports.com/",
+ "requests": [
+  {
+   "url": "https://maraudersports.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://maraudersports.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://maraudersports.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://maraudersports.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://maraudersports.com/sports/wgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://maraudersports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "slug": "covenant",
+ "athletics_url": "https://athletics.covenant.edu",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://athletics.covenant.edu/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": "https://www.instagram.com/covenantscotsgolf",
+   "x_url": "https://x.com/GolfScots",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://athletics.covenant.edu/sports/mens-golf/roster",
+   "roster_source_url": "https://athletics.covenant.edu/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Oliver Bean",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Chattanooga, Tenn.",
+     "country": "US",
+     "previous_school": "Chattanooga Christian",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ayden Cordell",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Rossville, Ga.",
+     "country": "US",
+     "previous_school": "Gordon Lee Memorial",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Coleman Fleury",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Marietta, Ga.",
+     "country": "US",
+     "previous_school": "Walton",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cole Godwin",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Austin, Texas",
+     "country": "US",
+     "previous_school": "Regents School of Austin",
+     "class_raw": "So."
+    },
+    {
+     "name": "Calvin Johnson",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "North Plains, Ore.",
+     "country": "US",
+     "previous_school": "St. Stephen's Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Thomas Milajecki",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Lake Mary, Fla.",
+     "country": "US",
+     "previous_school": "The Geneva School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Drew Silman",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Zachary, La.",
+     "country": "US",
+     "previous_school": "Zachary",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Porter Weeks",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Nashville, Tenn.",
+     "country": "US",
+     "previous_school": "Lipscomb Academy",
+     "class_raw": "Fr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Eddie Jackson",
+     "title": "Head Coach",
+     "email": "eddie.jackson@covenant.edu",
+     "phone": "423.260.3965",
+     "source_url": "https://athletics.covenant.edu/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://athletics.covenant.edu/staff-directory",
+      "phone": "https://athletics.covenant.edu/staff-directory"
+     }
+    },
+    {
+     "name": "Titus Cooke",
+     "title": "Part Time Assistant Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://athletics.covenant.edu/sports/mens-golf/roster"
+    }
+   ],
+   "coaches_url": "https://athletics.covenant.edu/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://athletics.covenant.edu/",
+ "requests": [
+  {
+   "url": "https://athletics.covenant.edu/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.covenant.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.covenant.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

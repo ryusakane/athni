@@ -1,0 +1,153 @@
+{
+ "slug": "castleton",
+ "athletics_url": "https://CastletonSports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://castletonsports.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": "https://x.com/GolfCastleton",
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://castletonsports.com/sports/mgolf/roster",
+   "roster_source_url": "https://castletonsports.com/sports/mgolf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Tyler Beers",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fy."
+    },
+    {
+     "name": "Bennett Erickson",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Minneapolis Minn.",
+     "country": null,
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Sam Knight",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Madison, Wisc.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Zach Lussier",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Brossard, QC",
+     "country": "CA",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Mason MacDougall",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Cambridge, N.Y.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Emmett McHardy",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Vancouver, BC",
+     "country": "CA",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Filip Ransdorf",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Roudnice nad Labem, Czech Republic",
+     "country": "CZ",
+     "previous_school": null,
+     "class_raw": "Fy."
+    },
+    {
+     "name": "Cam Reid",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Kimberley, BC",
+     "country": "CA",
+     "previous_school": null,
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Charles Watson",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Yarmouth, Maine",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Will Woodruff",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bloomingdale, N.Y.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "Fy."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mike Hathorn",
+     "title": "Head Coach",
+     "email": "mike.hathorn@vermontstate.edu",
+     "phone": "802-356-1864",
+     "source_url": "https://castletonsports.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://castletonsports.com/staff-directory",
+      "phone": "https://castletonsports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Brady Hathorn",
+     "title": "Assistant Coach",
+     "email": "Bjh05140@vermontstate.edu",
+     "phone": null,
+     "source_url": "https://castletonsports.com/sports/mgolf/roster",
+     "field_sources": {
+      "email": "https://castletonsports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://castletonsports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://castletonsports.com/",
+ "requests": [
+  {
+   "url": "https://castletonsports.com/sports/mgolf",
+   "status": 200
+  },
+  {
+   "url": "https://castletonsports.com/sports/mgolf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://castletonsports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

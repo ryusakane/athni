@@ -1,0 +1,136 @@
+{
+ "slug": "webster",
+ "athletics_url": "https://websterathletics.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://websterathletics.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://websterathletics.com/sports/mens-golf/roster",
+   "roster_source_url": "https://websterathletics.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Thanaphat (Big) Amornjaturaporn",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Thailand",
+     "country": "TH",
+     "previous_school": null,
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Adrien Cambourian",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Nice, France",
+     "country": "FR",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Liam Kaminsky",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": null,
+     "country": null,
+     "previous_school": null,
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Connor Luvin",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "St. Louis, MO",
+     "country": "US",
+     "previous_school": "Francis Howell",
+     "class_raw": "So."
+    },
+    {
+     "name": "Erik Malmgren",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Vellinge, Sweden",
+     "country": "SE",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Nico Marin",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Chihuahua, Mexico",
+     "country": "MX",
+     "previous_school": "Poyecto T",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "William Simonsen",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Gothenburg, Sweden",
+     "country": "SE",
+     "previous_school": "Göteborgs Högre Samskola",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Sam Sutton",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Toledo, OH",
+     "country": "US",
+     "previous_school": "St. Francis DeSales / Ashland University",
+     "class_raw": "Jr."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Josh Hayes",
+     "title": "Interim Co-Head Golf Coach",
+     "email": "joshuahayes@webster.edu",
+     "phone": "314-246-7858",
+     "source_url": "https://websterathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://websterathletics.com/staff-directory",
+      "phone": "https://websterathletics.com/staff-directory"
+     }
+    },
+    {
+     "name": "Lance Thornhill",
+     "title": "Assistant Men's Basketball Coach / Interim Co-Head Golf Coach",
+     "email": "lancethornhill@webster.edu",
+     "phone": "314-246-7858",
+     "source_url": "https://websterathletics.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://websterathletics.com/staff-directory",
+      "phone": "https://websterathletics.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://websterathletics.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://websterathletics.com/",
+ "requests": [
+  {
+   "url": "https://websterathletics.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://websterathletics.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://websterathletics.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

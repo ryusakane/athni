@@ -1,0 +1,104 @@
+{
+ "slug": "virginia-union",
+ "athletics_url": "https://vuusports.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://vuusports.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://vuusports.com/sports/mens-golf/roster",
+   "roster_source_url": "https://vuusports.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Joseph Boone",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Fort Washington, MD",
+     "country": "US",
+     "previous_school": "Bishop McNamara HS",
+     "class_raw": "Sr.",
+     "major": "Entrepreneurial Management"
+    },
+    {
+     "name": "Antonio Garcia",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bogota, Columbia",
+     "country": "CO",
+     "previous_school": "Clan Academy",
+     "class_raw": "So.",
+     "major": "Cyber-Security"
+    },
+    {
+     "name": "Juan Diego Solano",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Bogota, Columbia",
+     "country": "CO",
+     "previous_school": "Clan Academy",
+     "class_raw": "So.",
+     "major": "Business Analytics"
+    },
+    {
+     "name": "Brady Wood",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "New Brunswick, Canada",
+     "country": "CA",
+     "previous_school": "Fredericton HS",
+     "class_raw": "Sr.",
+     "major": "Chemistry"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "E. Lee Coble",
+     "title": "Head Golf Coach",
+     "email": "elcoble@vuu.edu",
+     "phone": "804-257-5677",
+     "source_url": "https://vuusports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://vuusports.com/staff-directory",
+      "phone": "https://vuusports.com/staff-directory"
+     }
+    },
+    {
+     "name": "Sean Bowers",
+     "title": "Assistant Golf Coach",
+     "email": "SABowers@vuu.edu",
+     "phone": "804-342-3937",
+     "source_url": "https://vuusports.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://vuusports.com/staff-directory",
+      "phone": "https://vuusports.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://vuusports.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://vuusports.com/",
+ "requests": [
+  {
+   "url": "https://vuusports.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://vuusports.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://vuusports.com/staff-directory",
+   "status": 200
+  }
+ ]
+}
