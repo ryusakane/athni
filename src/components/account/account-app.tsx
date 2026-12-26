@@ -119,6 +119,11 @@ export function AccountApp({ lang, view = "home" }: { lang: Locale; view?: Accou
           />
         )}
         {profile.role === "coach" && <CoachDashboard lang={lang} coachId={profile.id} />}
+        {profile.role === "admin" && (
+          <Link href={`/${lang}/admin/`} className={secondaryButtonClass}>
+            {t.account.adminLink}
+          </Link>
+        )}
       </div>
     </div>
   );
