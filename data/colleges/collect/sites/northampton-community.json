@@ -1,0 +1,71 @@
+{
+ "slug": "northampton-community",
+ "athletics_url": "https://www.nccspartans.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://www.nccspartans.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://www.nccspartans.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.nccspartans.com/",
+ "requests": [
+  {
+   "url": "https://www.nccspartans.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.nccspartans.com/sports/mens-golf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://www.nccspartans.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://www.nccspartans.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://www.nccspartans.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://www.nccspartans.com/sports/wgolf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://www.nccspartans.com/sports/wgolf",
+   "status": 200
+  },
+  {
+   "url": "https://www.nccspartans.com/sports/womens-golf/roster",
+   "status": 404
+  },
+  {
+   "url": "https://www.nccspartans.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

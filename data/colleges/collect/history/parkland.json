@@ -1,0 +1,911 @@
+{
+ "slug": "parkland",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://athletics.parkland.edu/sports/mens-golf",
+   "seasons": {
+    "2025-26": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2025-26",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Oscar Jarl",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Helsingborg, Sweden",
+       "country": "SE",
+       "previous_school": "Helsingborg",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/oscar-jarl/2737"
+      },
+      {
+       "name": "Cal Johnson",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Springfield, IL",
+       "country": "US",
+       "previous_school": "Sacred Heart Griffin",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/cal-johnson/2732"
+      },
+      {
+       "name": "Leif Olson",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Mahomet, IL",
+       "country": "US",
+       "previous_school": "Mahomet-Seymour High School",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/leif-olson/2734"
+      },
+      {
+       "name": "Will Seman",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Williamsville, IL",
+       "country": "US",
+       "previous_school": "Williamsville High School",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/will-seman/2733"
+      },
+      {
+       "name": "Peter Slot",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Esbserg, Denmark",
+       "country": "DK",
+       "previous_school": null,
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/peter-slot/2736"
+      },
+      {
+       "name": "Ian VanEtten",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Bloomington, IL",
+       "country": "US",
+       "previous_school": "Central Catholic",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/ian-vanetten/2735"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Nick Berger",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/nick-berger/368"
+      }
+     ]
+    },
+    "2024-25": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2024-25",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Ludvig Granlund",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Solna, Stockholm",
+       "country": null,
+       "previous_school": "Solna gymnasium",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/ludvig-granlund/2613"
+      },
+      {
+       "name": "Cal Johnson",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Springfield, IL",
+       "country": "US",
+       "previous_school": "Sacred Heart Griffin",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/cal-johnson/2611"
+      },
+      {
+       "name": "Isaac Molloy",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Wagga Wagga, New South Wales, Australia",
+       "country": "AU",
+       "previous_school": "Mater Dei Catholic College",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/isaac-molloy/2608"
+      },
+      {
+       "name": "Leif Olson",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Mahomet, IL",
+       "country": "US",
+       "previous_school": "Mahomet-Seymour High School",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/leif-olson/2711"
+      },
+      {
+       "name": "Marcos Park",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Sao Paulo, Brazil",
+       "country": "BR",
+       "previous_school": "Colegio Guarani",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/marcos-park/2605"
+      },
+      {
+       "name": "Will Ross",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Monticello, IL",
+       "country": "US",
+       "previous_school": "Monticello High School",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/will-ross/2609"
+      },
+      {
+       "name": "Jason Runbom",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Galesburg, IL",
+       "country": "US",
+       "previous_school": "Galesburg High School",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jason-runbom/2606"
+      },
+      {
+       "name": "Will Seman",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Williamsville, IL",
+       "country": "US",
+       "previous_school": "Williamsville High School",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/will-seman/2612"
+      },
+      {
+       "name": "Brando Signorini",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Florence, Italy",
+       "country": "IT",
+       "previous_school": "Liceo Scienze Umane Cavour",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/brando-signorini/2610"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Nick Berger",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/nick-berger/359"
+      }
+     ]
+    },
+    "2023-24": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2023-24",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Isaac Molloy",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Wagga Wagga, New South Wales, Australia",
+       "country": "AU",
+       "previous_school": "Mater Dei Catholic College",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/isaac-molloy/2529"
+      },
+      {
+       "name": "Lucas Park",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "São Paulo, Brasil",
+       "country": "BR",
+       "previous_school": null,
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/lucas-park/2392"
+      },
+      {
+       "name": "Marcos Park",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Sao Paulo, Brazil",
+       "country": "BR",
+       "previous_school": "Colegio Guarani",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/marcos-park/2395"
+      },
+      {
+       "name": "Will Ross",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Monticello, IL",
+       "country": "US",
+       "previous_school": "Monticello High School",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/will-ross/2407"
+      },
+      {
+       "name": "Jason Runbom",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Galesburg, IL",
+       "country": "US",
+       "previous_school": "Galesburg High School",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jason-runbom/2394"
+      },
+      {
+       "name": "Jack Sciaudone",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Westfield, Ind.",
+       "country": "US",
+       "previous_school": "Guerin Catholic",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jack-sciaudone/2393"
+      },
+      {
+       "name": "Brando Signorini",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Florence, Italy",
+       "country": "IT",
+       "previous_school": "Liceo Scienze Umane Cavour",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/brando-signorini/2528"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/292"
+      }
+     ]
+    },
+    "2022-23": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2022-23",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Michael Addie",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Sussex, WI",
+       "country": "US",
+       "previous_school": "Sussex Hamilton HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/michael-addie/2185"
+      },
+      {
+       "name": "Matthew Barker",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Bloomington, Ill.",
+       "country": "US",
+       "previous_school": "Tri-Valley HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/matthew-barker/2182"
+      },
+      {
+       "name": "Zarak Curley",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Stoke-on-Trent, England",
+       "country": "GB",
+       "previous_school": null,
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/zarak-curley/2238"
+      },
+      {
+       "name": "Roo Fenwick",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Aberdeen, Scotland",
+       "country": "GB",
+       "previous_school": "Hazlehead Academy",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/roo-fenwick/2179"
+      },
+      {
+       "name": "Kegan Niles",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "O'Fallon, MO",
+       "country": "US",
+       "previous_school": "Timberland HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/kegan-niles/2180"
+      },
+      {
+       "name": "Lucas Park",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "São Paulo, Brasil",
+       "country": "BR",
+       "previous_school": null,
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/lucas-park/2184"
+      },
+      {
+       "name": "Dain Richie",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "New Berlin, IL",
+       "country": "US",
+       "previous_school": "New Berlin HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/dain-richie/2181"
+      },
+      {
+       "name": "Jack Sciaudone",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Westfield, Ind.",
+       "country": "US",
+       "previous_school": "Guerin Catholic",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jack-sciaudone/2183"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/257"
+      }
+     ]
+    },
+    "2021-22": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2021-22",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Matthew Barker",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Bloomington, Ill.",
+       "country": "US",
+       "previous_school": "Tri-Valley HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/matthew-barker/2177"
+      },
+      {
+       "name": "Roo Fenwick",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Aberdeen, Scotland",
+       "country": "GB",
+       "previous_school": "Hazlehead Academy",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/roo-fenwick/2083"
+      },
+      {
+       "name": "Corey Neville",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Northampton, England",
+       "country": "GB",
+       "previous_school": "Moulton School & Science College",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/corey-neville/2073"
+      },
+      {
+       "name": "Kegan Niles",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "O'Fallon, MO",
+       "country": "US",
+       "previous_school": "Timberland HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/kegan-niles/2081"
+      },
+      {
+       "name": "Scott O'Brien",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Nenagh, Co.Tipperary, Ireland",
+       "country": "IE",
+       "previous_school": "Borrisokane Community College",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/scott-o-brien/2074"
+      },
+      {
+       "name": "Joel Petersson",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Halmstad, Sweden",
+       "country": "SE",
+       "previous_school": "Aspero Idrottsgymnasium",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/joel-petersson/2075"
+      },
+      {
+       "name": "Dain Richie",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "New Berlin, IL",
+       "country": "US",
+       "previous_school": "New Berlin HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/dain-richie/2082"
+      },
+      {
+       "name": "Reece Tennison",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Kappa, IL",
+       "country": "US",
+       "previous_school": "Normal University HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/reece-tennison/2084"
+      },
+      {
+       "name": "Alex White",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Hillsboro, IL",
+       "country": "US",
+       "previous_school": "Hillsboro HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/alex-white/2076"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/238"
+      }
+     ]
+    },
+    "2020-21": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2020-21",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Jack Halstead",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Pekin, IL",
+       "country": "US",
+       "previous_school": "Pekin Community HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jack-halstead/1798"
+      },
+      {
+       "name": "Matt Leist",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Dunlap, IL",
+       "country": "US",
+       "previous_school": "Dunlap HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/matt-leist/1799"
+      },
+      {
+       "name": "Corey Neville",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Northampton, England",
+       "country": "GB",
+       "previous_school": "Moulton School & Science College",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/corey-neville/2001"
+      },
+      {
+       "name": "Scott O'Brien",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Nenagh, Co.Tipperary, Ireland",
+       "country": "IE",
+       "previous_school": "Borrisokane Community College",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/scott-o-brien/1801"
+      },
+      {
+       "name": "Joel Petersson",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Halmstad, Sweden",
+       "country": "SE",
+       "previous_school": "Aspero Idrottsgymnasium",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/joel-petersson/2000"
+      },
+      {
+       "name": "Rhys Wallace",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Great Barr, Birmingham, England",
+       "country": "GB",
+       "previous_school": "Birmingham Metropolitan College, Sutton Coldfield",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/rhys-wallace/1804"
+      },
+      {
+       "name": "Alex White",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Hillsboro, IL",
+       "country": "US",
+       "previous_school": "Hillsboro HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/alex-white/1803"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/183"
+      }
+     ]
+    },
+    "2019-20": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2019-20",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "William Barnak",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Humlebaek, Denmark",
+       "country": "DK",
+       "previous_school": "Espergaerde Gymnasium",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/william-barnak/1679"
+      },
+      {
+       "name": "Kolten Bauer",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Alton, IL",
+       "country": "US",
+       "previous_school": "Marquette Catholic",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/kolten-bauer/1537"
+      },
+      {
+       "name": "Mason Ghidina",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Pekin, IL",
+       "country": "US",
+       "previous_school": "Pekin Community HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/mason-ghidina/1534"
+      },
+      {
+       "name": "Jack Halstead",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Pekin, IL",
+       "country": "US",
+       "previous_school": "Pekin Community HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jack-halstead/1535"
+      },
+      {
+       "name": "Matt Leist",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Dunlap, IL",
+       "country": "US",
+       "previous_school": "Dunlap HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/matt-leist/1538"
+      },
+      {
+       "name": "Evan MacLean",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Sudbury, Ontario",
+       "country": "CA",
+       "previous_school": "Lo-Ellen Park Secondary School",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/evan-maclean/1536"
+      },
+      {
+       "name": "Scott O'Brien",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Nenagh, Co.Tipperary, Ireland",
+       "country": "IE",
+       "previous_school": "Borrisokane Community College",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/scott-o-brien/1539"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/127"
+      }
+     ]
+    },
+    "2018-19": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2018-19",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Reis Dreyer",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Quincy, IL",
+       "country": "US",
+       "previous_school": "Quincy Notre Dame",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/reis-dreyer/228"
+      },
+      {
+       "name": "Mason Ghidina",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Pekin, IL",
+       "country": "US",
+       "previous_school": "Pekin Community HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/mason-ghidina/229"
+      },
+      {
+       "name": "Jack Halstead",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Pekin, IL",
+       "country": "US",
+       "previous_school": "Pekin Community HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jack-halstead/230"
+      },
+      {
+       "name": "Jalen Hodges",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Henderson, NV",
+       "country": "US",
+       "previous_school": "Coronado HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jalen-hodges/224"
+      },
+      {
+       "name": "Kristian Kristensen",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Norager, Denmark",
+       "country": "DK",
+       "previous_school": "Handelsgymnasium Ikast-Brande",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/kristian-kristensen/225"
+      },
+      {
+       "name": "Evan MacLean",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Sudbury, Ontario",
+       "country": "CA",
+       "previous_school": "Lo-Ellen Park Secondary School",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/evan-maclean/345"
+      },
+      {
+       "name": "Brandon Rowe",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Oakwood, IL",
+       "country": "US",
+       "previous_school": "Oakwood HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/brandon-rowe/226"
+      },
+      {
+       "name": "Drew Sobol",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Alton, IL",
+       "country": "US",
+       "previous_school": "East Alton-Wood River",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/drew-sobol/227"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/76"
+      }
+     ]
+    },
+    "2017-18": {
+     "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2017-18",
+     "parser": "sidearm",
+     "players": [
+      {
+       "name": "Luke Baker",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Neoga, IL",
+       "country": "US",
+       "previous_school": "Neoga HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/luke-baker/106"
+      },
+      {
+       "name": "Kyle Edwards",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Normal, IL",
+       "country": "US",
+       "previous_school": "Normal Community HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/kyle-edwards/107"
+      },
+      {
+       "name": "Jalen Hodges",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Henderson, NV",
+       "country": "US",
+       "previous_school": "Coronado HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/jalen-hodges/108"
+      },
+      {
+       "name": "Kristian Kristensen",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Norager, Denmark",
+       "country": "DK",
+       "previous_school": "Handelsgymnasium Ikast-Brande",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/kristian-kristensen/152"
+      },
+      {
+       "name": "Andreas Nielsen",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Ikast, Denmark",
+       "country": "DK",
+       "previous_school": null,
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/andreas-nielsen/109"
+      },
+      {
+       "name": "Connor Poffinbarger",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Benton, IL",
+       "country": "US",
+       "previous_school": "Benton Consolidated",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/connor-poffinbarger/110"
+      },
+      {
+       "name": "Brandon Rowe",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Oakwood, IL",
+       "country": "US",
+       "previous_school": "Oakwood HS",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/brandon-rowe/111"
+      },
+      {
+       "name": "Arvy Shongwe",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Swaziland, Africa",
+       "country": null,
+       "previous_school": "Bookville HS",
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/arvy-shongwe/112"
+      },
+      {
+       "name": "Drew Sobol",
+       "class_year": "FR",
+       "redshirt": false,
+       "hometown": "Alton, IL",
+       "country": "US",
+       "previous_school": "East Alton-Wood River",
+       "class_raw": "Fr.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/drew-sobol/113"
+      },
+      {
+       "name": "Tyler Woods",
+       "class_year": "SO",
+       "redshirt": false,
+       "hometown": "Palmyra Northwestern, IL",
+       "country": "US",
+       "previous_school": null,
+       "class_raw": "So.",
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/tyler-woods/114"
+      }
+     ],
+     "coaches": [
+      {
+       "name": "Corbin Sebens",
+       "title": "Head Coach",
+       "email": null,
+       "phone": null,
+       "profile_url": "https://athletics.parkland.edu/sports/mens-golf/roster/coaches/corbin-sebens/47"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2025-26",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2024-25",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2023-24",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2022-23",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2021-22",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2020-21",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2019-20",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2018-19",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2017-18",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/2016-17",
+   "status": 200
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/season/2016-17",
+   "status": 404
+  },
+  {
+   "url": "https://athletics.parkland.edu/sports/mens-golf/roster/season/2016",
+   "status": 200
+  }
+ ]
+}

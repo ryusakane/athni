@@ -1,6 +1,6 @@
 # アメリカ大学ゴルフ部データ
 
-NCAA の大学ゴルフ部 (D1・D2・D3) の基本情報・ランキング・コーチ連絡先・SNS・ロスター・プロになった卒業生。
+米国の大学ゴルフ部 (NCAA D1・D2・D3、NAIA、NJCAA) の基本情報・ランキング・コーチ連絡先・SNS・ロスター・プロになった卒業生。
 表は `supabase/migrations/0003_colleges.sql`、サイトは `/[lang]/colleges`。
 
 ## 構成
@@ -157,6 +157,23 @@ cd ../../.. && python3 data/scripts/build_colleges.py
 4. チーム数を NCAA 公式のスポーツ実施校数 (2025-26 見込み) と比べ、GCAA ランキングの全チームが学校に結び付くか。
 5. 最新ロスターが古いチームの一覧。
 
+## NAIA・NJCAA (短大) の収集
+
+NAIA と NJCAA の公式サイトは学校一覧を機械で読める形で出していないので、Wikipedia の加盟校リスト
+(List_of_NAIA_institutions、List_of_NJCAA_Division_I/II/III_schools) から学校一覧を作る。
+
+```
+python3 schools_wiki.py naia     # 加盟校 → 各校の記事の Website → トップページの Athletics リンク → ゴルフ部の有無
+python3 schools_wiki.py njcaa
+ATHNI_DIVISION=naia python3 collect_sites.py && ATHNI_DIVISION=naia python3 history.py
+ATHNI_DIVISION=naia python3 alumni.py && ATHNI_DIVISION=naia python3 merge.py
+ATHNI_DIVISION=naia python3 verify.py
+```
+
+- NJCAA の D1/D2/D3 は学校の `njcaa_division` に残す (サイトの区分はまとめて NJCAA)。
+- 体育局サイトがクラウドを拒否する学校 (NAIA 約70校、NJCAA 約230校) は未収集。Mac での収集は `mac_collect.py` を naia/njcaa に広げてから行う。
+- NAIA・NJCAA には照合できる公式のゴルフ部数がないので、`verify.py` の学校数の照合は出さない。
+
 ## 現状
 
 - 2026-10-05: NCAA Directory の D1 ゴルフ部 338校 (男子311・女子290 = 601チーム) を登録。
@@ -172,3 +189,4 @@ cd ../../.. && python3 data/scripts/build_colleges.py
   二重チェックの結果は `VERIFY-d2.md` / `VERIFY-d3.md`。GCAA コーチ投票 男子 D2・D3 Top 25 (2026-11-06)。
 - 同じ日の二重チェックで D1 の誤りも見つけて直した: Xavier・Butler・Furman・Georgia Southern・Iowa State の男子欄に女子のロスターが入っていた
   (男子のリンクの判定 `mens-golf` が `womens-golf` にも当たっていた)。この5校の男子は Mac での再収集まで「未収集」。
+- 2026-12-26: NAIA 87校 (男子87・女子75チーム、ロースター1,594人)、NJCAA 25校 (男子25・女子13チーム、209人) を追加。二重チェックは `VERIFY-naia.md` / `VERIFY-njcaa.md` (ロースター・コーチ・メールは全件が元ページにあり、再取得も全件一致)。

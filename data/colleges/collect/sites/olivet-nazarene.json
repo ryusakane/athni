@@ -1,0 +1,67 @@
+{
+ "slug": "olivet-nazarene",
+ "athletics_url": "https://www.olivet.edu/life-at-olivet/athletics",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://www.onutigers.com/sports/mgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [],
+   "coaches_url": null
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://www.onutigers.com/sports/wgolf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "coaches": [],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://www.olivet.edu/life-at-olivet/athletics/",
+ "requests": [
+  {
+   "url": "https://www.onutigers.com/sports/mgolf",
+   "status": 403
+  },
+  {
+   "url": "https://www.onutigers.com/sports/mgolf/roster",
+   "status": 403
+  },
+  {
+   "url": "https://www.onutigers.com/sports/mgolf",
+   "status": 403
+  },
+  {
+   "url": "https://www.olivet.edu/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://www.onutigers.com/sports/wgolf",
+   "status": 403
+  },
+  {
+   "url": "https://www.onutigers.com/sports/wgolf/roster",
+   "status": 403
+  },
+  {
+   "url": "https://www.onutigers.com/sports/wgolf",
+   "status": 403
+  },
+  {
+   "url": "https://www.olivet.edu/staff-directory",
+   "status": 200
+  }
+ ]
+}

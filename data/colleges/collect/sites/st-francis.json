@@ -1,0 +1,163 @@
+{
+ "slug": "st-francis",
+ "athletics_url": "https://www.gofightingsaints.com",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://gofightingsaints.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://gofightingsaints.com/sports/mens-golf/roster",
+   "roster_source_url": "https://gofightingsaints.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Owen Haag",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "New Lenox, Ill.",
+     "country": "US",
+     "previous_school": "Joliet Junior College",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Nathan Hock",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Morris, Ill.",
+     "country": "US",
+     "previous_school": "Augustana College",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Jared Krison",
+     "class_year": "SR",
+     "redshirt": false,
+     "hometown": "Anchorage, Alaska",
+     "country": "US",
+     "previous_school": "Polaris K-12 School",
+     "class_raw": "Sr."
+    },
+    {
+     "name": "Michael Kuchar",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Minooka, Ill.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    },
+    {
+     "name": "Grant Siegel",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Seneca, Ill.",
+     "country": "US",
+     "previous_school": null,
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Matt Eber",
+     "title": "Head Coach",
+     "email": "meber@stfrancis.edu",
+     "phone": "(815) 325-1803",
+     "source_url": "https://gofightingsaints.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://gofightingsaints.com/staff-directory",
+      "phone": "https://gofightingsaints.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://gofightingsaints.com/staff-directory"
+  },
+  {
+   "gender": "female",
+   "golf_url": "https://gofightingsaints.com/sports/womens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://gofightingsaints.com/sports/womens-golf/roster",
+   "roster_source_url": "https://gofightingsaints.com/sports/womens-golf/roster",
+   "roster_season": "2023-24",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Laura Groos",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Tinley Park, Ill.",
+     "country": "US",
+     "previous_school": "Providence Catholic HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Ella Oakley",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Oak Forest, Ill.",
+     "country": "US",
+     "previous_school": "Tinley Park HS",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "Katarina Sheirok",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Flosmoor, Ill.",
+     "country": "US",
+     "previous_school": "William Penn University",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jason Havens",
+     "title": "Head Women's Golf Coach",
+     "email": null,
+     "phone": null,
+     "source_url": "https://gofightingsaints.com/sports/womens-golf/roster"
+    }
+   ],
+   "coaches_url": null
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://gofightingsaints.com/",
+ "requests": [
+  {
+   "url": "https://gofightingsaints.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://gofightingsaints.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gofightingsaints.com/staff-directory",
+   "status": 200
+  },
+  {
+   "url": "https://gofightingsaints.com/sports/womens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://gofightingsaints.com/sports/womens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://gofightingsaints.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

@@ -13,13 +13,13 @@
 
 ## Missing fields
 
-- college without conference: 4
-- female program without any coach email: 216
-- female program without coaches: 23
-- female program without roster: 14
-- male program without any coach email: 281
-- male program without coaches: 31
-- male program without roster: 22
+- college without conference: 29
+- female program without any coach email: 248
+- female program without coaches: 36
+- female program without roster: 24
+- male program without any coach email: 328
+- male program without coaches: 51
+- male program without roster: 37
 
 ## Not collected (reason, internal only)
 
@@ -46,3 +46,25 @@
 - clark-atlanta (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
 - st-cloud-state (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
 - umass-dartmouth (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- baker (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- baker (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- bismarck-state (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- bismarck-state (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- bryan (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- bryan (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- dakota-state (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- dakota-state (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- johnson (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- olivet-nazarene (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- olivet-nazarene (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- texas-am-university-victoria (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- texas-am-university-victoria (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- clinton-junior (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- delta-michigan (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- henry-ford (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- jamestown-community (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- jamestown-community (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- kishwaukee (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- kishwaukee (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- northampton-community (male): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).
+- northampton-community (female): Roster and coaches could not be read from the athletics site (the page loads them in a way we can't parse yet).

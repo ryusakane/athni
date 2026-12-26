@@ -1,0 +1,188 @@
+{
+ "slug": "andrew",
+ "athletics_url": "https://andrewfightingtigers.com/landing/index",
+ "checked_at": "2026-12-26",
+ "programs": [
+  {
+   "gender": "male",
+   "golf_url": "https://andrewfightingtigers.com/sports/mens-golf",
+   "collected_at": "2026-12-26",
+   "instagram_url": null,
+   "x_url": null,
+   "facebook_url": null,
+   "tiktok_url": null,
+   "youtube_url": null,
+   "roster_url": "https://andrewfightingtigers.com/sports/mens-golf/roster",
+   "roster_source_url": "https://andrewfightingtigers.com/sports/mens-golf/roster",
+   "roster_season": "2026-27",
+   "parser": "sidearm",
+   "roster": [
+    {
+     "name": "Brayden Armstong",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Hull, TX",
+     "country": "US",
+     "previous_school": "West Hardin High School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Caden Belcher",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Bowie, TX",
+     "country": "US",
+     "previous_school": "Bowie High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Mason Bonner",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Coleman, GA",
+     "country": "US",
+     "previous_school": "Terrell Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Chase Brown",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Tallahassee, FL",
+     "country": "US",
+     "previous_school": "Lawton Chiles High School",
+     "class_raw": "So."
+    },
+    {
+     "name": "Hunter Buse",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Vincent, AL",
+     "country": "US",
+     "previous_school": "Vincent Middle High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Tylar Dollar",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Las Cruces, NM",
+     "country": "US",
+     "previous_school": "Centennial High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Ethan Eldridge",
+     "class_year": "JR",
+     "redshirt": false,
+     "hometown": "Lessburg, GA",
+     "country": "US",
+     "previous_school": "Point University",
+     "class_raw": "Jr."
+    },
+    {
+     "name": "James Fenn",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Opelika, AL",
+     "country": "US",
+     "previous_school": "Opelika High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Mason Glam",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Loganville, GA",
+     "country": "US",
+     "previous_school": "Al Falah Academy",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Oliver Holmes",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Papillion, NE",
+     "country": "US",
+     "previous_school": "Papillion-Lavista High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Cohen Lacey",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Victoria, Canada",
+     "country": "CA",
+     "previous_school": "Royal Bay Secondary",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Noah Lanford",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Atlanta, GA",
+     "country": "US",
+     "previous_school": "Lakeside High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Gabriel Rice",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Shellman, GA",
+     "country": "US",
+     "previous_school": "Southwest Georgia Academy",
+     "class_raw": "So."
+    },
+    {
+     "name": "Evan Valentine",
+     "class_year": "FR",
+     "redshirt": false,
+     "hometown": "Groves, TX",
+     "country": "US",
+     "previous_school": "Port Neches-Groves High School",
+     "class_raw": "Fr."
+    },
+    {
+     "name": "Thomas Watts",
+     "class_year": "SO",
+     "redshirt": false,
+     "hometown": "Baker, FL",
+     "country": "US",
+     "previous_school": "Baker High School",
+     "class_raw": "So."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Ben Kluzak",
+     "title": "Head Men's Golf Coach",
+     "email": "benjaminkluzak@andrewcollege.edu",
+     "phone": "(229) 732-5945",
+     "source_url": "https://andrewfightingtigers.com/sports/mens-golf/roster",
+     "field_sources": {
+      "email": "https://andrewfightingtigers.com/staff-directory",
+      "phone": "https://andrewfightingtigers.com/staff-directory"
+     }
+    }
+   ],
+   "coaches_url": "https://andrewfightingtigers.com/staff-directory"
+  }
+ ],
+ "home_status": 200,
+ "athletics_url_final": "https://andrewfightingtigers.com/",
+ "requests": [
+  {
+   "url": "https://andrewfightingtigers.com/sports/mens-golf",
+   "status": 200
+  },
+  {
+   "url": "https://andrewfightingtigers.com/sports/mens-golf/roster",
+   "status": 200
+  },
+  {
+   "url": "https://andrewfightingtigers.com/staff-directory",
+   "status": 200
+  }
+ ]
+}

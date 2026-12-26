@@ -125,7 +125,7 @@ const en = {
   },
   colleges: {
     title: "US College Golf Programs",
-    lead: "NCAA golf programs with team rankings, coaching staff contacts, current rosters, and former players on professional tours. Divisions I, II and III.",
+    lead: "College golf programs with team rankings, coaching staff contacts, current rosters, and former players on professional tours. NCAA Divisions I, II and III, NAIA, and NJCAA junior colleges.",
     search: "Search by school, conference, or state",
     allDivisions: "All divisions",
     allConferences: "All conferences",
@@ -349,7 +349,7 @@ const ja: Dictionary = {
   },
   colleges: {
     title: "アメリカの大学ゴルフ部",
-    lead: "NCAA の大学ゴルフ部のチームランキング、コーチの連絡先、現在のロスター、プロツアーで活躍する卒業生をまとめています（ディビジョン I・II・III）。",
+    lead: "米国の大学ゴルフ部のチームランキング、コーチの連絡先、現在のロスター、プロツアーで活躍する卒業生をまとめています（NCAA ディビジョン I・II・III、NAIA、NJCAA の短大）。",
     search: "大学名・カンファレンス・州で検索",
     allDivisions: "すべてのディビジョン",
     allConferences: "すべてのカンファレンス",
